@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T16:48:08.087Z",
+ "generatedAt": "2026-11-28T15:40:41.082Z",
  "candidates": [
   {
    "id": "db1f1ddecb49",
@@ -108,6 +108,31 @@
    "reviewedAt": "2026-09-12T12:36:02Z"
   },
   {
+   "id": "5d9b7861447b",
+   "name": "Zhuanzhi Think TankZZZK",
+   "evidence": [
+    {
+     "title": "Zhuanzhi Think TankZZZK Launches OPC Post-Level Agents and Knowledge Parts Library: The “One-Person Company” Moves from Legal Concept to Industrial Infrastructure",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGV1UjdQRWtQNEhoNkl4S2lHTlpQallyUEVhdHZES3JlX0pkOHh3dV9raG1mWFYxbjlDYnFNcGlWdm5VbHhENGRxX09QSmE2NjNwcFBCMDhteHJHZmE1QTJnbDF1c2Z4YjdkYzVBb1UxNjZINy10RjlfTWUya3J0MzBKVGZuZzlVUnBKQmQ3dExyaEFTRTZqazNn?oc=5",
+     "source": "gnews",
+     "domain": "finance.yahoo.com",
+     "publishedAt": "2026-11-23T07:13:00.000Z",
+     "matchedKeywords": [
+      "\"one-person unicorn\""
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-11-28T15:40:41.082Z",
+   "score": 2,
+   "reasons": [
+    "named entity",
+    "autonomy thesis"
+   ],
+   "status": "new"
+  },
+  {
    "id": "5e5c94184453",
    "name": "Shaffra",
    "evidence": [
@@ -208,31 +233,6 @@
    "status": "new"
   },
   {
-   "id": "7120aad2225b",
-   "name": "Kindo",
-   "evidence": [
-    {
-     "title": "Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1bDg3WDlGLVdvRUF5X2thVTZsV1dWMlVxNlRrV2dlWVU0WVAxa0M4eTJNeEZSYmluZzRCZVhkSWF5WWNic0Zwa090WkxYODRCZVotYU1kTFZrYlQ3YWJGRkphUzBzdk85WUpaaExtOS1JVWVx?oc=5",
-     "source": "gnews",
-     "domain": "unite.ai",
-     "publishedAt": "2026-11-12T14:00:00.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-27T16:48:08.086Z",
-   "score": 1.75,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
    "id": "4bf4eb7b4254",
    "name": "Lemonpeel",
    "evidence": [
@@ -241,7 +241,7 @@
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWd6MkZjU0RHTDFjOVZqeEhjM3FCeUV1SVowN2x4ZVJQbnhfMVI5WExUTkg1a3N3LUhHbzlxb3NRNktVOXZIc0VCSkFIeGNreUJUM0EzRmFlaHJyUHpqLVMtY1pOV096alp4c3lCYnk5eTBaYVBrQWRBTThKVUQyMjVvVjA2bFhyUDNqNDB6ZkVWTlpVN25tNmN6Ty1MWWxzQVlGYV94VVgtUnFSVGRrSjQ1ZGxnVmpFZG5LNExtbURSbFVmUlhleXRsbm1fa2N0TVBlc0pUVkJsdG1ScS1PdtIB4AFBVV95cUxNVWd6MkZjU0RHTDFjOVZqeEhjM3FCeUV1SVowN2x4ZVJQbnhfMVI5WExUTkg1a3N3LUhHbzlxb3NRNktVOXZIc0VCSkFIeGNreUJUM0EzRmFlaHJyUHpqLVMtY1pOV096alp4c3lCYnk5eTBaYVBrQWRBTThKVUQyMjVvVjA2bFhyUDNqNDB6ZkVWTlpVN25tNmN6Ty1MWWxzQVlGYV94VVgtUnFSVGRrSjQ1ZGxnVmpFZG5LNExtbURSbFVmUlhleXRsbm1fa2N0TVBlc0pUVkJsdG1ScS1Pdg?oc=5",
      "source": "gnews",
      "domain": "indianstartupnews.com",
-     "publishedAt": "2026-11-17T12:40:48.000Z",
+     "publishedAt": "2026-11-17T08:00:00.000Z",
      "matchedKeywords": [
       "\"agent-run\" startup"
      ]
@@ -451,30 +451,6 @@
    "status": "new"
   },
   {
-   "id": "24c57276c950",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Sell first, build second, automate last: A solo founder’s playbook for the AI era",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtOT25obEswWTJuM2RwNHNrVzJrVTgwYjI5VFFKbmhFSXRWVmNfWF9NVkc2MUFMeDlOY3drdVZmWmxsTzRtcnhsaFljOVlvWlVYNGtTazVyUFJHaklDbDFyLVZvc2JldW4xSFBWUjJ0Mlh4NW1GZUdfbXg0MHUyRE85OElybmVXVXk3VkttekpOMWFRaGZVS243SlQzRUN3NVNLNVVCTmJoQ0E?oc=5",
-     "source": "gnews",
-     "domain": "yourstory.com",
-     "publishedAt": "2026-10-29T07:00:00.000Z",
-     "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-10-29T13:17:50.798Z",
-   "score": 1,
-   "reasons": [
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
    "id": "f2e0ad526453",
    "name": null,
    "evidence": [
@@ -547,30 +523,6 @@
    "status": "rejected"
   },
   {
-   "id": "39752096ec32",
-   "name": null,
-   "evidence": [
-    {
-     "title": "AI assistants surge in Korea as convenience raises workloads and service blocks",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclc2R3FMMHJrN1pHRFk5UGIyblVaYmU1V0lTMUpDS3VxVTd2SFJoLVR3VGEzTXJOTUdZdXpLWUtCVkdVYmNZWDBLLVNaZnEzckkyMWdleG9BMU9LX3FTSC00TE1KLU5neHFOVWQ3NkxsSnhxazlqaVhVOVJIZHdDYdIBlAFBVV95cUxQRVljaEg0MmF4WDdlNEdrNHpnZzFwX3ZhZDhPZ1JTeS1KdGp4NGh2N080UmhiZ3RRakhaZlQ5NmlBSUpnOGJ1U2ZPLTFfYllHQ1Q0bG9SWTZUNU1sdGU2dWdydnlhTXNSSXU4S3o3UG80T3k2WktUREM1cFBmczcyNm9rRTJxNGJMTVlpTFkybHRNQ01a?oc=5",
-     "source": "gnews",
-     "domain": "biz.chosun.com",
-     "publishedAt": "2026-11-17T08:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-27T16:48:08.086Z",
-   "score": 0.75,
-   "reasons": [
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
    "id": "dcae5c3d737d",
    "name": null,
    "evidence": [
@@ -588,28 +540,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-25T17:22:26.950Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "5ba3b1419d0a",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Hancom targets US market with 'Nomadian,' puts AI team before hiring employees",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qOWlzVmYyVmpNS1RwTXFoREVoZjdPNkJDd3FMajlmbzQ5M0ZRSWZrLTJoeG5ZZDdhaWdWdmhJZ0FSbW5MNGxpX1k1bFFZb2VqNGFuRVBpVWhpQWgtSlNqSGVZbnVYY0tuaFpz?oc=5",
-     "source": "gnews",
-     "domain": "mt.co.kr",
-     "publishedAt": "2026-11-23T05:54:21.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-27T16:48:08.086Z",
    "score": 0,
    "reasons": [],
    "status": "new"
@@ -725,15 +655,15 @@
    "status": "new"
   },
   {
-   "id": "cf8a3cb4a073",
+   "id": "b69c8a74a160",
    "name": null,
    "evidence": [
     {
-     "title": "Yum Brands flags AI as ‘transformative to the business’",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KVVZZSENNYm11OEQwR2dkYXpRVVJjcXAycFAxWklkN2pEaXRQU1FxUUZ6aVRCc2QxNHYwYnJHaXR5a3I1RzdtazBVSnJBZ3BRazIzMm9KbnVTQ1hVaDlYVHRHX0FISUdfcEhhZ1NXTXFMdFRUV09R?oc=5",
+     "title": "Salesforce Pays Billions for Voice AI, and Small Businesses Should Pay Attention",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzhkX19hbWNYM0wzMWJhbUxNTWwzbFh3QnpXQVZDTXl2NVFSZjZVSkFOSWJ6aEFvMVFJSFdDMDN4bE8yY01IbUVOSVJPWk1QcEFEYzNFRWN0Z2FvRDNFdDFqdkFkWHBETVVqd0N4Q0k4TzNxZ21LV3dpRWQyMERma2tTMHlXV2JibURDYVVpLXRPMW1XME5DNllSMmNpbHY5TkRRaQ?oc=5",
      "source": "gnews",
-     "domain": "ciodive.com",
-     "publishedAt": "2026-11-03T08:00:00.000Z",
+     "domain": "t2conline.com",
+     "publishedAt": "2026-11-09T08:00:00.000Z",
      "matchedKeywords": [
       "AI voice agent called restaurants OR pubs OR shops price"
      ]
@@ -741,29 +671,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-24T17:55:54.458Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "a491822582b3",
-   "name": null,
-   "evidence": [
-    {
-     "title": "The Guinndex: A simple question turned AI experiment - EU-Startups",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTl9ZblEtSlI5cjZxNzJsSnlsNXJpZHQ1d21oajMxQ1I5YnhneWx2V25QUkZISk1zeWJBMGZFVjN3TlpZMGpUeVZRMFpVSG1HbGZlTkRGcHNKcS1MNVgwajZZaGZZeUM2WGdHbWJBemVnbVVkTUdhdG1NT0JNemJ1cG5XT2JmOWszaE5qLWt3RWtnZw?oc=5",
-     "source": "gnews",
-     "domain": "eu-startups.com",
-     "publishedAt": "2026-11-13T08:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-27T16:48:08.086Z",
+   "firstSeen": "2026-11-28T15:40:41.082Z",
    "score": 0,
    "reasons": [],
    "status": "new"
