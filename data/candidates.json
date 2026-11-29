@@ -1,10 +1,20 @@
 {
- "generatedAt": "2026-11-28T15:40:41.082Z",
+ "generatedAt": "2026-11-29T15:41:15.954Z",
  "candidates": [
   {
    "id": "db1f1ddecb49",
    "name": "Outcome1.AI",
    "evidence": [
+    {
+     "title": "Outcome1.AI closes a one million round for its digital employees",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWh0UlBDdDhXYlROMnFpSHY3VGxYcC1xdzN1bkJWS3llS2hvbWg5MmotREZDaHlON3ZvNWdGTTVIenRCTndGazFXalZQNG5JT0c4c09mQ2JDUzV3S3ltRDlrUjlpanBmR1BSTEpKS2RTRlpzYlVlb2ZwRWozN2ZVRDdOd1lvSVpGaHRsMHhNU1g3aGtZTlNjWjdFTDlSWE5sdWk1S0Y0ZXRZSXVrSXR3?oc=5",
+     "source": "gnews",
+     "domain": "foro3d.com",
+     "publishedAt": "2026-11-29T13:05:55.000Z",
+     "matchedKeywords": [
+      "\"digital employees\" raises"
+     ]
+    },
     {
      "title": "Outcome1.AI raises €2.05 million pre-seed to scale AI \"digital employees",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWlkSlFneXBRQmE0aWVQSXAwNDJJYkhNZE1PeEJoSXkxeHBMVXZVYzhLU3R4MUYzZ0doNXVlZHNGRWxTWFZFSzdybVJuUHY1TFF4YkJnaXFRYUdoLUJzNG1vMFVnRE5WVk94WGkxX1BVcHJlNmNiVm5Va2xTbTFFUk5MUEVmdXB5bV9FNlF0UGo1ZGVONnZLOWFNUTA2b1VydTNoTnpzQQ?oc=5",
@@ -16,38 +26,13 @@
      ]
     }
    ],
-   "coverage": 1,
-   "publishers": 1,
+   "coverage": 2,
+   "publishers": 2,
    "firstSeen": "2026-11-25T17:22:26.949Z",
-   "score": 2.75,
+   "score": 3.25,
    "reasons": [
     "named entity",
-    "autonomy thesis",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "be3d4f0d3550",
-   "name": "Wepinion Inc.",
-   "evidence": [
-    {
-     "title": "Wepinion Inc. Raises $500K Pre-Seed Round After Solo Founder Builds Platform With 30,000 AI Prompts",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmd0Qy10YmVDTFdxZkVfTDIydERGQUdTYTNZOFhDZDEwY2ZqQXhUdG9OUnhSWlk4TFJPMGFqZ0MtcktKSDZoeTRwYXdBVGhFaV9INkxrV29HZ3BnNFk2THh5SGlkeEhZWVg3ci1XSDZRODItU2VUMkhQbXJ3M0c5UlpSS2xicmxfRk1NM2JPNnFaUzdxTzdRdjRfQ1NRZUJBY0laTA?oc=5",
-     "source": "gnews",
-     "domain": "tmcnet.com",
-     "publishedAt": "2026-11-18T16:19:02.000Z",
-     "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-26T17:03:35.241Z",
-   "score": 2.75,
-   "reasons": [
-    "named entity",
+    "2 publishers",
     "autonomy thesis",
     "funding or revenue figure"
    ],
@@ -208,23 +193,23 @@
    "status": "new"
   },
   {
-   "id": "e2a22fb92570",
-   "name": "Boltz",
+   "id": "7120aad2225b",
+   "name": "Kindo",
    "evidence": [
     {
-     "title": "Boltz raises $110 million Series A for AI drug discovery",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0NpeGdJaW9MNEpDVThQaHNqbG9WeHo0UDRDbmg4TG54WHZ1bU12TUxtcjRPOEJ2R2t5SWFubk9QTXItU043NW5SMmhmTU1wbXF2c1hOaDdQaXdfU0J3dmdVSkxlXy1IWTJ2RFFFY19wTzJ6bGpxQTB2X2xibkxtOW5iM3gxcUFvOXZJdA?oc=5",
+     "title": "Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1bDg3WDlGLVdvRUF5X2thVTZsV1dWMlVxNlRrV2dlWVU0WVAxa0M4eTJNeEZSYmluZzRCZVhkSWF5WWNic0Zwa090WkxYODRCZVotYU1kTFZrYlQ3YWJGRkphUzBzdk85WUpaaExtOS1JVWVx?oc=5",
      "source": "gnews",
-     "domain": "news.lavx.hu",
-     "publishedAt": "2026-11-19T20:35:17.000Z",
+     "domain": "unite.ai",
+     "publishedAt": "2026-11-12T08:00:00.000Z",
      "matchedKeywords": [
-      "\"AI employees\" startup"
+      "\"agent-run\" startup"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-23T18:24:32.082Z",
+   "firstSeen": "2026-11-29T15:41:15.953Z",
    "score": 1.75,
    "reasons": [
     "named entity",
@@ -253,6 +238,31 @@
    "score": 1.75,
    "reasons": [
     "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "68de23d13437",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Solo founder wins $500K Gemini XPRIZE with AI 3D-model startup built in 90 days",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjhxQ0FIMGFpM3k5S3U4cnpOTE8zLTl1MElyMTRGNWQxdjJzRmNqVG00TXFHOXRYRUZCck81OVdraldaUUJDNTBKbExURE54YUxJTm9vMGJIeU9aMHBySW1CUWNsY0RYcmo0MmpKdWlDcXRzMW5EOUNaeUY1b3huS24xd2JsMWo1UU9rWGVKWS1FclB5QnpnT2hJOHNqM1V0NEZoLUFFMDRPN0h3TXo0X21B?oc=5",
+     "source": "gnews",
+     "domain": "app.dealroom.co",
+     "publishedAt": "2026-11-05T21:44:34.000Z",
+     "matchedKeywords": [
+      "\"solo founder\" AI agents raises"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-11-29T15:41:15.953Z",
+   "score": 1.75,
+   "reasons": [
+    "autonomy thesis",
     "funding or revenue figure"
    ],
    "status": "new"
@@ -451,6 +461,30 @@
    "status": "new"
   },
   {
+   "id": "361e859d6d91",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Saudi firm deploys AI employees across sectors, saves 800,000 work hours",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjIwUExGUmh4WTJKRWVyWGxqNGs1VzJDXy1LTE1GOW1LZnNOYktSM0xnb3RBck52S095RmE2QmtlbWpWSkxyS241WGk4bHluSzd5MC1uaGRYWm1Na1YyQWJnY3ZDSXVWT1VUOGVremtFOTI2NlFVb2RkQ3dqbWtSWWI4TTVqMlV6SGZqeHB4cFFSNWllWGhXM2JFemdSY2VIVldWWWpBT2MzTHJhcnZjR3JGLVUxVU02Y0lj?oc=5",
+     "source": "gnews",
+     "domain": "newagebd.net",
+     "publishedAt": "2026-11-14T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-11-29T15:41:15.953Z",
+   "score": 1,
+   "reasons": [
+    "autonomy thesis"
+   ],
+   "status": "new"
+  },
+  {
    "id": "f2e0ad526453",
    "name": null,
    "evidence": [
@@ -523,15 +557,15 @@
    "status": "rejected"
   },
   {
-   "id": "dcae5c3d737d",
+   "id": "5ba3b1419d0a",
    "name": null,
    "evidence": [
     {
-     "title": "News | For Thread AI’s founders, it was ‘New York or nowhere’",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUhGSUtUS1VLUkI0UUhia3pqdjBsZnVKOUVoeWUyQjNUbzVDbV93VXZCYkJLd1JYS3A4M3Y2TFlrMTJZSktUTkJWc3pBelJKWWszSmgzQnpHaXI0LUQ2UmhrMUd4Z25lb0NvNm84NXR5Y0VPZTNVQ2k5RGZfcDdMUDdHa1ZaU0xvb05kVndJT0prYk56Rzd3?oc=5",
+     "title": "Hancom targets US market with 'Nomadian,' puts AI team before hiring employees",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qOWlzVmYyVmpNS1RwTXFoREVoZjdPNkJDd3FMajlmbzQ5M0ZRSWZrLTJoeG5ZZDdhaWdWdmhJZ0FSbW5MNGxpX1k1bFFZb2VqNGFuRVBpVWhpQWgtSlNqSGVZbnVYY0tuaFpz?oc=5",
      "source": "gnews",
-     "domain": "costar.com",
-     "publishedAt": "2026-10-30T07:00:00.000Z",
+     "domain": "mt.co.kr",
+     "publishedAt": "2026-11-23T05:54:21.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
      ]
@@ -539,7 +573,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-25T17:22:26.950Z",
+   "firstSeen": "2026-11-29T15:41:15.953Z",
    "score": 0,
    "reasons": [],
    "status": "new"
@@ -589,28 +623,6 @@
    "status": "new"
   },
   {
-   "id": "f47baa7195c7",
-   "name": null,
-   "evidence": [
-    {
-     "title": "New Founder Archetypes in the AI Age",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03a2g0bXF5WGZyODV3cnVHMVhqMng0TldXa3ZuODBzSWpsZEQ3SGdnSUFIQ1NPQ1RhalR4b1k2aDNKdkNweFVkVnhfcVpOeENoeG9CRlNoRTljWUczRE9YRXlOcnI?oc=5",
-     "source": "gnews",
-     "domain": "a16z.com",
-     "publishedAt": "2026-10-30T07:00:00.000Z",
-     "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-26T17:03:35.241Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
    "id": "04c1d047471f",
    "name": null,
    "evidence": [
@@ -628,28 +640,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-27T16:48:08.086Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "098b821c74f5",
-   "name": null,
-   "evidence": [
-    {
-     "title": "AI Agents for Small Businesses in 2026",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SelR3V0hsUzlmVmlvd2lzWmhOVG1VaXc0and6d01YNm1DTVo3YkFnOXJNLTlsVDBRUTNLb3BBV2h2VjZNd1ZaVWpRRmcwQUlVWnJEWW81TTVndC05ZFhCc1BXV2NhUjJlZ1hsSzRiRENDOUZMa3RVVQ?oc=5",
-     "source": "gnews",
-     "domain": "bitcoinfoundation.org",
-     "publishedAt": "2026-10-30T07:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-10-31T12:45:10.065Z",
    "score": 0,
    "reasons": [],
    "status": "new"
@@ -694,28 +684,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-20T15:35:45.241Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "32cd1cea3725",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Building an AI Startup in One of the Most Competitive Markets: Lessons From Restaurant Tech | TechFinancials",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVNWTkZEdi1pSlFEaDU0bHFGZHNHMGh4Z01vazFBOEhzWjc2bmxjS3ozRUw2dzl5dEQ1S2pUa2dPLUxLaDQyVnRNZE1ObWY4NFBMRFQtcnZXYWo2bWNZa2xpQUlsMFdHcXppQi11NllFaGZqaTBEYUdmNEc5U0RpcEU2YmdpRnFpYkVuMnAwdERha0NTam5FOU43S1ZnbU9yaFMtYXdwY3FlRF81VnYyM1VYN0RuRTlRV2RpMUtpQlJ0N1ZfcXo0Mldnb9IB0wFBVV95cUxPN1F4WHZ4WXVnRVFwb2U3eGpESXpMTlZwbVhpYkE2VVdIZkx0UDVhbkRYXy1rUV9KSnFwXzNLVF9SUW1OSkpFQ0Q0UWl0Z09TSHpkQVMyRHhHSTktTTB5bjZydnBSNGJwckI4Y0gtNDducXV0el9UeGhacU9Qb2xMTDZzUU1oLVk4MEd2djBZOEdyYWpUMm5QMWpIZFNxalBFdzN1eFFRWEtOLWxkdU0wT2FkbGxZeFpHSXZLVndLN3VXZ25MUnZITl9Qc0QzRnk0QzI4?oc=5",
-     "source": "gnews",
-     "domain": "techfinancials.co.za",
-     "publishedAt": "2026-11-12T19:03:59.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-27T16:48:08.086Z",
    "score": 0,
    "reasons": [],
    "status": "new"
