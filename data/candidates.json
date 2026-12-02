@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:27:52.714Z",
+ "generatedAt": "2026-12-02T02:55:05.464Z",
  "candidates": [
   {
    "id": "db1f1ddecb49",
@@ -35,6 +35,32 @@
     "2 publishers",
     "autonomy thesis",
     "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "a2116d4062f1",
+   "name": "Aries Global",
+   "evidence": [
+    {
+     "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+     "source": "investor",
+     "domain": "techcrunch.com",
+     "publishedAt": "2026-12-01T08:00:00.000Z",
+     "matchedKeywords": [
+      "investor:techcrunch-vc"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-02T02:55:05.463Z",
+   "score": 2.25,
+   "reasons": [
+    "named entity",
+    "funding or revenue figure",
+    "strong outlet"
    ],
    "status": "new"
   },
@@ -128,31 +154,6 @@
    "status": "new"
   },
   {
-   "id": "5d9b7861447b",
-   "name": "Zhuanzhi Think TankZZZK",
-   "evidence": [
-    {
-     "title": "Zhuanzhi Think TankZZZK Launches OPC Post-Level Agents and Knowledge Parts Library: The “One-Person Company” Moves from Legal Concept to Industrial Infrastructure",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGV1UjdQRWtQNEhoNkl4S2lHTlpQallyUEVhdHZES3JlX0pkOHh3dV9raG1mWFYxbjlDYnFNcGlWdm5VbHhENGRxX09QSmE2NjNwcFBCMDhteHJHZmE1QTJnbDF1c2Z4YjdkYzVBb1UxNjZINy10RjlfTWUya3J0MzBKVGZuZzlVUnBKQmQ3dExyaEFTRTZqazNn?oc=5",
-     "source": "gnews",
-     "domain": "finance.yahoo.com",
-     "publishedAt": "2026-11-23T07:13:00.000Z",
-     "matchedKeywords": [
-      "\"one-person unicorn\""
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-28T15:40:41.082Z",
-   "score": 2,
-   "reasons": [
-    "named entity",
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
    "id": "f9bdbd24163a",
    "name": "Paystand",
    "evidence": [
@@ -203,6 +204,31 @@
    "status": "new"
   },
   {
+   "id": "7120aad2225b",
+   "name": "Kindo",
+   "evidence": [
+    {
+     "title": "Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1bDg3WDlGLVdvRUF5X2thVTZsV1dWMlVxNlRrV2dlWVU0WVAxa0M4eTJNeEZSYmluZzRCZVhkSWF5WWNic0Zwa090WkxYODRCZVotYU1kTFZrYlQ3YWJGRkphUzBzdk85WUpaaExtOS1JVWVx?oc=5",
+     "source": "gnews",
+     "domain": "unite.ai",
+     "publishedAt": "2026-11-12T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"agent-run\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-02T02:55:05.464Z",
+   "score": 1.75,
+   "reasons": [
+    "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
    "id": "4bf4eb7b4254",
    "name": "Lemonpeel",
    "evidence": [
@@ -228,26 +254,26 @@
    "status": "new"
   },
   {
-   "id": "68de23d13437",
-   "name": null,
+   "id": "5383092a76f9",
+   "name": "Wants",
    "evidence": [
     {
-     "title": "Solo founder wins $500K Gemini XPRIZE with AI 3D-model startup built in 90 days",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjhxQ0FIMGFpM3k5S3U4cnpOTE8zLTl1MElyMTRGNWQxdjJzRmNqVG00TXFHOXRYRUZCck81OVdraldaUUJDNTBKbExURE54YUxJTm9vMGJIeU9aMHBySW1CUWNsY0RYcmo0MmpKdWlDcXRzMW5EOUNaeUY1b3huS24xd2JsMWo1UU9rWGVKWS1FclB5QnpnT2hJOHNqM1V0NEZoLUFFMDRPN0h3TXo0X21B?oc=5",
+     "title": "A $22 Billion AI Company Wants to Answer Your Startup's Phone for $29. Here's the Lesson for Founders",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnlLR2M3Y1RZQWxMZXp1bWUwNU54Wm9ZRzhDYkdaRVNvQ3pHRG1FZ0UxWnVPT3ltM3NuMFM2NW0tUlI2cjZfZWFEY08zSjJXNUMweWpQc3I0TnFCTWlTbEtVdnVIT0NUQXp1QVNyMUtsYVhIdTQ4cTJJVXRpbmtlSVl2cldzQTFQbkIwSHR2VkwwRlN3ZFZKTXRuRXFHQ09L?oc=5",
      "source": "gnews",
-     "domain": "app.dealroom.co",
-     "publishedAt": "2026-11-05T21:44:34.000Z",
+     "domain": "inc.com",
+     "publishedAt": "2026-11-30T20:19:37.000Z",
      "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
+      "AI voice agent called restaurants OR pubs OR shops price"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-29T15:41:15.953Z",
+   "firstSeen": "2026-12-02T02:55:05.464Z",
    "score": 1.75,
    "reasons": [
-    "autonomy thesis",
+    "named entity",
     "funding or revenue figure"
    ],
    "status": "new"
@@ -446,30 +472,6 @@
    "status": "new"
   },
   {
-   "id": "184b08a74262",
-   "name": "ThunderPhone Launches",
-   "evidence": [
-    {
-     "title": "Voice AI Startup ThunderPhone Launches v3 Architecture and Zeus, an Agentic Harness for Phone Agents",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMUphT0ZNRmg4aTl3MW4xZE5uSTJ3M1ZlUEZOOFBySjdMZzFQUTBIdjJldElZVW1hdWtpQkJoVHNyOUFmZVNyMnBmRUxseUQyNU5wUXNJLWtBeWZpekN1S3otdmFDZlpPemxPSHBOODNIRTNoNGFZbnZjUmdjT3o1SU9kUW9EM2FXS0I4RVhWQXNOc21rS2djWnV5V1hVYWpvb3huT1kxYWYwaTY4Q0hiWXM3Rld0YlVhUUNmdTloZHJzUHFCQW1obGtBSjVkaGp0VjRlZE84X0h3bll6UnJHOTJ3dEVNdEJwM1NB?oc=5",
-     "source": "gnews",
-     "domain": "prnewswire.com",
-     "publishedAt": "2026-11-10T13:36:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-30T19:27:52.713Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
    "id": "361e859d6d91",
    "name": null,
    "evidence": [
@@ -566,23 +568,23 @@
    "status": "rejected"
   },
   {
-   "id": "39752096ec32",
+   "id": "610a79c70076",
    "name": null,
    "evidence": [
     {
-     "title": "AI assistants surge in Korea as convenience raises workloads and service blocks",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclc2R3FMMHJrN1pHRFk5UGIyblVaYmU1V0lTMUpDS3VxVTd2SFJoLVR3VGEzTXJOTUdZdXpLWUtCVkdVYmNZWDBLLVNaZnEzckkyMWdleG9BMU9LX3FTSC00TE1KLU5neHFOVWQ3NkxsSnhxazlqaVhVOVJIZHdDYdIBlAFBVV95cUxQRVljaEg0MmF4WDdlNEdrNHpnZzFwX3ZhZDhPZ1JTeS1KdGp4NGh2N080UmhiZ3RRakhaZlQ5NmlBSUpnOGJ1U2ZPLTFfYllHQ1Q0bG9SWTZUNU1sdGU2dWdydnlhTXNSSXU4S3o3UG80T3k2WktUREM1cFBmczcyNm9rRTJxNGJMTVlpTFkybHRNQ01a?oc=5",
+     "title": "AI startup accuses former CEO of using $1.2 million in company stock proceeds to fund a $2.7 million wate",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQb1pxYldaY2JWaTJhcXRaNlZQUWpZdEhhTDRRc0NMbXNqXzZVRmlXNFF6eW83NXVKcHl2R1ExZzFtci1nZGw5Yy0zaTdjNTFzdzRfZ3N2aXFhSWdzb3UwN1BTLWx3ekQwbGtSTHVIZkxoSU04N2JSUFlwWHNxZ3A3WjdVb0pKZlRVMkxmWDZyWW1fWkRfdWRSb0tteUhBSUU2ZUpoQnJzMTIxNWxvc0I1WHM1VkdiU1hHdGozV0p0NHp3MURYX3dYVnNWZ29iYjRwQ3poaDZPeVVsa2UtTzhkVkR6dnZzeUVIckdzcjVoejJveldWcWpQREk2eUJQS0V0VEhhSUktU2d2TWRVZGRCX0NhcEV1THBTbmtWSzBKX0xNaFnSAagCQVVfeXFMTURRZ0xZUzJzLW9hRHRmV3FSOTJ1S2FIMHhELUZUemNlclIzYjlQbVIzRTFvQ1VkMHgxRGJPTWE4cVBnMVRnWTQzeHlFV25sX2d0QVFmUWRIanVDWEt4NnRHRmNfeFkzRmliR1g5S2FUU3JKWUtvekdQemZyTjZFRmdrUnhJZ0plbFRJUmNJVHJLX3VLcWszaTl6Q3otb01pWC1RYlZoYjNMU0RYVmJscWtKMXpRb3pDMC1SX29JV3ZNNlVtRVoxT1N4UjVmR3RramtoaU5QZlVndG5sTlRORnNTY1BvWWI0S1ZDUzJqTTZuVmd6MU5RTjBYUEVWNFhFV2NnUXVPcWU3MFZxSlRueWN1amJVTVhtN3JGekZ2QnFITWlSZ0tiZWc?oc=5",
      "source": "gnews",
-     "domain": "biz.chosun.com",
-     "publishedAt": "2026-11-17T08:00:00.000Z",
+     "domain": "timesofindia.indiatimes.com",
+     "publishedAt": "2026-12-01T11:58:00.000Z",
      "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
+      "\"AI employees\" startup"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-30T19:27:52.714Z",
+   "firstSeen": "2026-12-02T02:55:05.464Z",
    "score": 0.75,
    "reasons": [
     "funding or revenue figure"
@@ -676,28 +678,6 @@
    "status": "new"
   },
   {
-   "id": "5ba3b1419d0a",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Hancom targets US market with 'Nomadian,' puts AI team before hiring employees",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qOWlzVmYyVmpNS1RwTXFoREVoZjdPNkJDd3FMajlmbzQ5M0ZRSWZrLTJoeG5ZZDdhaWdWdmhJZ0FSbW5MNGxpX1k1bFFZb2VqNGFuRVBpVWhpQWgtSlNqSGVZbnVYY0tuaFpz?oc=5",
-     "source": "gnews",
-     "domain": "mt.co.kr",
-     "publishedAt": "2026-11-23T05:54:21.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-29T15:41:15.953Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
    "id": "074966636f69",
    "name": null,
    "evidence": [
@@ -764,15 +744,15 @@
    "status": "new"
   },
   {
-   "id": "cf8a3cb4a073",
+   "id": "b69c8a74a160",
    "name": null,
    "evidence": [
     {
-     "title": "Yum Brands flags AI as ‘transformative to the business’",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KVVZZSENNYm11OEQwR2dkYXpRVVJjcXAycFAxWklkN2pEaXRQU1FxUUZ6aVRCc2QxNHYwYnJHaXR5a3I1RzdtazBVSnJBZ3BRazIzMm9KbnVTQ1hVaDlYVHRHX0FISUdfcEhhZ1NXTXFMdFRUV09R?oc=5",
+     "title": "Salesforce Pays Billions for Voice AI, and Small Businesses Should Pay Attention",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzhkX19hbWNYM0wzMWJhbUxNTWwzbFh3QnpXQVZDTXl2NVFSZjZVSkFOSWJ6aEFvMVFJSFdDMDN4bE8yY01IbUVOSVJPWk1QcEFEYzNFRWN0Z2FvRDNFdDFqdkFkWHBETVVqd0N4Q0k4TzNxZ21LV3dpRWQyMERma2tTMHlXV2JibURDYVVpLXRPMW1XME5DNllSMmNpbHY5TkRRaQ?oc=5",
      "source": "gnews",
-     "domain": "ciodive.com",
-     "publishedAt": "2026-11-03T08:00:00.000Z",
+     "domain": "t2conline.com",
+     "publishedAt": "2026-11-09T08:00:00.000Z",
      "matchedKeywords": [
       "AI voice agent called restaurants OR pubs OR shops price"
      ]
@@ -780,29 +760,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-30T19:27:52.714Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "a491822582b3",
-   "name": null,
-   "evidence": [
-    {
-     "title": "The Guinndex: A simple question turned AI experiment - EU-Startups",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTl9ZblEtSlI5cjZxNzJsSnlsNXJpZHQ1d21oajMxQ1I5YnhneWx2V25QUkZISk1zeWJBMGZFVjN3TlpZMGpUeVZRMFpVSG1HbGZlTkRGcHNKcS1MNVgwajZZaGZZeUM2WGdHbWJBemVnbVVkTUdhdG1NT0JNemJ1cG5XT2JmOWszaE5qLWt3RWtnZw?oc=5",
-     "source": "gnews",
-     "domain": "eu-startups.com",
-     "publishedAt": "2026-11-13T08:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-30T19:27:52.714Z",
+   "firstSeen": "2026-12-02T02:55:05.464Z",
    "score": 0,
    "reasons": [],
    "status": "new"
@@ -816,7 +774,7 @@
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdDYyS2g2WktWQjl4bEZhd3NrZFV4NFo5NDZTb1FNZ001MTl1WHJKWWQ1Wk5yNElxY3JXYnp5Sl9fN2ZGb21ycF9mVjRtbzdzSXRUWWNNVGpobjBQOFhZT1dBSmRWZGZBdk9FTnpjRWFxNkpCZTRlbk9xUGZwbnNWWmhiOFI1aEpLemlNdXFtMWFwTVlwR2E1Wm10Zjc4b2YtY3pTWFZWUnJkRVdsZ2NRc2pDX21LOGs5Sjk0Q3hLeFhTZ2JQdjF2RUNhUEIwNC05OTlPX1k4X09hN0tDb2FxQzlobUFpWVVjbGMtMzNVeFR6MW03MVJBejRPMER6Qzk5aloyZW1mbWdHVkJrREJ5a3BtY3pMQy01U2trNC1HMzNYaGZT?oc=5",
      "source": "gnews",
      "domain": "educationtimes.com",
-     "publishedAt": "2026-11-20T02:22:00.000Z",
+     "publishedAt": "2026-11-20T08:00:00.000Z",
      "matchedKeywords": [
       "AI voice agent called restaurants OR pubs OR shops price"
      ]

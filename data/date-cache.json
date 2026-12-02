@@ -25748,13 +25748,13 @@
    "attempts": 1
   },
   "0ae33a1a0cd4": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:http-403",
    "publisherUrl": "https://fourweekmba.com/ai-retell-100m-run-rate-on-4-6m-raised/",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "100be9786c71": {
    "checkedAt": "2026-11-13T14:40:47.878Z",
@@ -28960,7 +28960,7 @@
    "attempts": 1
   },
   "769a11bac7dd": {
-   "checkedAt": "2026-11-30T19:25:46.517Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:http-429",
    "publisherUrl": "https://venturebeat.com/data/firecrawl-launches-alexandria-to-connect-your-ai-agents-to-more-than-550-specialized-data-sources",
    "evidence": [],
@@ -33629,7 +33629,7 @@
    "attempts": 2
   },
   "aebe781be4ee": {
-   "checkedAt": "2026-11-30T19:25:46.517Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:http-429",
    "publisherUrl": "https://www.startribune.com/child-development-safety-artificial-intelligence-powered-toys-ads/601927681",
    "evidence": [],
@@ -35261,22 +35261,22 @@
    "attempts": 1
   },
   "b4f141f3dd50": {
-   "checkedAt": "2026-11-29T15:39:09.962Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.newsnationnow.com/business/nvidia-jensen-huang-ai-economy-payman-zamani/",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "bc3cc615748a": {
-   "checkedAt": "2026-11-29T15:39:09.962Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.hackster.io/news/build-an-openclaw-compatible-robot-arm-using-bambu-cyberbrick-parts-cd38e28c5659",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "415d5eb08e72": {
    "checkedAt": "2026-11-29T15:39:09.962Z",
@@ -35311,13 +35311,13 @@
    "attempts": 1
   },
   "1bb8b496c615": {
-   "checkedAt": "2026-11-29T15:39:09.962Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:no-date",
    "publisherUrl": "https://superpowerdaily.com/events/supabase-builder-day-san-francisco-d6eadc73-cdd8-41d7-87dc-01b73bb909f7",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "9be81a2cbee9": {
    "checkedAt": "2026-11-29T15:39:09.962Z",
@@ -35416,13 +35416,13 @@
    "attempts": 1
   },
   "65a1b54d313a": {
-   "checkedAt": "2026-11-29T15:39:09.962Z",
+   "checkedAt": "2026-12-02T02:52:59.276Z",
    "status": "page:http-403",
    "publisherUrl": "https://app.dealroom.co/news/note/distilling-us-ai-models-gets-harder-as-z-ai-s-glm-5-5-slips-and-moonshot-turns-to-google-and-meta-models-reuters-reports",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "6c1a9cc861da": {
    "checkedAt": "2026-11-29T15:39:09.962Z",
@@ -36198,6 +36198,854 @@
     }
    ],
    "realDate": "2026-11-20T17:27:27.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "95314907d0b9": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.businessinsider.com/dating-app-social-network-startup-read-pitch-decks-used-2024-10",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-26T15:57:32.235Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-26T15:57:32.235Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "bf5df6f460f4": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:no-date",
+   "publisherUrl": "https://www.theglobeandmail.com/investing/markets/markets-news/Newsfile/9014388/global-infinity-labs-launches-standardised-model-context-protocol-mcp-data-infrastructure-to-power-autonomous-enterprise-ai-agents/",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "9b3373364a3a": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.tradingview.com/news/binance_news:d701a8204094b:0-stripe-completes-acquisition-of-ai-model-routing-platform-openrouter/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-10T19:31:30.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-10T19:31:30.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "0d1c41c2d1fe": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quantumcomputingreport.com/nvidia-demonstrates-groq-3-lpx-quantum-error-correction-decoding-and-expands-ecosystem-partnerships-at-gtc-d-c/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T19:45:53.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T19:45:53.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "506b75c8ec0f": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.biggo.com/podcast/dbcfb4eee5c2fe31",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T15:00:16.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T15:00:16.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "f8a857f70563": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://www.marktechpost.com/2026/11/10/anthropic-claude-fable-5-2-mythos-5-2-release/",
+   "evidence": [
+    {
+     "kind": "url",
+     "date": "2026-11-10T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-10T00:00:00.000Z",
+   "via": "url-path",
+   "attempts": 1
+  },
+  "3944c791e320": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-02T01:11:36.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-02T01:11:36.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "748986fe1ab6": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://tech.yahoo.com/ai/meta-ai/articles/venice-joins-nous-research-hermes-194743751.html",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T19:47:43.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T19:47:43.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "a535836246fe": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://cryptorank.io/price/zai-tokenized-bstocks/analytics",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "066a84bfaee6": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://winbuzzer.com/2026/12/01/cursor-becomes-grok-build-with-a-rebuilt-ai-coding-workspace-xcxwbn/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T19:39:46.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-01T19:39:46.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "88f55f00bb5d": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:http-401",
+   "publisherUrl": "https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "29e4fc42207b": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T17:06:31.172Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T17:06:31.172Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "4b253b9bb5d4": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T16:48:27.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-01T16:48:27.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "cfb66409c882": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:http-401",
+   "publisherUrl": "https://www.barrons.com/articles/coreweave-nebius-stocks-soaring-nvidia-2f053a2e",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "5227a5a0f175": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://thenewstack.io/runpod-hybrid-cloud-gpus/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T14:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T14:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "547d49b7f02e": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://www.technology.org/2026/12/01/agent-skills-github-trending-claude-bughunter-n8n-nod/",
+   "evidence": [
+    {
+     "kind": "url",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-01T00:00:00.000Z",
+   "via": "url-path",
+   "attempts": 1
+  },
+  "6d623269da06": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:http-404",
+   "publisherUrl": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "evidence": [
+    {
+     "kind": "url",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-01T00:00:00.000Z",
+   "via": "url-path",
+   "attempts": 1
+  },
+  "35397b5166bf": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.prnewswire.com/news-releases/runpod-hybrid-cloud-lets-ai-teams-run-all-their-compute-from-one-console-302953555.html",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T14:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T14:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "eefcd1c7ac6d": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://blogs.cisco.com/ai/safe-at-any-speed-cisco-ai-defense-on-nvidia-groq-3-lpx",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T13:47:50.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T13:47:50.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "050260b5e943": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T19:58:05.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T19:58:05.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "3cfa5bdad0ca": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://creativestrategies.com/research/nvidia-gtc-washington-nemotron-4-orbital-compute-groq-lpx/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T12:58:50.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T12:58:50.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "97256fb7c67f": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://cryptobriefing.com/nvidia-groq-3-lpx-quantum-error-correction/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T11:39:20.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T11:39:20.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "d4eb71721495": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.biggo.com/news/58805447-b165-4832-a745-004ab017830a",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T12:25:19.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T12:25:19.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "a4dd7c72051c": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quantumzeitgeist.com/quantum-decoding-speeds-14x-nvidia-groq/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T10:35:01.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T10:35:01.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "07b36b155eab": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T10:00:02.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T10:00:02.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "a8aab050e406": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T08:45:05.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T08:45:05.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "e613e7b44212": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://hackernoon.com/vercel-board-is-what-happens-when-ai-coding-agents-get-their-own-slack",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T00:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "fd99caa339a2": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://explainx.ai/blog/gray-swan-frontier-hazard-tracker-reward-hacking-december-2026",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-01T00:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-01T00:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "3a3d5eb4265d": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T23:53:04.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-11-30T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T23:53:04.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "fe3cd402cdd1": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T23:52:43.000Z",
+     "via": "meta:article:published_time",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T23:52:43.000Z",
+   "via": "meta:article:published_time",
+   "attempts": 1
+  },
+  "afc6387749f1": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T23:08:05.414Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T23:08:05.414Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "e01bc2952f43": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.newsbreak.com/crafting-your-home-355087212/5039269190217-an-indiana-student-designed-the-santa-claus-postmark-that-goes-onto-holiday-cards-starting-december-1",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T22:18:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T22:18:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "e05cf070c081": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.investors.com/news/coreweave-nebius-nasdaq-100-reconstitution-nvidia-anthropic-gm-strategy/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-28T16:31:53.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-28T16:31:53.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "1f5e7cedf8cd": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.theadvocates.org/the-billion-dollar-one-person-business-is-getting-closer/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T22:45:32.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T22:45:32.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "dc626ad47b66": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T21:53:34.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T21:53:34.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "0917269340b6": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T20:09:28.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-11-30T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T20:09:28.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "4150998d5cd3": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quasa.io/video/airial-ai-travel-planner-personalized-itineraries-social-media-trip-planning",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T20:07:00.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T20:07:00.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "d35b49013dd9": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quasa.io/video/traini-ai-dog-companion-with-behavior-insights-personalized-training",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T19:58:12.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T19:58:12.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "cca0837400b2": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quasa.io/video/athletedata-ai-training-coach-adaptive-plans-proactive-messaging",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T20:02:38.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T20:02:38.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "1c3bb0158d4c": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quasa.io/video/zoowork-ai-agent-platform-workflow-automation-business-tool-integrations",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T19:53:43.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T19:53:43.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "9e9de2621d9b": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quasa.io/video/slidespeak-ai-presentation-maker-document-summaries-editable-powerpoint-exports",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T19:39:38.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T19:39:38.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "8695d5278870": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://quasa.io/video/flowith-visual-ai-workspace-branching-canvases-reusable-knowledge",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T19:25:00.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T19:25:00.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "d4563f0dc293": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-gain-6-despite-160325517.html",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T16:03:25.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T16:03:25.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "ea06487bdf3e": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.biggo.com/news/dbcfb4eee5c2fe31",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T17:08:25.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T17:08:25.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "7a8efe987fab": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://runtimewire.com/article/startup-spotlight-minimal-ai-wants-support-teams-managed-by-talking-to-an-ai",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T18:29:45.667Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T18:29:45.667Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "6089995ef6d8": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:no-date",
+   "publisherUrl": "https://www.forbes.com/profile/retell-ai/",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "c5e04034fe98": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.koreatimes.co.kr/amp/opinion/20261130/chips-too-big-to-fail",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T02:40:04.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-11-30T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-30T02:40:04.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "81d1bbce4a87": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.hyundaimotorgroup.com/en/story/hyundai-motor-group-california-proving-ground-vehicle-testing",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-30T04:10:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-30T04:10:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "f7cce2c4f07d": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-29T15:59:33.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-29T15:59:33.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "6fd08d88aea6": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-29T09:35:23.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-29T09:35:23.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "d5620f6602ec": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "page:no-date",
+   "publisherUrl": "https://sg.finance.yahoo.com/quote/DOCN/news/",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "1be158d05af6": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-28T20:45:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-11-28T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-11-28T20:45:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "da16eed030a6": {
+   "checkedAt": "2026-12-02T02:52:59.276Z",
+   "status": "ok",
+   "publisherUrl": "https://www.tradingview.com/news/coinmarketcal:77267ff17094b:0-sahara-ai-unlocks-at-least-72-4-million-sahara-26-nov-2027/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-27T09:00:08.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-27T09:00:08.000Z",
    "via": "json-ld",
    "attempts": 1
   }
