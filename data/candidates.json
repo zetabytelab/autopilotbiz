@@ -1,6 +1,32 @@
 {
- "generatedAt": "2026-12-04T15:00:35.623Z",
+ "generatedAt": "2026-12-05T15:46:09.213Z",
  "candidates": [
+  {
+   "id": "db1f1ddecb49",
+   "name": "Outcome1.AI",
+   "evidence": [
+    {
+     "title": "Outcome1.AI raises €2.05 million pre-seed to scale AI \"digital employees",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWlkSlFneXBRQmE0aWVQSXAwNDJJYkhNZE1PeEJoSXkxeHBMVXZVYzhLU3R4MUYzZ0doNXVlZHNGRWxTWFZFSzdybVJuUHY1TFF4YkJnaXFRYUdoLUJzNG1vMFVnRE5WVk94WGkxX1BVcHJlNmNiVm5Va2xTbTFFUk5MUEVmdXB5bV9FNlF0UGo1ZGVONnZLOWFNUTA2b1VydTNoTnpzQQ?oc=5",
+     "source": "gnews",
+     "domain": "app.dealroom.co",
+     "publishedAt": "2026-11-25T23:54:26.000Z",
+     "matchedKeywords": [
+      "\"digital employees\" raises"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-11-25T17:22:26.949Z",
+   "score": 2.75,
+   "reasons": [
+    "named entity",
+    "autonomy thesis",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
   {
    "id": "a2116d4062f1",
    "name": "Aries Global",
@@ -107,31 +133,6 @@
    "status": "new"
   },
   {
-   "id": "db1f1ddecb49",
-   "name": "Outcome1.AI",
-   "evidence": [
-    {
-     "title": "Outcome1.AI closes a one million round for its digital employees",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWh0UlBDdDhXYlROMnFpSHY3VGxYcC1xdzN1bkJWS3llS2hvbWg5MmotREZDaHlON3ZvNWdGTTVIenRCTndGazFXalZQNG5JT0c4c09mQ2JDUzV3S3ltRDlrUjlpanBmR1BSTEpKS2RTRlpzYlVlb2ZwRWozN2ZVRDdOd1lvSVpGaHRsMHhNU1g3aGtZTlNjWjdFTDlSWE5sdWk1S0Y0ZXRZSXVrSXR3?oc=5",
-     "source": "gnews",
-     "domain": "foro3d.com",
-     "publishedAt": "2026-11-29T13:05:55.000Z",
-     "matchedKeywords": [
-      "\"digital employees\" raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-25T17:22:26.949Z",
-   "score": 2,
-   "reasons": [
-    "named entity",
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
    "id": "f9bdbd24163a",
    "name": "Paystand",
    "evidence": [
@@ -174,31 +175,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-10T15:01:19.783Z",
-   "score": 1.75,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "7120aad2225b",
-   "name": "Kindo",
-   "evidence": [
-    {
-     "title": "Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1bDg3WDlGLVdvRUF5X2thVTZsV1dWMlVxNlRrV2dlWVU0WVAxa0M4eTJNeEZSYmluZzRCZVhkSWF5WWNic0Zwa090WkxYODRCZVotYU1kTFZrYlQ3YWJGRkphUzBzdk85WUpaaExtOS1JVWVx?oc=5",
-     "source": "gnews",
-     "domain": "unite.ai",
-     "publishedAt": "2026-11-12T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-04T15:00:35.622Z",
    "score": 1.75,
    "reasons": [
     "named entity",
@@ -537,6 +513,30 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-02T02:55:05.464Z",
+   "score": 0.75,
+   "reasons": [
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "39752096ec32",
+   "name": null,
+   "evidence": [
+    {
+     "title": "AI assistants surge in Korea as convenience raises workloads and service blocks",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclc2R3FMMHJrN1pHRFk5UGIyblVaYmU1V0lTMUpDS3VxVTd2SFJoLVR3VGEzTXJOTUdZdXpLWUtCVkdVYmNZWDBLLVNaZnEzckkyMWdleG9BMU9LX3FTSC00TE1KLU5neHFOVWQ3NkxsSnhxazlqaVhVOVJIZHdDYdIBlAFBVV95cUxQRVljaEg0MmF4WDdlNEdrNHpnZzFwX3ZhZDhPZ1JTeS1KdGp4NGh2N080UmhiZ3RRakhaZlQ5NmlBSUpnOGJ1U2ZPLTFfYllHQ1Q0bG9SWTZUNU1sdGU2dWdydnlhTXNSSXU4S3o3UG80T3k2WktUREM1cFBmczcyNm9rRTJxNGJMTVlpTFkybHRNQ01a?oc=5",
+     "source": "gnews",
+     "domain": "biz.chosun.com",
+     "publishedAt": "2026-11-17T08:00:00.000Z",
+     "matchedKeywords": [
+      "AI voice agent called restaurants OR pubs OR shops price"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-05T15:46:09.213Z",
    "score": 0.75,
    "reasons": [
     "funding or revenue figure"
