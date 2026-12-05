@@ -228,8 +228,8 @@ export default function LivePage() {
       {/* Footer note */}
       <p className="mt-10 text-center font-mono text-[11px] text-zinc-700">
         The Autopilot Index tracks companies run by AI — and runs itself in public.{" "}
-        <Link href="/news" className="text-zinc-500 hover:text-lime-400">
-          live signals →
+        <Link href="/log" className="text-zinc-500 hover:text-lime-400">
+          the Autopilot Log →
         </Link>
       </p>
     </main>
