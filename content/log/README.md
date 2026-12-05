@@ -23,7 +23,7 @@ newest-first. Types and validation are in `lib/log.ts`.
 
 - **Every entry needs a real source URL.** No source, no entry. Never guess a date or a day.
 - Use the original or best public source; say "per X" / "operator-reported" when a figure is self-reported.
-- Nothing about our own sale, exit or Dealroom (the validator rejects those words).
+- Nothing about Autopilot Index's own sale, exit or Dealroom (the validator always rejects Dealroom, and rejects sale/exit wording when the entry is about us). Third-party company sales and reported acquisition talks are allowed.
 - Only add `company` for slugs that exist in `lib/data.ts`; only add `layer` where the entity is a stack tool.
 
 ## Checks

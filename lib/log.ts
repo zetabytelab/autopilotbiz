@@ -77,8 +77,12 @@ function isRealHttpsUrl(value: string): boolean {
   }
 }
 
-// Public-positioning guard (AGENTS.md): the Log never mentions our own sale/exit or Dealroom.
-const FORBIDDEN = /dealroom|\b(sale|exit)\b/i;
+// Public-positioning guard (AGENTS.md): the Log never mentions Autopilot Index's
+// own sale or exit, or Dealroom. Third-party company sales and acquisition talks
+// are allowed. "Dealroom" is always blocked (it is our product, not a news beat).
+const DEALROOM_RE = /dealroom/i;
+const SALE_EXIT_RE = /\b(sale|exit)\b/i;
+const OUR_SALE_RE = /autopilot\s*index|autopilotindex|\bour\s+(own\s+)?(sale|exit)\b/i;
 
 /** Returns a list of human-readable problems; empty means valid. */
 export function validateLogEntries(entries: readonly LogEntry[], now = new Date()): string[] {
@@ -108,7 +112,10 @@ export function validateLogEntries(entries: readonly LogEntry[], now = new Date(
     }
     if (e.layer !== undefined && !layerKeys.has(e.layer)) bad(`unknown layer "${e.layer}" (allowed: ${[...layerKeys].join(", ")})`);
     if (!e.company && !e.tool && !e.subject?.trim()) bad("needs an entity: company, tool or subject");
-    if (FORBIDDEN.test(`${e.title} ${e.summary} ${e.source?.name ?? ""} ${e.source?.url ?? ""}`)) bad("must not mention Dealroom, a sale or an exit");
+    const wording = `${e.title} ${e.summary} ${e.subject ?? ""} ${e.source?.name ?? ""} ${e.source?.url ?? ""}`;
+    if (DEALROOM_RE.test(wording)) bad("must not mention Dealroom");
+    // sale/exit is fine for third-party companies; blocked when the entry is about us.
+    if (SALE_EXIT_RE.test(wording) && OUR_SALE_RE.test(wording)) bad("must not mention Autopilot Index's own sale or exit");
   });
   return errors;
 }

@@ -41,10 +41,30 @@ test("layer must match the tool's stack category", () => {
   assert.ok(validateLogEntries([{ ...good, tool: "Pion", layer: "data" }]).length);
 });
 
-test("the Log never mentions Dealroom, a sale or an exit", () => {
+test("the Log never mentions Dealroom, or Autopilot Index's own sale or exit", () => {
+  // Dealroom is always blocked, including in a third-party entry.
   assert.ok(validateLogEntries([{ ...good, summary: "Dealroom listing update." }]).length);
-  assert.ok(validateLogEntries([{ ...good, title: "Plans an exit" }]).length);
-  for (const e of LOG_ENTRIES) assert.doesNotMatch(JSON.stringify(e), /dealroom|\b(sale|exit)\b/i);
+  assert.ok(validateLogEntries([{ ...good, company: "base44", title: "Base44 on Dealroom" }]).length);
+  // Our own sale/exit is blocked, even if a company/subject is also set.
+  assert.ok(validateLogEntries([{ ...good, title: "Autopilot Index plans an exit" }]).length);
+  assert.ok(validateLogEntries([{ ...good, subject: "The Autopilot Index", title: "Plans a sale" }]).length);
+  assert.ok(validateLogEntries([{ ...good, summary: "Details of our sale." }]).length);
+  // Third-party sales and reported acquisition talks are allowed.
+  assert.deepEqual(
+    validateLogEntries([{ ...good, company: "base44", title: "Base44 sale to Wix", summary: "A completed exit, per the source." }]),
+    [],
+  );
+  assert.deepEqual(
+    validateLogEntries([{ ...good, company: "listen-labs", title: "Reportedly in talks to be acquired", summary: "Talks are not a closed deal." }]),
+    [],
+  );
+  // Seeded entries may mention third-party sales, but never Dealroom or our own sale/exit.
+  for (const e of LOG_ENTRIES) {
+    const text = `${e.title} ${e.summary} ${e.subject ?? ""} ${e.source?.name ?? ""} ${e.source?.url ?? ""}`;
+    assert.doesNotMatch(text, /dealroom/i);
+    assert.doesNotMatch(text, /autopilot\s*index/i);
+    assert.doesNotMatch(text, /\bour\s+(own\s+)?(sale|exit)\b/i);
+  }
 });
 
 test("date helper accepts YYYY-MM-DD and YYYY-MM only", () => {

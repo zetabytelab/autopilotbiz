@@ -59,6 +59,19 @@ export const LOG_ENTRIES: LogEntry[] = [
     layer: "agents",
     source: { name: "Andon Labs — why we built Pion", url: "https://andonlabs.com/blog/why-we-built-pion" },
   },
+
+  {
+    id: "2026-09-09-listen-labs-salesforce-talks",
+    date: "2026-09-09",
+    title: "Listen Labs is reportedly in talks to be acquired by Salesforce",
+    summary: "TechCrunch, citing Business Insider, reports Salesforce has held talks to buy Listen Labs for around $2 billion. The discussions are not finalized and may not result in a deal.",
+    type: "acquisition",
+    company: "listen-labs",
+    source: {
+      name: "TechCrunch",
+      url: "https://techcrunch.com/2026/09/09/ai-research-startup-listen-labs-scrubbed-a-1-5b-funding-round-for-salesforce-talks/",
+    },
+  },
   {
     id: "2026-08-14-andon-market-balance",
     date: "2026-08-14",
@@ -348,6 +361,19 @@ export const LOG_ENTRIES: LogEntry[] = [
     company: "gamma",
     source: { name: "Gamma", url: "https://gamma.app/insights/how-we-built-a-usd100m-business-differently" },
   },
+  {
+    id: "2025-06-18-base44-acquired-by-wix",
+    date: "2025-06-18",
+    title: "Base44 is acquired by Wix for $80M cash",
+    summary: "TechCrunch reports that Maor Shlomo sold the six-month-old, bootstrapped company to Wix for $80 million in cash, which Wix confirmed.",
+    type: "acquisition",
+    company: "base44",
+    source: {
+      name: "TechCrunch",
+      url: "https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/",
+    },
+  },
+
   {
     id: "2025-06-delphi-series-a",
     date: "2025-06",
