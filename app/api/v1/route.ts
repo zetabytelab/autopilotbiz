@@ -6,7 +6,7 @@ export function GET() {
     name: "The Autopilot Index API",
     version: "v1",
     description:
-      "Read-only public API over The Autopilot Index: companies run by AI, their tech stacks, and the weekly editions. All data is public; no authentication required.",
+      "Read-only public API over The Autopilot Index: companies run by AI, their tech stacks, the weekly editions and the Autopilot Log of dated, sourced changes. All data is public; no authentication required.",
     documentation: `${API_BASE}/developers`,
     openapi: `${API_BASE}/openapi.json`,
     mcp: `${API_BASE}/mcp`,
@@ -15,6 +15,7 @@ export function GET() {
       company: `${API_BASE}/api/v1/companies/{slug}`,
       stack: `${API_BASE}/api/v1/stack`,
       editions: `${API_BASE}/api/v1/editions`,
+      log: `${API_BASE}/api/v1/log`,
     },
   });
 }

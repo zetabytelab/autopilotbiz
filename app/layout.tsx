@@ -74,10 +74,10 @@ export default function RootLayout({
                 Sponsor
               </Link>
               <Link
-                href="/news"
+                href="/log"
                 className="rounded-full border border-lime-400/40 bg-lime-400/10 px-3 py-1 font-medium text-lime-400 hover:bg-lime-400/20"
               >
-                News pulse
+                Log
               </Link>
             </div>
           </div>

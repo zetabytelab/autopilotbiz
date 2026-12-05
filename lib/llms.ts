@@ -22,7 +22,7 @@ It is a public media/reference index and structured data project, not currently 
 
 - [Home / Leaderboard](https://autopilotindex.com): the index of AI-run companies, their stacks and scores.
 - [Autopilot Pulse](https://autopilotindex.com/pulse): weekly editions on companies run by AI.
-- [News pulse](https://autopilotindex.com/news): de-duplicated daily signals from the AI-company beat.
+- [The Autopilot Log](https://autopilotindex.com/log): dated, sourced changes across AI-run companies and their stack, each with a source link. JSON: https://autopilotindex.com/api/v1/log (the old /news URL redirects here).
 - [Submit a company](https://autopilotindex.com/submit): add an AI-run company to the index.
 - [Pricing](https://autopilotindex.com/pricing): free — no paid tiers, no paywall.
 - [Sponsor Autopilot Pulse](https://autopilotindex.com/sponsor): one labelled sponsor per edition; founding rate $500 per edition (3 founding slots), then $750. Contact partners@autopilotindex.com.

@@ -57,6 +57,24 @@ const spec = {
         responses: { "200": { description: "A page of stack tools", content: { "application/json": { schema: { $ref: "#/components/schemas/StackList" } } } } },
       },
     },
+    "/log": {
+      get: {
+        operationId: "listLog",
+        summary: "List The Autopilot Log: dated, sourced changes across AI-run companies and their stack (newest first)",
+        parameters: [
+          { name: "type", in: "query", schema: { type: "string", enum: ["launch", "funding", "pricing", "acquisition", "index-added", "experiment", "report", "milestone"] } },
+          { name: "layer", in: "query", schema: { type: "string", maxLength: 40 }, description: "Stack layer key, e.g. agents, sandboxes." },
+          { name: "company", in: "query", schema: { type: "string", maxLength: 64 }, description: "Index company slug." },
+          { name: "q", in: "query", schema: { type: "string", maxLength: 120 } },
+          { name: "limit", in: "query", schema: { type: "integer", minimum: 1, maximum: 100, default: 50 } },
+          { name: "offset", in: "query", schema: { type: "integer", minimum: 0, maximum: 10000, default: 0 } },
+        ],
+        responses: {
+          "200": { description: "A page of log entries", content: { "application/json": { schema: { $ref: "#/components/schemas/LogList" } } } },
+          "400": { description: "Invalid query", content: { "application/json": { schema: { $ref: "#/components/schemas/Error" } } } },
+        },
+      },
+    },
     "/editions": {
       get: {
         operationId: "listEditions",
@@ -126,6 +144,8 @@ const spec = {
       },
       StackList: { type: "object", properties: { total: { type: "integer" }, items: { type: "array", items: { $ref: "#/components/schemas/StackTool" } } } },
       Edition: { type: "object", properties: { slug: { type: "string" }, number: { type: "integer" }, title: { type: "string" }, date: { type: "string" }, tldr: { type: "array", items: { type: "string" } }, url: { type: "string" } } },
+      LogEntry: { type: "object", properties: { id: { type: "string" }, date: { type: "string", description: "YYYY-MM-DD, or YYYY-MM when only the month is documented." }, title: { type: "string" }, summary: { type: "string" }, type: { type: "string" }, entity: { type: "string" }, company: { type: ["string", "null"] }, tool: { type: ["string", "null"] }, layer: { type: ["string", "null"] }, source: { type: "object", properties: { name: { type: "string" }, url: { type: "string" } } }, indexUrl: { type: ["string", "null"] }, url: { type: "string" } } },
+      LogList: { type: "object", properties: { total: { type: "integer" }, limit: { type: "integer" }, offset: { type: "integer" }, count: { type: "integer" }, items: { type: "array", items: { $ref: "#/components/schemas/LogEntry" } } } },
       EditionList: { type: "object", properties: { total: { type: "integer" }, items: { type: "array", items: { $ref: "#/components/schemas/Edition" } } } },
     },
   },
