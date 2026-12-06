@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:46:09.213Z",
+ "generatedAt": "2026-12-06T15:47:46.335Z",
  "candidates": [
   {
    "id": "db1f1ddecb49",
@@ -106,6 +106,31 @@
    "status": "watchlist",
    "reviewNote": "Added to the index watchlist. $30M annualised revenue and a ~$2B Salesforce approach are real economics, but the company employs senior researchers alongside the AI moderator, so it fails 'agents execute, humans direct' today.",
    "reviewedAt": "2026-09-12T12:36:02Z"
+  },
+  {
+   "id": "ca3254d93b2d",
+   "name": "Veefin Solutions Limited",
+   "evidence": [
+    {
+     "title": "Veefin Solutions Limited Expands Its Enterprise Software Business with The AI Operating System and AI Employees; Launches veefin.ai",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjc0WGZ0dlVkVWJBT2ZqMkFvcDBwYnRKWTRONXFDUFJDVzY2bDZyUHhORWlPU0dkQjdJcXh6SXQ0OHlRUFd5eUo5Ri14ME5acldoUnJSSUIxd21ZeHNDWUtzT2ZTSlZqWmozNTdscmJnNnVXVDlZRXE5R2xpUUcyaVpRQTNwNUppY05DTzV5OUVYZ2hnaTgxSlNHZHdMZlF6OHl4TlBOOExPQjA?oc=5",
+     "source": "gnews",
+     "domain": "finance.yahoo.com",
+     "publishedAt": "2026-11-18T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-06T15:47:46.334Z",
+   "score": 2,
+   "reasons": [
+    "named entity",
+    "autonomy thesis"
+   ],
+   "status": "new"
   },
   {
    "id": "5e5c94184453",
@@ -321,30 +346,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-11T14:32:40.962Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "39121a6ad9a6",
-   "name": "Searchlight Awards",
-   "evidence": [
-    {
-     "title": "Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZTNDcGdxdUJOMmRWUkdNbFF1U0MxekdiZVY2WTNhalRIMjRMV1dLV3JXUWdtSVFLSVRJd3E1aGFiZ01KWHRWQzl6RzQ2dC1fRnZXNEZlbS1yN3Y1elFOV0VEc2ZpbU94VEJncjJvbWVldXdzTFdHN0ZPd050c0Z1WXNjMkZWZHdCS0gxQlRJX3R3Q3JUdXF0TTF1OUZnV29kUU56a3pmWGE3TnBBclZXRTZadmJHc29DeTI5c29QcTRxYzJmNXFhUnZlNF9nLVhLRFY1cnlvYXJvNG5oNW1sQ2c2d1U2WWlQRFI0Q3F3XzJ6Q2EzTGFwd21LQW5zUQ?oc=5",
-     "source": "gnews",
-     "domain": "01net.it",
-     "publishedAt": "2026-12-03T17:00:00.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-04T15:00:35.622Z",
    "score": 1,
    "reasons": [
     "named entity"
@@ -576,6 +577,38 @@
    "status": "new"
   },
   {
+   "id": "7be8ed4869bb",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Could One Person and AI Build a Billion-Dollar Company?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFEbzVKYlZjVDVoVUVOSTVTOS00dTNjc1JzdVhzaHEwS1NzS1dTS3Fsa2RhVkgyUWJqREcyQ01qRVdPOXZFcThsVkE3RFBJZEZobmlwMy1adTV1Vkt0X0lwdmhlWXRKN2RMOURULUtzRy1hYkttMEt4Zm90MkpURjhuT2ZBcS1nTjhqQWpvQ3RUa3lQM3VkZEJR?oc=5",
+     "source": "gnews",
+     "domain": "danamic.org",
+     "publishedAt": "2026-11-30T06:33:17.000Z",
+     "matchedKeywords": [
+      "\"one-person unicorn\""
+     ]
+    },
+    {
+     "title": "Could One Person and AI Build a Billion-Dollar Company?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFEbzVKYlZjVDVoVUVOSTVTOS00dTNjc1JzdVhzaHEwS1NzS1dTS3Fsa2RhVkgyUWJqREcyQ01qRVdPOXZFcThsVkE3RFBJZEZobmlwMy1adTV1Vkt0X0lwdmhlWXRKN2RMOURULUtzRy1hYkttMEt4Zm90MkpURjhuT2ZBcS1nTjhqQWpvQ3RUa3lQM3VkZEJR?oc=5",
+     "source": "gnews",
+     "domain": "danamic.org",
+     "publishedAt": "2026-11-30T06:33:17.000Z",
+     "matchedKeywords": [
+      "\"solo founder\" AI agents raises"
+     ]
+    }
+   ],
+   "coverage": 2,
+   "publishers": 1,
+   "firstSeen": "2026-12-06T15:47:46.335Z",
+   "score": 0,
+   "reasons": [],
+   "status": "new"
+  },
+  {
    "id": "074966636f69",
    "name": null,
    "evidence": [
@@ -598,6 +631,28 @@
    "status": "new"
   },
   {
+   "id": "4c1df2051cd1",
+   "name": null,
+   "evidence": [
+    {
+     "title": "RaiseDesk Details Founder-First Design for Its Agentic Fundraising Operating Platform",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQczM5NldEQkNTWWlvSlZ0Vl8zMFNpQWxEMjZ5SGJ1bnJJVGNaV19kZUhpVDFiNDJqZ3JjV1RNd3VaSmNwMXdCZFVSS0NVX1UxVzAwZDdYTkhqbm81MW44S2dtY21fc0I3OWplWXU4TnNWRkJQMkl1cHVmRkxSeS1tMjcwdS11TUdBaDM1YVowVXBsTU5oOE02Wi1qTDVUYlVNSlNDcVZR?oc=5",
+     "source": "gnews",
+     "domain": "finance.yahoo.com",
+     "publishedAt": "2026-12-04T20:33:00.000Z",
+     "matchedKeywords": [
+      "\"agent-run\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-06T15:47:46.335Z",
+   "score": 0,
+   "reasons": [],
+   "status": "new"
+  },
+  {
    "id": "44245748a3f3",
    "name": null,
    "evidence": [
@@ -615,50 +670,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-30T19:27:52.714Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "04c1d047471f",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Venmo Co-Founder's JellyJelly App Adds Encrypted Face Verification As AI Bots Clear Captcha Tests",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1BQQzBkUWJjalVFNTVRQ0haN015Wnl5OW43UkpGZjh5WTUzOUJibzZPTU1KM0dwVWtWbjlyNG5mUmw4NGM1d3RnX0N3cDBHdjMwc2NxVFlfMDh5YVVkeG1FSU0zZWhodWc2TWh0bWFJM25rMkVQNTJ4U25VTzhvWmNndW1GNlRMU011c05zTTBacGNPbGVFV1dVUlI3SzE0dk1kMTZjSEpHcFhlRDQ5SVp4YUhjZHBVRVV2ckJ6UUpveVdobl9GTVNuNjZsMmhV?oc=5",
-     "source": "gnews",
-     "domain": "benzinga.com",
-     "publishedAt": "2026-11-16T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-27T16:48:08.086Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "a491822582b3",
-   "name": null,
-   "evidence": [
-    {
-     "title": "The Guinndex: A simple question turned AI experiment - EU-Startups",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTl9ZblEtSlI5cjZxNzJsSnlsNXJpZHQ1d21oajMxQ1I5YnhneWx2V25QUkZISk1zeWJBMGZFVjN3TlpZMGpUeVZRMFpVSG1HbGZlTkRGcHNKcS1MNVgwajZZaGZZeUM2WGdHbWJBemVnbVVkTUdhdG1NT0JNemJ1cG5XT2JmOWszaE5qLWt3RWtnZw?oc=5",
-     "source": "gnews",
-     "domain": "eu-startups.com",
-     "publishedAt": "2026-11-13T08:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-03T07:43:14.600Z",
    "score": 0,
    "reasons": [],
    "status": "new"
