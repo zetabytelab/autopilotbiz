@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:47:46.335Z",
+ "generatedAt": "2026-12-07T19:51:46.433Z",
  "candidates": [
   {
    "id": "db1f1ddecb49",
@@ -108,31 +108,6 @@
    "reviewedAt": "2026-09-12T12:36:02Z"
   },
   {
-   "id": "ca3254d93b2d",
-   "name": "Veefin Solutions Limited",
-   "evidence": [
-    {
-     "title": "Veefin Solutions Limited Expands Its Enterprise Software Business with The AI Operating System and AI Employees; Launches veefin.ai",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUjc0WGZ0dlVkVWJBT2ZqMkFvcDBwYnRKWTRONXFDUFJDVzY2bDZyUHhORWlPU0dkQjdJcXh6SXQ0OHlRUFd5eUo5Ri14ME5acldoUnJSSUIxd21ZeHNDWUtzT2ZTSlZqWmozNTdscmJnNnVXVDlZRXE5R2xpUUcyaVpRQTNwNUppY05DTzV5OUVYZ2hnaTgxSlNHZHdMZlF6OHl4TlBOOExPQjA?oc=5",
-     "source": "gnews",
-     "domain": "finance.yahoo.com",
-     "publishedAt": "2026-11-18T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-06T15:47:46.334Z",
-   "score": 2,
-   "reasons": [
-    "named entity",
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
    "id": "5e5c94184453",
    "name": "Shaffra",
    "evidence": [
@@ -200,6 +175,31 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-10T15:01:19.783Z",
+   "score": 1.75,
+   "reasons": [
+    "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "495808b89204",
+   "name": "Hoid Inc.",
+   "evidence": [
+    {
+     "title": "Hoid Inc. raises $7.8M to automate AI model optimization",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01aFY0ZVBZTGdHbHlMcXNJZ3hWR09OVEt2b1FuZDZxemwzczdJXzZtYXBNY2ZRVXAyTEZvRF8wbUVVY0JPeHNtX3NXczVxc0FKLXE2anB4QlFNakEwWGd4SG1Gbkp6dTRNS2ZfQ3ZEUVRaejVu?oc=5",
+     "source": "gnews",
+     "domain": "cryptobriefing.com",
+     "publishedAt": "2026-12-07T13:04:50.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-07T19:51:46.432Z",
    "score": 1.75,
    "reasons": [
     "named entity",
@@ -497,30 +497,6 @@
    "status": "rejected"
   },
   {
-   "id": "610a79c70076",
-   "name": null,
-   "evidence": [
-    {
-     "title": "AI startup accuses former CEO of using $1.2 million in company stock proceeds to fund a $2.7 million wate",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQb1pxYldaY2JWaTJhcXRaNlZQUWpZdEhhTDRRc0NMbXNqXzZVRmlXNFF6eW83NXVKcHl2R1ExZzFtci1nZGw5Yy0zaTdjNTFzdzRfZ3N2aXFhSWdzb3UwN1BTLWx3ekQwbGtSTHVIZkxoSU04N2JSUFlwWHNxZ3A3WjdVb0pKZlRVMkxmWDZyWW1fWkRfdWRSb0tteUhBSUU2ZUpoQnJzMTIxNWxvc0I1WHM1VkdiU1hHdGozV0p0NHp3MURYX3dYVnNWZ29iYjRwQ3poaDZPeVVsa2UtTzhkVkR6dnZzeUVIckdzcjVoejJveldWcWpQREk2eUJQS0V0VEhhSUktU2d2TWRVZGRCX0NhcEV1THBTbmtWSzBKX0xNaFnSAagCQVVfeXFMTURRZ0xZUzJzLW9hRHRmV3FSOTJ1S2FIMHhELUZUemNlclIzYjlQbVIzRTFvQ1VkMHgxRGJPTWE4cVBnMVRnWTQzeHlFV25sX2d0QVFmUWRIanVDWEt4NnRHRmNfeFkzRmliR1g5S2FUU3JKWUtvekdQemZyTjZFRmdrUnhJZ0plbFRJUmNJVHJLX3VLcWszaTl6Q3otb01pWC1RYlZoYjNMU0RYVmJscWtKMXpRb3pDMC1SX29JV3ZNNlVtRVoxT1N4UjVmR3RramtoaU5QZlVndG5sTlRORnNTY1BvWWI0S1ZDUzJqTTZuVmd6MU5RTjBYUEVWNFhFV2NnUXVPcWU3MFZxSlRueWN1amJVTVhtN3JGekZ2QnFITWlSZ0tiZWc?oc=5",
-     "source": "gnews",
-     "domain": "timesofindia.indiatimes.com",
-     "publishedAt": "2026-12-01T11:58:00.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-02T02:55:05.464Z",
-   "score": 0.75,
-   "reasons": [
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
    "id": "39752096ec32",
    "name": null,
    "evidence": [
@@ -609,23 +585,23 @@
    "status": "new"
   },
   {
-   "id": "074966636f69",
+   "id": "3deb0b143891",
    "name": null,
    "evidence": [
     {
-     "title": "AI Fuels Solo Entrepreneur Boom as Startups Ditch Hiring",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2hlYV9hMFIyREQ4aTBmUC1kakp5RWFqSlVVZ3BJWXp5Um43UGo1VFFGd0JsM3ZRU0wyeGQ5d2NDZUdrM1F4dWlBZ21rT05FS0NsMTM0a2w5aXBvZ1dYODJzX2cyamNBUmd0bFQ1ODM0RkFHVWpMdGkzVzI3SGNhSFU3dFRUbXpzaHV2N2JuSmpVRFk?oc=5",
+     "title": "‘I thought I was in control’: An AI founder learns what happens when you delegate too much",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GQWRUaGxKbjNVWTRrM19iME9IcmJhb3ZNMG1XNTZJUHJwLVpQZW54UERHNEJGLW9TNkhVT1ZsZ2k1TThKU003STIxNTZhU0VzQ3ZrQXJ6dGJ3Y3JYRE1yR2pxSDh0ZDlzRElHc19yWUY?oc=5",
      "source": "gnews",
-     "domain": "techbuzz.ai",
-     "publishedAt": "2026-11-07T08:00:00.000Z",
+     "domain": "fortune.com",
+     "publishedAt": "2026-12-07T12:08:00.000Z",
      "matchedKeywords": [
-      "\"zero employees\" startup AI"
+      "\"AI employees\" startup"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-11-14T13:40:09.637Z",
+   "firstSeen": "2026-12-07T19:51:46.433Z",
    "score": 0,
    "reasons": [],
    "status": "new"
@@ -648,6 +624,28 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-06T15:47:46.335Z",
+   "score": 0,
+   "reasons": [],
+   "status": "new"
+  },
+  {
+   "id": "35a50871385f",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Emergent and Google Launch AI-Run Ad Campaigns for Businesses",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSnJkZ2JMMXNadE5VSllVRjRvbXhsMzBReGQ2TWI4OEFlWUJHQ2lyczI3WDdDQm5ER2ljbE80NDd5YnM2R2tLRjNaT20xNjlDU2IxWlktbVJ1S2ZMdHVEUkpMSDVNdWxQa3B5SmhfWW5PS2JJUnBSbEdTWERpc0RYMWFpMEtieTNWa3ZaX0FsUU9MbzRv?oc=5",
+     "source": "gnews",
+     "domain": "martechcube.com",
+     "publishedAt": "2026-12-07T08:13:15.000Z",
+     "matchedKeywords": [
+      "\"AI-run business\""
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-07T19:51:46.433Z",
    "score": 0,
    "reasons": [],
    "status": "new"
