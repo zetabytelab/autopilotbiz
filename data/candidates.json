@@ -1,32 +1,6 @@
 {
- "generatedAt": "2026-12-09T21:17:12.273Z",
+ "generatedAt": "2026-12-10T23:01:14.368Z",
  "candidates": [
-  {
-   "id": "db1f1ddecb49",
-   "name": "Outcome1.AI",
-   "evidence": [
-    {
-     "title": "Outcome1.AI raises €2.05 million pre-seed to scale AI \"digital employees",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWlkSlFneXBRQmE0aWVQSXAwNDJJYkhNZE1PeEJoSXkxeHBMVXZVYzhLU3R4MUYzZ0doNXVlZHNGRWxTWFZFSzdybVJuUHY1TFF4YkJnaXFRYUdoLUJzNG1vMFVnRE5WVk94WGkxX1BVcHJlNmNiVm5Va2xTbTFFUk5MUEVmdXB5bV9FNlF0UGo1ZGVONnZLOWFNUTA2b1VydTNoTnpzQQ?oc=5",
-     "source": "gnews",
-     "domain": "app.dealroom.co",
-     "publishedAt": "2026-11-25T23:54:26.000Z",
-     "matchedKeywords": [
-      "\"digital employees\" raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-25T17:22:26.949Z",
-   "score": 2.75,
-   "reasons": [
-    "named entity",
-    "autonomy thesis",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
   {
    "id": "a2116d4062f1",
    "name": "Aries Global",
@@ -45,32 +19,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-02T02:55:05.463Z",
-   "score": 2.25,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure",
-    "strong outlet"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "cb20c9d8834d",
-   "name": "Proximal Ventures",
-   "evidence": [
-    {
-     "title": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
-     "url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/",
-     "source": "investor",
-     "domain": "techcrunch.com",
-     "publishedAt": "2026-11-10T20:47:05.000Z",
-     "matchedKeywords": [
-      "investor:techcrunch-vc"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-11T14:32:40.962Z",
    "score": 2.25,
    "reasons": [
     "named entity",
@@ -182,31 +130,6 @@
     "autonomy thesis"
    ],
    "status": "rejected"
-  },
-  {
-   "id": "830b13fd569f",
-   "name": "Skyfall AI",
-   "evidence": [
-    {
-     "title": "Skyfall AI launches \"AI CEO\" Steve and a $2M program to buy five more startups",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjYxOTRjZW5zczNxMWYySjlSdVhuQWlteThZb3hPQTFmeDVQZmE2eHlwVkc2NVVzcjY2Y1JacXNfdTBzMF9FbXRiOXNobVVqajhlS0pUTXZkZlFKbVlONlo3Mkx2TkFxWTJZdGY5QnpJaWFiQlRGOWZCVWtzOE82VG5IaWRSNDk3Q2N5dE0wNlZfWFBDRVFZbGZjdEUtNjNjdWEwM3VJRWhpU0ZuS0E?oc=5",
-     "source": "gnews",
-     "domain": "app.dealroom.co",
-     "publishedAt": "2026-11-10T04:10:41.000Z",
-     "matchedKeywords": [
-      "\"autonomous company\""
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-10T15:01:19.783Z",
-   "score": 1.75,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure"
-   ],
-   "status": "new"
   },
   {
    "id": "495808b89204",
@@ -452,30 +375,6 @@
    "status": "new"
   },
   {
-   "id": "184b08a74262",
-   "name": "ThunderPhone Launches",
-   "evidence": [
-    {
-     "title": "Voice AI Startup ThunderPhone Launches v3 Architecture and Zeus, an Agentic Harness for Phone Agents",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMUphT0ZNRmg4aTl3MW4xZE5uSTJ3M1ZlUEZOOFBySjdMZzFQUTBIdjJldElZVW1hdWtpQkJoVHNyOUFmZVNyMnBmRUxseUQyNU5wUXNJLWtBeWZpekN1S3otdmFDZlpPemxPSHBOODNIRTNoNGFZbnZjUmdjT3o1SU9kUW9EM2FXS0I4RVhWQXNOc21rS2djWnV5V1hVYWpvb3huT1kxYWYwaTY4Q0hiWXM3Rld0YlVhUUNmdTloZHJzUHFCQW1obGtBSjVkaGp0VjRlZE84X0h3bll6UnJHOTJ3dEVNdEJwM1NB?oc=5",
-     "source": "gnews",
-     "domain": "prnewswire.com",
-     "publishedAt": "2026-11-10T13:36:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-03T07:43:14.599Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
    "id": "dc3b32d960fb",
    "name": null,
    "evidence": [
@@ -596,6 +495,30 @@
    "status": "rejected"
   },
   {
+   "id": "3e4e145bfb45",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Andon Labs gave 15 AI-run businesses $1k each, and none made a profit",
+     "url": "https://mlq.ai/news/andon-labs-gave-15-ai-run-businesses-1000-each-and-none-made-a-profit/",
+     "source": "hn",
+     "domain": "mlq.ai",
+     "publishedAt": "2026-12-10T13:56:02Z",
+     "matchedKeywords": [
+      "\"AI-run business\""
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-10T23:01:14.368Z",
+   "score": 0.75,
+   "reasons": [
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
    "id": "da2170c486b9",
    "name": null,
    "evidence": [
@@ -623,6 +546,38 @@
    "coverage": 2,
    "publishers": 1,
    "firstSeen": "2026-11-30T19:27:52.714Z",
+   "score": 0,
+   "reasons": [],
+   "status": "new"
+  },
+  {
+   "id": "7be8ed4869bb",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Could One Person and AI Build a Billion-Dollar Company?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFEbzVKYlZjVDVoVUVOSTVTOS00dTNjc1JzdVhzaHEwS1NzS1dTS3Fsa2RhVkgyUWJqREcyQ01qRVdPOXZFcThsVkE3RFBJZEZobmlwMy1adTV1Vkt0X0lwdmhlWXRKN2RMOURULUtzRy1hYkttMEt4Zm90MkpURjhuT2ZBcS1nTjhqQWpvQ3RUa3lQM3VkZEJR?oc=5",
+     "source": "gnews",
+     "domain": "danamic.org",
+     "publishedAt": "2026-11-30T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"one-person unicorn\""
+     ]
+    },
+    {
+     "title": "Could One Person and AI Build a Billion-Dollar Company?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFEbzVKYlZjVDVoVUVOSTVTOS00dTNjc1JzdVhzaHEwS1NzS1dTS3Fsa2RhVkgyUWJqREcyQ01qRVdPOXZFcThsVkE3RFBJZEZobmlwMy1adTV1Vkt0X0lwdmhlWXRKN2RMOURULUtzRy1hYkttMEt4Zm90MkpURjhuT2ZBcS1nTjhqQWpvQ3RUa3lQM3VkZEJR?oc=5",
+     "source": "gnews",
+     "domain": "danamic.org",
+     "publishedAt": "2026-11-30T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"solo founder\" AI agents raises"
+     ]
+    }
+   ],
+   "coverage": 2,
+   "publishers": 1,
+   "firstSeen": "2026-12-10T23:01:14.368Z",
    "score": 0,
    "reasons": [],
    "status": "new"
@@ -689,28 +644,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-07T19:51:46.433Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "04c1d047471f",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Venmo Co-Founder's JellyJelly App Adds Encrypted Face Verification As AI Bots Clear Captcha Tests",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1BQQzBkUWJjalVFNTVRQ0haN015Wnl5OW43UkpGZjh5WTUzOUJibzZPTU1KM0dwVWtWbjlyNG5mUmw4NGM1d3RnX0N3cDBHdjMwc2NxVFlfMDh5YVVkeG1FSU0zZWhodWc2TWh0bWFJM25rMkVQNTJ4U25VTzhvWmNndW1GNlRMU011c05zTTBacGNPbGVFV1dVUlI3SzE0dk1kMTZjSEpHcFhlRDQ5SVp4YUhjZHBVRVV2ckJ6UUpveVdobl9GTVNuNjZsMmhV?oc=5",
-     "source": "gnews",
-     "domain": "benzinga.com",
-     "publishedAt": "2026-11-16T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-08T18:43:22.592Z",
    "score": 0,
    "reasons": [],
    "status": "new"
