@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T23:01:14.368Z",
+ "generatedAt": "2026-12-11T23:43:10.710Z",
  "candidates": [
   {
    "id": "a2116d4062f1",
@@ -19,32 +19,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-02T02:55:05.463Z",
-   "score": 2.25,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure",
-    "strong outlet"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "7d9c9a694f6a",
-   "name": "Viktor Lands",
-   "evidence": [
-    {
-     "title": "Poland’s New AI Unicorn Viktor Lands $100 Million Round Led By DST",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2NRd1dzX3NVanFDNVJ1ak1Pc2x4VFpLUTlfTXF6RGpGSGticjFOZ0NuTUk2c2Juc0hGZmZtZHpjSDFjRGhhMU44VVhyazgzSmlBOFlSRjV1NklRN3Jsa3JxX3ZRSzNabkVHSXhMQWJjR2doQno2VXZ4RDhaZkh6TTRfSW1GVWowNlNjc3BhbkttWUFaQUd1MTByMmw4Nmc1bHBMbUliMmVRWmdjOHB0ZA?oc=5",
-     "source": "gnews",
-     "domain": "forbes.com",
-     "publishedAt": "2026-12-07T14:26:47.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-09T21:17:12.272Z",
    "score": 2.25,
    "reasons": [
     "named entity",
@@ -157,6 +131,31 @@
    "status": "new"
   },
   {
+   "id": "0038582cb681",
+   "name": "Disseqt AI",
+   "evidence": [
+    {
+     "title": "Disseqt AI Raises $8M to Expand AI Assurance Internationally",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnZuSUNuOGN6UXRMaFdsZS1ETXNVVU5HNFczcmRPbGZncjZWSWxhQjNkaWptZjQ2S2Y2WTJYY09lZllqbWRseExIb3hiMS1XLWxvWjAtVGdHaGNCcnA1VkxLUVpOejNGRmpYRlFXWEFrRHpaUzNSLWg3V0M2aERna2FsQUU5UzY1?oc=5",
+     "source": "gnews",
+     "domain": "unite.ai",
+     "publishedAt": "2026-11-18T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"agent-run\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-11T23:43:10.709Z",
+   "score": 1.75,
+   "reasons": [
+    "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
    "id": "08d3d3c66a1d",
    "name": "Mecka",
    "evidence": [
@@ -253,31 +252,6 @@
    "status": "rejected"
   },
   {
-   "id": "d7bc69c96e3b",
-   "name": null,
-   "evidence": [
-    {
-     "title": "No employees and prototypes within days: AI agents supercharge startups",
-     "url": "https://www.ft.com/content/d338594b-ca66-418a-9884-8f562a175fed",
-     "source": "hn",
-     "domain": "ft.com",
-     "publishedAt": "2026-11-11T17:25:37Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-12T15:25:04.425Z",
-   "score": 1.5,
-   "reasons": [
-    "autonomy thesis",
-    "strong outlet"
-   ],
-   "status": "new"
-  },
-  {
    "id": "d5a37fa38eb0",
    "name": null,
    "evidence": [
@@ -299,30 +273,6 @@
    "reasons": [
     "funding or revenue figure",
     "strong outlet"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "3c72abbe626f",
-   "name": "Platform",
-   "evidence": [
-    {
-     "title": "Autonomous Business: Joule Work, Joule Assistants, and the SAP Business AI Platform - E3-Magazin",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUldQNEE1LU9KYVhYWVhYNmU5VXZCUy03cVdzclNIeW5rS1U5TWJrVUpjOUxDWDRDVnZiQkJoNDA2Wk1MbVNSZV9YXzNHVzVBb1FuTEhPekUzcG9RZDJ3a3Y3N1BPVHF3eF9mMVhDNkpTU0ZzNEk5MjdNTXRNNEVHaUFGcFd5QWktNFpqanAzZExPR3NxY1JENkdhc0VKNHM5SzJmdA?oc=5",
-     "source": "gnews",
-     "domain": "e3mag.com",
-     "publishedAt": "2026-11-11T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"autonomous company\""
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-11T14:32:40.962Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
    ],
    "status": "new"
   },
@@ -416,6 +366,30 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-11-29T15:41:15.953Z",
+   "score": 1,
+   "reasons": [
+    "autonomy thesis"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "4863a80608b7",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Demo Day: QwenWork x Hashmeta AI One-Person Company (OPC) Hackathon",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXZxY3FPS0hzUlAtMUloYk5jX1NCenhZZElDN2Y5Z1QyYzR0MkRDanZsTFJKQ3hGWWNGVTJYM0swbmh0SmlxSlZCcllMMXhPU2VhUWM5ZFZGY3pzcXUxRk1UQVFBSDhDN05JTFpfOW4xOTNfYk94NDhLb2J4dGVQN19tc29nbGx0aXdGTzJXUlZSMURJTzMyWVlFOE1FY0ZHczFnQ3ozekRVSUQzSUVTQTZmeExLNFYweUpxeTdqOWtVSzUxUUQ3Yk81ZXhGaHlxSXc?oc=5",
+     "source": "gnews",
+     "domain": "superpowerdaily.com",
+     "publishedAt": "2026-12-11T04:21:50.000Z",
+     "matchedKeywords": [
+      "\"zero employees\" startup AI"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-11T23:43:10.710Z",
    "score": 1,
    "reasons": [
     "autonomy thesis"
@@ -519,38 +493,6 @@
    "status": "new"
   },
   {
-   "id": "da2170c486b9",
-   "name": null,
-   "evidence": [
-    {
-     "title": "AI Agents and Zero-Employee Startups: What the FT Reported",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5UWc2OUhnWVhkdmNiRXExWVBnUi0ycTkwWk5fQ0J0SzVFMGpmM0dxS3hzY3VYQUo2WnFMTVlwX2VFV19Za1g0NlREbGEtZ1ZkejFYSmVncFdFOXRkZVRRR2VnLXlidXJRSEl6TUVoeHUwVU93WXgtdjFWZ0dobzg?oc=5",
-     "source": "gnews",
-     "domain": "explainx.ai",
-     "publishedAt": "2026-11-11T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"zero employees\" startup AI"
-     ]
-    },
-    {
-     "title": "AI Agents and Zero-Employee Startups: What the FT Reported",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5UWc2OUhnWVhkdmNiRXExWVBnUi0ycTkwWk5fQ0J0SzVFMGpmM0dxS3hzY3VYQUo2WnFMTVlwX2VFV19Za1g0NlREbGEtZ1ZkejFYSmVncFdFOXRkZVRRR2VnLXlidXJRSEl6TUVoeHUwVU93WXgtdjFWZ0dobzg?oc=5",
-     "source": "gnews",
-     "domain": "explainx.ai",
-     "publishedAt": "2026-11-11T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    }
-   ],
-   "coverage": 2,
-   "publishers": 1,
-   "firstSeen": "2026-11-30T19:27:52.714Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
    "id": "7be8ed4869bb",
    "name": null,
    "evidence": [
@@ -600,6 +542,28 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-07T19:51:46.433Z",
+   "score": 0,
+   "reasons": [],
+   "status": "new"
+  },
+  {
+   "id": "5d6ff42996aa",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Kuse founder Xiankun Wu warns of risks in AI delegation",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WMGZ1OE1Gdmx1NEdXaWU1VFozckVzclJvelZkWl91emNBQkY2cnpSYjVIR3Z5VF9ZMmdoTERtRE11RXBqcC1xR2JuUmFmSDFGTUcxMG5JN25paElMelNTZFA3b2llZy1xQ2NpRFJwRFA5b3RZQ3ViQm1ydw?oc=5",
+     "source": "gnews",
+     "domain": "cryptobriefing.com",
+     "publishedAt": "2026-12-07T12:49:47.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-11T23:43:10.710Z",
    "score": 0,
    "reasons": [],
    "status": "new"
