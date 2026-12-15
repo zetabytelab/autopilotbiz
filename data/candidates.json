@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T21:52:08.604Z",
+ "generatedAt": "2026-12-15T02:04:07.404Z",
  "candidates": [
   {
    "id": "db1f1ddecb49",
@@ -108,31 +108,6 @@
    "reviewedAt": "2026-09-12T12:36:02Z"
   },
   {
-   "id": "5e5c94184453",
-   "name": "Shaffra",
-   "evidence": [
-    {
-     "title": "Saudi AI firm Shaffra helps firms save up to 800,000 work hours using digital employees",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdk5saENvckttZENmRWNGT194WmZIOURYOGxpWWVaVk8wNW9fd204Rk1CQ3JSV1dtSjBxOEdva01KclhWUFhtUE5VNkZPNGF1THRwZ3V5dGZQYndENkkyR1VHNjQ2WTNNSHpfLVNlcnJuMTBXSUpvSnBhTEJfNjZNbmRuZ015N2tjRlhaa0Nvem13MkFFeF9PQ1QzdExqR2N3eXhfWUp3TDkzcHN2M1JQQmlzOWQzV3czYkVPSjA1VS0zNm1LU1Rv?oc=5",
-     "source": "gnews",
-     "domain": "arabnews.com",
-     "publishedAt": "2026-11-14T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"digital employees\" raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-14T13:40:09.636Z",
-   "score": 2,
-   "reasons": [
-    "named entity",
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
    "id": "f9bdbd24163a",
    "name": "Paystand",
    "evidence": [
@@ -158,40 +133,15 @@
    "status": "rejected"
   },
   {
-   "id": "32701d0f7b59",
-   "name": "Runlayer",
+   "id": "09eb73e9f701",
+   "name": "Delightful AI",
    "evidence": [
     {
-     "title": "Runlayer Raises $90M Series B to Give Enterprises Control Over AI Agents",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xM2FyUk5SdS1ZQXgtS0JIVGRHZHdaSmFTZmtFdFhLMUxJYUVQc29LV1N5VWczd3V6UHJraXdwLXhuQXBmamltNEJPRVNwbF9pWWE0?oc=5",
-     "source": "gnews",
-     "domain": "en.wowtale.net",
-     "publishedAt": "2026-12-13T11:15:53.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-13T21:52:08.604Z",
-   "score": 1.75,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "0038582cb681",
-   "name": "Disseqt AI",
-   "evidence": [
-    {
-     "title": "Disseqt AI Raises $8M to Expand AI Assurance Internationally",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnZuSUNuOGN6UXRMaFdsZS1ETXNVVU5HNFczcmRPbGZncjZWSWxhQjNkaWptZjQ2S2Y2WTJYY09lZllqbWRseExIb3hiMS1XLWxvWjAtVGdHaGNCcnA1VkxLUVpOejNGRmpYRlFXWEFrRHpaUzNSLWg3V0M2aERna2FsQUU5UzY1?oc=5",
+     "title": "Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXdfRDhKYUsyOVdzZmsyREkzbXBCQTYwUW56cnRsR3A1aG5JbVFlUmJHYnZ6bE5uMHJ4bHMzT3k3Q1R4VTI3MVoxbG5ZQUtmV2VfZ01lSEFTSzAzZGZpR2hWR094R21ubFhLMFlUemNjQUZmXzYzUHJLMTVfMDNlLVNKV0R1QTZ0V2hnbjZ0VVBlS0FpNWJsQ0x3?oc=5",
      "source": "gnews",
      "domain": "unite.ai",
-     "publishedAt": "2026-11-18T08:00:00.000Z",
+     "publishedAt": "2026-12-11T17:07:03.000Z",
      "matchedKeywords": [
       "\"agent-run\" startup"
      ]
@@ -199,7 +149,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-11T23:43:10.709Z",
+   "firstSeen": "2026-12-15T02:04:07.403Z",
    "score": 1.75,
    "reasons": [
     "named entity",
@@ -304,55 +254,6 @@
    "status": "rejected"
   },
   {
-   "id": "d5a37fa38eb0",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-     "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-     "source": "investor",
-     "domain": "techcrunch.com",
-     "publishedAt": "2026-11-13T22:43:00.000Z",
-     "matchedKeywords": [
-      "investor:techcrunch-vc"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-14T13:40:09.636Z",
-   "score": 1.25,
-   "reasons": [
-    "funding or revenue figure",
-    "strong outlet"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "104ca01f0e8b",
-   "name": "Levenza",
-   "evidence": [
-    {
-     "title": "Levenza launches personal AI agents globally for the enterprise",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDR1M2Zlc0owZmhVR0RVdXl2cHc4LUcwSnFfeXIyUXNjWjlBcV9OMVpwU0JRdG1EVUlZd2NkMUVqQ1Q3OXRJWGpaMVRJRUNvX3NxVFVPdHoxWEVFaE5zRjV4akVxQ0k3Ym5uM09xR2VrZ3lBVzB3NVh1SnNWR09DUTBidnliSnpaNkZnZEJXYXcydXptVmVZeGpWalR2MmhX?oc=5",
-     "source": "gnews",
-     "domain": "finance.yahoo.com",
-     "publishedAt": "2026-11-23T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-12T22:25:30.036Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
    "id": "476c4a55efd7",
    "name": "Playbook",
    "evidence": [
@@ -394,30 +295,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-09T21:17:12.273Z",
-   "score": 1,
-   "reasons": [
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "361e859d6d91",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Saudi firm deploys AI employees across sectors, saves 800,000 work hours",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjIwUExGUmh4WTJKRWVyWGxqNGs1VzJDXy1LTE1GOW1LZnNOYktSM0xnb3RBck52S095RmE2QmtlbWpWSkxyS241WGk4bHluSzd5MC1uaGRYWm1Na1YyQWJnY3ZDSXVWT1VUOGVremtFOTI2NlFVb2RkQ3dqbWtSWWI4TTVqMlV6SGZqeHB4cFFSNWllWGhXM2JFemdSY2VIVldWWWpBT2MzTHJhcnZjR3JGLVUxVU02Y0lj?oc=5",
-     "source": "gnews",
-     "domain": "newagebd.net",
-     "publishedAt": "2026-11-14T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-29T15:41:15.953Z",
    "score": 1,
    "reasons": [
     "autonomy thesis"
@@ -689,23 +566,23 @@
    "status": "new"
   },
   {
-   "id": "f3ff1b1d7d02",
+   "id": "5d9e75d5776d",
    "name": null,
    "evidence": [
     {
-     "title": "Altman Says AI-Heavy Startups May Preview Economy",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZkUydDBkLURXZ2ExY1laY3hSR1FMWmN2TFNVNG5EV1hBWjJQT2lqSVh1eVQtXzBJQV9sc2o2LUtVU0VXYUJNbEtGcHhHa1ZZZVE2RlRIWHBTSVVoTzZZOUU1bjhwOGJ1M0plQldMYXJjOUI4eXlFY2ljTEdWSXcxUg?oc=5",
+     "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hX1BJV3AzRFY4cktNdkRJemY5czJ3ZEVVcE5Xel8wTGY5QmxLUGdIUVlZODRHSEpGeUlrS2VXWWVja3d5TGlFLS1UQTZRTHpibjZBZTVTNXN3bDNIdEhPeTl6NGI?oc=5",
      "source": "gnews",
-     "domain": "wisevoter.com",
-     "publishedAt": "2026-12-08T18:16:00.000Z",
+     "domain": "macrumors.com",
+     "publishedAt": "2026-12-14T21:55:18.000Z",
      "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
+      "AI voice agent called restaurants OR pubs OR shops price"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-09T21:17:12.273Z",
+   "firstSeen": "2026-12-15T02:04:07.404Z",
    "score": 0,
    "reasons": [],
    "status": "new"
