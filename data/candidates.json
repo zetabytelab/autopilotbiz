@@ -1,32 +1,6 @@
 {
- "generatedAt": "2026-12-16T17:23:55.075Z",
+ "generatedAt": "2026-12-17T13:23:06.269Z",
  "candidates": [
-  {
-   "id": "db1f1ddecb49",
-   "name": "Outcome1.AI",
-   "evidence": [
-    {
-     "title": "Outcome1.AI raises €2.05 million pre-seed to scale AI \"digital employees",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWlkSlFneXBRQmE0aWVQSXAwNDJJYkhNZE1PeEJoSXkxeHBMVXZVYzhLU3R4MUYzZ0doNXVlZHNGRWxTWFZFSzdybVJuUHY1TFF4YkJnaXFRYUdoLUJzNG1vMFVnRE5WVk94WGkxX1BVcHJlNmNiVm5Va2xTbTFFUk5MUEVmdXB5bV9FNlF0UGo1ZGVONnZLOWFNUTA2b1VydTNoTnpzQQ?oc=5",
-     "source": "gnews",
-     "domain": "app.dealroom.co",
-     "publishedAt": "2026-11-25T23:54:26.000Z",
-     "matchedKeywords": [
-      "\"digital employees\" raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-12T22:25:30.036Z",
-   "score": 2.75,
-   "reasons": [
-    "named entity",
-    "autonomy thesis",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
   {
    "id": "a2116d4062f1",
    "name": "Aries Global",
@@ -144,31 +118,6 @@
      "publishedAt": "2026-12-15T20:12:22.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-16T02:28:56.817Z",
-   "score": 1.75,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "32701d0f7b59",
-   "name": "Runlayer",
-   "evidence": [
-    {
-     "title": "Runlayer Raises $90M Series B to Give Enterprises Control Over AI Agents",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xM2FyUk5SdS1ZQXgtS0JIVGRHZHdaSmFTZmtFdFhLMUxJYUVQc29LV1N5VWczd3V6UHJraXdwLXhuQXBmamltNEJPRVNwbF9pWWE0?oc=5",
-     "source": "gnews",
-     "domain": "en.wowtale.net",
-     "publishedAt": "2026-12-13T11:15:53.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
      ]
     }
    ],
@@ -304,6 +253,30 @@
    "status": "rejected"
   },
   {
+   "id": "104ca01f0e8b",
+   "name": "Levenza",
+   "evidence": [
+    {
+     "title": "Levenza launches personal AI agents globally for the enterprise",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDR1M2Zlc0owZmhVR0RVdXl2cHc4LUcwSnFfeXIyUXNjWjlBcV9OMVpwU0JRdG1EVUlZd2NkMUVqQ1Q3OXRJWGpaMVRJRUNvX3NxVFVPdHoxWEVFaE5zRjV4akVxQ0k3Ym5uM09xR2VrZ3lBVzB3NVh1SnNWR09DUTBidnliSnpaNkZnZEJXYXcydXptVmVZeGpWalR2MmhX?oc=5",
+     "source": "gnews",
+     "domain": "finance.yahoo.com",
+     "publishedAt": "2026-11-23T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"agent-run\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-17T13:23:06.268Z",
+   "score": 1,
+   "reasons": [
+    "named entity"
+   ],
+   "status": "new"
+  },
+  {
    "id": "9f6b05dce241",
    "name": "Until You Answer",
    "evidence": [
@@ -352,15 +325,15 @@
    "status": "new"
   },
   {
-   "id": "dc3b32d960fb",
+   "id": "361e859d6d91",
    "name": null,
    "evidence": [
     {
-     "title": "Tasklet Seeks Five Hires to Build AI Employees",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUlkemo4ckNRUmdIVGJncEJveTEzMlNaaUpqQ0ItdUpXSXB0TDFfbkthZ0J1UGRVcnROa2ltQnU2a2YxaFVVYmc5WHhCSGRPd0tubjZzWE1jNjZXczB2WEgyaG9HUC1jeXlUdlpJZ056dzAxYXFBOE4wMDBSWmh2Qw?oc=5",
+     "title": "Saudi firm deploys AI employees across sectors, saves 800,000 work hours",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1felMzVWhPSklSMmUxRm5EYnJ3Q1lYMHRlUFIwcFpUVl80M2l5Vk5qOHFfdm9ZVld0cGNfZ1Rjc3B6WDF0Q1BvYW4ybUZTcU5kaFlqWGd5TERSRFZaYkpoMFA4ZWE1UTR2NkhiOUZMRGpLaVRWdENwZ01EZw?oc=5",
      "source": "gnews",
-     "domain": "news.lavx.hu",
-     "publishedAt": "2026-11-21T08:00:00.000Z",
+     "domain": "newagebd.net",
+     "publishedAt": "2026-12-14T05:12:00.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
      ]
@@ -368,7 +341,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-09T21:17:12.273Z",
+   "firstSeen": "2026-12-17T13:23:06.268Z",
    "score": 1,
    "reasons": [
     "autonomy thesis"
@@ -560,7 +533,7 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GQWRUaGxKbjNVWTRrM19iME9IcmJhb3ZNMG1XNTZJUHJwLVpQZW54UERHNEJGLW9TNkhVT1ZsZ2k1TThKU003STIxNTZhU0VzQ3ZrQXJ6dGJ3Y3JYRE1yR2pxSDh0ZDlzRElHc19yWUY?oc=5",
      "source": "gnews",
      "domain": "fortune.com",
-     "publishedAt": "2026-12-07T12:08:00.000Z",
+     "publishedAt": "2026-12-07T08:00:00.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
      ]
@@ -596,15 +569,15 @@
    "status": "new"
   },
   {
-   "id": "159f5692c7b8",
+   "id": "0cdc30fad8f0",
    "name": null,
    "evidence": [
     {
-     "title": "Infosys founder NR Narayana Murthy has urged IT companies to retrain and redeploy employees affected by AI instead of laying them off. Speaking at the inaugural V Rajaraman Institute Lecture at IIT Gandhinagar, Murthy stressed that companies should mov",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GdTFraEhOQ1l1b0l0NFBQTTZqQlljMUh4dXBQMnY3TmZKY0ZrNFN4eTFiY3VySU9CNFN1MEI0SVBpMTgwOVFpLXZxQU1sRHVHS3c?oc=5",
+     "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeENZMHY1d3NSZVRsRFVfSzRCbDNqeHdmSTUzM05OV19WWmFya2VDQ3puNkpRSmRDa0JOSE9lZFB5aGxCaENwdm5tMHRnR3lRRzZVc0RRMU9GR3h0dUxsRmJucGsxWTBySXpPWUZyNm4wbkR4LUJwcjBXZm82REtTVlZfdlJzbUVKM1VVa1haS0F1SllqdDFvMW1qUUpDdVZpX2FnVWw1N1lqdHNjSnpyX3ljTU50LWZRelFmUmxTV2RMNU9XNUd5U2pfcVlORHZXek1xWEpnS3dKVmJ1S3p30gHkAUFVX3lxTE45TGVRMENOcE9DeTl2MXIwd2gweFowc1VrLWdpMk1qa2F6YTdqZjg4UHJlUlVydDlFdDhGM3JlZ3Z2QjRDZDI4RWI1UWtXTEdsMXA0TzJ4ek96QmF5eWVoUXBSeXo5NXJqbUdNVV9ubVFCOUJyV1p4cmg2QXRzLU1aRDRqVUIyRWI5ejlPYkN3UXV6cnNsLWFpNU1HQm1CRXZCdkdvOFV6VklUMW9meWVpODlQdGRRWXpKNTlaeVZwWk9SeUI0ZE9IMlpsWlZkTldJSXp1X1o2WWk3ME04WWRkaXFMYg?oc=5",
      "source": "gnews",
-     "domain": "instagram.com",
-     "publishedAt": "2026-12-08T08:32:31.000Z",
+     "domain": "legal.economictimes.indiatimes.com",
+     "publishedAt": "2026-12-17T13:10:44.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
      ]
@@ -612,7 +585,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-08T18:43:22.592Z",
+   "firstSeen": "2026-12-17T13:23:06.268Z",
    "score": 0,
    "reasons": [],
    "status": "new"
