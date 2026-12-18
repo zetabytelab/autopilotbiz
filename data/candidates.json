@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:23:06.269Z",
+ "generatedAt": "2026-12-18T12:58:55.603Z",
  "candidates": [
   {
    "id": "a2116d4062f1",
@@ -165,7 +165,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlRYdmhOQjFmZ0t1SUFGRi0xTVhUU0lsWjVURnhjZzh6WjhDdEhEWm9MRGR2RF9DVEh4OVk4eHlsbG5qZWlFaXRsVl9mWmJKX2pNVEN6TjJPdUxRTUNZM3I5ZC1IYkFmN2VtcFE4VVdYZWJkbURRb041aFZ5RVc0YWlfeFRxcmFKNzdyR2daUWVLM3VLWFh1NHdkNkZZZ05VMWdKSlZtaGRseTQ?oc=5",
      "source": "gnews",
      "domain": "betakit.com",
-     "publishedAt": "2026-12-09T19:22:50.000Z",
+     "publishedAt": "2026-12-09T08:00:00.000Z",
      "matchedKeywords": [
       "\"solo founder\" AI agents raises"
      ]
@@ -177,6 +177,31 @@
    "score": 1.75,
    "reasons": [
     "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "ade1e000cc3b",
+   "name": null,
+   "evidence": [
+    {
+     "title": "P-1 AI's Paul Eremenko Launches Challenge for Solo Founder to Build an Aircraft Company with 10 AI Engineers and $1 Million - Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZVVJOFNKNVlUaUhXR0VlckI5WmZfOGdNSzZmNnIwN3d3RFR0U285ZGNrQzhxM2VMdVVJeEFsRmxyazVRZGtPMXdZMi16SXdQN3pGWFZ4WV9TYVdxeW5IZzByRW9tenJMVENocURsaVlzVTg?oc=5",
+     "source": "gnews",
+     "domain": "avi-go.com",
+     "publishedAt": "2026-12-17T22:17:40.000Z",
+     "matchedKeywords": [
+      "\"solo founder\" AI agents raises"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-18T12:58:55.603Z",
+   "score": 1.75,
+   "reasons": [
+    "autonomy thesis",
     "funding or revenue figure"
    ],
    "status": "new"
@@ -253,30 +278,6 @@
    "status": "rejected"
   },
   {
-   "id": "104ca01f0e8b",
-   "name": "Levenza",
-   "evidence": [
-    {
-     "title": "Levenza launches personal AI agents globally for the enterprise",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDR1M2Zlc0owZmhVR0RVdXl2cHc4LUcwSnFfeXIyUXNjWjlBcV9OMVpwU0JRdG1EVUlZd2NkMUVqQ1Q3OXRJWGpaMVRJRUNvX3NxVFVPdHoxWEVFaE5zRjV4akVxQ0k3Ym5uM09xR2VrZ3lBVzB3NVh1SnNWR09DUTBidnliSnpaNkZnZEJXYXcydXptVmVZeGpWalR2MmhX?oc=5",
-     "source": "gnews",
-     "domain": "finance.yahoo.com",
-     "publishedAt": "2026-11-23T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-17T13:23:06.268Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
    "id": "9f6b05dce241",
    "name": "Until You Answer",
    "evidence": [
@@ -321,6 +322,30 @@
    "score": 1,
    "reasons": [
     "named entity"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "dc3b32d960fb",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Tasklet Seeks Five Hires to Build AI Employees",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUlkemo4ckNRUmdIVGJncEJveTEzMlNaaUpqQ0ItdUpXSXB0TDFfbkthZ0J1UGRVcnROa2ltQnU2a2YxaFVVYmc5WHhCSGRPd0tubjZzWE1jNjZXczB2WEgyaG9HUC1jeXlUdlpJZ056dzAxYXFBOE4wMDBSWmh2Qw?oc=5",
+     "source": "gnews",
+     "domain": "news.lavx.hu",
+     "publishedAt": "2026-11-21T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-18T12:58:55.603Z",
+   "score": 1,
+   "reasons": [
+    "autonomy thesis"
    ],
    "status": "new"
   },
@@ -577,7 +602,7 @@
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeENZMHY1d3NSZVRsRFVfSzRCbDNqeHdmSTUzM05OV19WWmFya2VDQ3puNkpRSmRDa0JOSE9lZFB5aGxCaENwdm5tMHRnR3lRRzZVc0RRMU9GR3h0dUxsRmJucGsxWTBySXpPWUZyNm4wbkR4LUJwcjBXZm82REtTVlZfdlJzbUVKM1VVa1haS0F1SllqdDFvMW1qUUpDdVZpX2FnVWw1N1lqdHNjSnpyX3ljTU50LWZRelFmUmxTV2RMNU9XNUd5U2pfcVlORHZXek1xWEpnS3dKVmJ1S3p30gHkAUFVX3lxTE45TGVRMENOcE9DeTl2MXIwd2gweFowc1VrLWdpMk1qa2F6YTdqZjg4UHJlUlVydDlFdDhGM3JlZ3Z2QjRDZDI4RWI1UWtXTEdsMXA0TzJ4ek96QmF5eWVoUXBSeXo5NXJqbUdNVV9ubVFCOUJyV1p4cmg2QXRzLU1aRDRqVUIyRWI5ejlPYkN3UXV6cnNsLWFpNU1HQm1CRXZCdkdvOFV6VklUMW9meWVpODlQdGRRWXpKNTlaeVZwWk9SeUI0ZE9IMlpsWlZkTldJSXp1X1o2WWk3ME04WWRkaXFMYg?oc=5",
      "source": "gnews",
      "domain": "legal.economictimes.indiatimes.com",
-     "publishedAt": "2026-12-17T13:10:44.000Z",
+     "publishedAt": "2026-12-17T14:31:21.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
      ]
@@ -591,15 +616,15 @@
    "status": "new"
   },
   {
-   "id": "348ebebcb8e7",
+   "id": "ab17787b66b8",
    "name": null,
    "evidence": [
     {
-     "title": "Housecall Pro co-founder: Your plumber is probably using AI. Our data shows just how much the trades rely on it",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNW8wbDlIdDk0Q3RIcWhmc29UR3BOaUJaRF94UnppeFpzQzBfMDQzbHNjd1hwSXA1NlZEYWo3dUFUMUVFTmhSYzJkZ2xteXNjTC1rQVZqNm95cTFSTDd6WmlibUI5czI1S1o2NmxybEE2bmV5b3ZGQTZmc1lhaEhZYnFrMng0UmEtWGEtYXBScV9pa1U?oc=5",
+     "title": "Google's Ask for Me placed 80% of AI agent calls to businesses, Invoca finds",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGlMRU4wdGZLSGpSZUUxVGJJRVJrRDFXRnZnU0VNal9sZmhqTDlEXy1jOHVEMllJT1F4QnRLT0ZzVUhwV1ByV3pmS1diWFhRSXpYSnowZVk3cjM1VGVIM3hMbC0wT0ZCX3VQZjlYQ1doeFZmWlJxQXl1U2JRMnBDZWh6QTBKalRmclJYNnkweVQwd0dUZXc?oc=5",
      "source": "gnews",
-     "domain": "fortune.com",
-     "publishedAt": "2026-12-11T13:00:00.000Z",
+     "domain": "ppc.land",
+     "publishedAt": "2026-12-17T17:05:40.000Z",
      "matchedKeywords": [
       "AI voice agent called restaurants OR pubs OR shops price"
      ]
@@ -607,29 +632,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-16T17:23:55.075Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "fb7018e0dbac",
-   "name": null,
-   "evidence": [
-    {
-     "title": "AI Agent Calls to Businesses Jump 158% as Bots Shop for Consumers, Invoca Finds",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDU2d1JsWGlITGZIVjN1NU1aUmppV2VtaEctRGE1YjFrUWlxOFZOYlBLZ0pXdkdBWk13SnBPWENONmpXWlZHMm0yamxzeEVzOVhlb05xVTQtby1ybUtSNFZRdjhiajUxQmVlamFUb1lESG5iLVR1SzNteHFBVDVtNy1lT0pZNjMtaE5CNGVzdUo5RWdiWk42MGlIaTZLU1p0bWxCU0FSZVI3cUVLVk9uemFveFNXTUtmOEZhalBCSkc1Q1BJSDlKQXltaVJ3dw?oc=5",
-     "source": "gnews",
-     "domain": "prnewswire.com",
-     "publishedAt": "2026-12-16T14:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-16T17:23:55.075Z",
+   "firstSeen": "2026-12-18T12:58:55.603Z",
    "score": 0,
    "reasons": [],
    "status": "new"
