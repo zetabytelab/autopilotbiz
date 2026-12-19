@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-18T12:58:55.603Z",
+ "generatedAt": "2026-12-19T12:27:51.971Z",
  "candidates": [
+  {
+   "id": "2441362bc7f2",
+   "name": "Perplexity",
+   "evidence": [
+    {
+     "title": "Perplexity launches a coding agent that can swap AI models mid-task",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRjYmR2Q2YzeVY2ZENCdFRxVDh4VWx1OHpXRkZsRXBqT3VUSkt6SlRCNkU0MXJGcFhDTTRDaEJIQldFTVpReDR3aFVLS0xLY2ozcVhQT2tqWUZTTWhJamF1SlYwdlRLdTB6MDcyN2dja0NEYTB3TG92YVdydXB2VVJiNnZ5d0l4dWl0QS1PdExoVXZjSjlHZnUzMA?oc=5",
+     "source": "gnews",
+     "domain": "startupfortune.com",
+     "publishedAt": "2026-12-18T17:38:55.000Z",
+     "matchedKeywords": [
+      "\"agent-run\" startup"
+     ]
+    },
+    {
+     "title": "Perplexity Raises at $35B Valuation as It Shifts From Search to Work Agents",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LUTZQQ0MxeEtxX01CVjlXa2xvWFpFTVVLMjlENFljQVhfMEFFYzRMel9BSEhYUVI1SU04d0FjejcxS1l1VkZQUU5XZzZCTDc5MjFN?oc=5",
+     "source": "gnews",
+     "domain": "en.wowtale.net",
+     "publishedAt": "2026-12-15T20:12:22.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 2,
+   "publishers": 2,
+   "firstSeen": "2026-12-16T02:28:56.817Z",
+   "score": 2.25,
+   "reasons": [
+    "named entity",
+    "2 publishers",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
   {
    "id": "a2116d4062f1",
    "name": "Aries Global",
@@ -107,31 +143,6 @@
    "status": "rejected"
   },
   {
-   "id": "2441362bc7f2",
-   "name": "Perplexity",
-   "evidence": [
-    {
-     "title": "Perplexity Raises at $35B Valuation as It Shifts From Search to Work Agents",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LUTZQQ0MxeEtxX01CVjlXa2xvWFpFTVVLMjlENFljQVhfMEFFYzRMel9BSEhYUVI1SU04d0FjejcxS1l1VkZQUU5XZzZCTDc5MjFN?oc=5",
-     "source": "gnews",
-     "domain": "en.wowtale.net",
-     "publishedAt": "2026-12-15T20:12:22.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-16T02:28:56.817Z",
-   "score": 1.75,
-   "reasons": [
-    "named entity",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
    "id": "09eb73e9f701",
    "name": "Delightful AI",
    "evidence": [
@@ -174,6 +185,31 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-09T21:17:12.273Z",
+   "score": 1.75,
+   "reasons": [
+    "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "acf8af504c62",
+   "name": "Barcelona’s Permut",
+   "evidence": [
+    {
+     "title": "Barcelona’s Permut Raises €3 Million for AI Agents That Help Online Shops Sell",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelVrRGhqZi1GbnU2ZTBYcF9IT005aF92emVRTk9YR0dyUzJyZGJYbS1XbHRQQ2pndzdxQ3UxUnZveDdzYWpfbk9sWmVfNkVUZVBMVWJZLVVkM2xCeEhpVmU3c3ZTVWM2TEFnQUo0ckhrZExSei1NNTU5Y29PaC1PT3ZB?oc=5",
+     "source": "gnews",
+     "domain": "trendingtopics.eu",
+     "publishedAt": "2026-11-25T08:00:00.000Z",
+     "matchedKeywords": [
+      "AI voice agent called restaurants OR pubs OR shops price"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-19T12:27:51.971Z",
    "score": 1.75,
    "reasons": [
     "named entity",
@@ -276,6 +312,30 @@
     "acquired — no longer independent"
    ],
    "status": "rejected"
+  },
+  {
+   "id": "6a5e509a46c6",
+   "name": "Sells Assets",
+   "evidence": [
+    {
+     "title": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX05qekt2TFltUXN2dVpDOVRaSWNkT1hUQVlramdLUDg5aWtnVnVpWk9PQmR4ZmJBaTJ2WENJbFJsTnhzMkYzRFNocUdRNXZmMlBKb3ZFM3JiMURFQUt5a3ZVbGQtLU5aRnBqSlBRM0ZveEd1X2ZpOXpVRUhJWnN6ZWEycU8wWkFEVmhHSExhanNsX0E3WmsxN21zRjBkZUFPR2F1X041VlY4T3dLZkFCZXFXQWdTbl84eldSQVVCSHY1WWhHYnVrRTJ0dExPTlJX?oc=5",
+     "source": "gnews",
+     "domain": "benzinga.com",
+     "publishedAt": "2026-12-18T20:41:58.000Z",
+     "matchedKeywords": [
+      "\"AI employees\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-19T12:27:51.970Z",
+   "score": 1,
+   "reasons": [
+    "named entity"
+   ],
+   "status": "new"
   },
   {
    "id": "9f6b05dce241",
