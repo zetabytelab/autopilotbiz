@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:27:51.971Z",
+ "generatedAt": "2026-12-20T12:33:14.949Z",
  "candidates": [
   {
    "id": "2441362bc7f2",
@@ -143,15 +143,15 @@
    "status": "rejected"
   },
   {
-   "id": "09eb73e9f701",
-   "name": "Delightful AI",
+   "id": "32701d0f7b59",
+   "name": "Runlayer",
    "evidence": [
     {
-     "title": "Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXdfRDhKYUsyOVdzZmsyREkzbXBCQTYwUW56cnRsR3A1aG5JbVFlUmJHYnZ6bE5uMHJ4bHMzT3k3Q1R4VTI3MVoxbG5ZQUtmV2VfZ01lSEFTSzAzZGZpR2hWR094R21ubFhLMFlUemNjQUZmXzYzUHJLMTVfMDNlLVNKV0R1QTZ0V2hnbjZ0VVBlS0FpNWJsQ0x3?oc=5",
+     "title": "Runlayer Raises $90M Series B to Give Enterprises Control Over AI Agents",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xM2FyUk5SdS1ZQXgtS0JIVGRHZHdaSmFTZmtFdFhLMUxJYUVQc29LV1N5VWczd3V6UHJraXdwLXhuQXBmamltNEJPRVNwbF9pWWE0?oc=5",
      "source": "gnews",
-     "domain": "unite.ai",
-     "publishedAt": "2026-12-11T17:07:03.000Z",
+     "domain": "en.wowtale.net",
+     "publishedAt": "2026-12-13T11:15:53.000Z",
      "matchedKeywords": [
       "\"agent-run\" startup"
      ]
@@ -159,7 +159,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-15T02:04:07.403Z",
+   "firstSeen": "2026-12-20T12:33:14.948Z",
    "score": 1.75,
    "reasons": [
     "named entity",
@@ -331,30 +331,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-19T12:27:51.970Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "9f6b05dce241",
-   "name": "Until You Answer",
-   "evidence": [
-    {
-     "title": "Don’t Deploy an AI Agent in Your Business Until You Answer These Questions",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ2pKSjVSVHhsY1oxelN5eU82NGZkWWdJd291UU43TEJYSUtIXzhpUzdUZElWaDJWOC1vU0JPTlcxZkJXZ2JIeklBWk80dk4taVJ1cnU3Rk5oY1BDMkNjNTdwNUNvcDZPdVFXdjlmN2tzeHpINjR3aDJtNVR0amQyaGFGUmNHWWhCeE9NUkhxQm9LU2xCMkI3Vy1OdXVlV0g4VkgyQkxWOTM5bVRvOVJxMkZ1Rk1reFA5NGFIQTFB?oc=5",
-     "source": "gnews",
-     "domain": "entrepreneur.com",
-     "publishedAt": "2026-12-04T08:00:00.000Z",
-     "matchedKeywords": [
-      "\"digital employees\" raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-16T02:28:56.817Z",
    "score": 1,
    "reasons": [
     "named entity"
@@ -693,28 +669,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-18T12:58:55.603Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "9d272a379513",
-   "name": null,
-   "evidence": [
-    {
-     "title": "\"One missed call, one billion-dollar idea!\" How MIT graduate Apurva Shrivastava turned unanswered calls into an Rs 8,300 crore AI startup",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdDYyS2g2WktWQjl4bEZhd3NrZFV4NFo5NDZTb1FNZ001MTl1WHJKWWQ1Wk5yNElxY3JXYnp5Sl9fN2ZGb21ycF9mVjRtbzdzSXRUWWNNVGpobjBQOFhZT1dBSmRWZGZBdk9FTnpjRWFxNkpCZTRlbk9xUGZwbnNWWmhiOFI1aEpLemlNdXFtMWFwTVlwR2E1Wm10Zjc4b2YtY3pTWFZWUnJkRVdsZ2NRc2pDX21LOGs5Sjk0Q3hLeFhTZ2JQdjF2RUNhUEIwNC05OTlPX1k4X09hN0tDb2FxQzlobUFpWVVjbGMtMzNVeFR6MW03MVJBejRPMER6Qzk5aloyZW1mbWdHVkJrREJ5a3BtY3pMQy01U2trNC1HMzNYaGZT?oc=5",
-     "source": "gnews",
-     "domain": "educationtimes.com",
-     "publishedAt": "2026-11-20T08:00:00.000Z",
-     "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-11-20T15:35:45.241Z",
    "score": 0,
    "reasons": [],
    "status": "new"
