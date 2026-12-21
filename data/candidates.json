@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:33:14.949Z",
+ "generatedAt": "2026-12-21T15:42:43.079Z",
  "candidates": [
   {
    "id": "2441362bc7f2",
@@ -168,6 +168,31 @@
    "status": "new"
   },
   {
+   "id": "db1f1ddecb49",
+   "name": "Outcome1.ai",
+   "evidence": [
+    {
+     "title": "Romania’s 3-Months Old Outcome1.ai Raised €2.05M at a €9M Valuation",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORTgwcGJ3MndSWWlRazVwVXRkWm03MzJNV2dEVEhLQk45VjRaMWRVQm9nbnlVeFFQdWw1UkpUekMxYzZDTnNFM2NyZzltOXh4bUMyZHdPWEp5Z0tpaFhlYTNpMk9hZlNIekJ1S3pmOE9nX0syRlBOSEZ1dG5ObFZVY0RscXNwQWJRVjhUUVp3TEduTjNxaGFydnlLcTBJLW9la2c?oc=5",
+     "source": "gnews",
+     "domain": "therecursive.com",
+     "publishedAt": "2026-12-18T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"digital employees\" raises"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-21T15:42:43.078Z",
+   "score": 1.75,
+   "reasons": [
+    "named entity",
+    "funding or revenue figure"
+   ],
+   "status": "new"
+  },
+  {
    "id": "08d3d3c66a1d",
    "name": "Mecka",
    "evidence": [
@@ -193,26 +218,26 @@
    "status": "new"
   },
   {
-   "id": "acf8af504c62",
-   "name": "Barcelona’s Permut",
+   "id": "92802150c9d4",
+   "name": null,
    "evidence": [
     {
-     "title": "Barcelona’s Permut Raises €3 Million for AI Agents That Help Online Shops Sell",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelVrRGhqZi1GbnU2ZTBYcF9IT005aF92emVRTk9YR0dyUzJyZGJYbS1XbHRQQ2pndzdxQ3UxUnZveDdzYWpfbk9sWmVfNkVUZVBMVWJZLVVkM2xCeEhpVmU3c3ZTVWM2TEFnQUo0ckhrZExSei1NNTU5Y29PaC1PT3ZB?oc=5",
+     "title": "From AI Employees to Digital Assistants: New AI’preneurs Startups Achieve $106,000 in Pre-Sales in Three Months",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwcnozNnRkbjNkRENnQ01wc3QzMk9FcTVJZmhqTjdfcXhUUzJHMG5kNTgwMlNVR0VxRFg2RFpveEs4Q3pFVlJkVUFWT3VPOU5aT0ItUTF6ZmI4bTdYX1k3YTlzUGI3R3JtN2x3SDhoN18?oc=5",
      "source": "gnews",
-     "domain": "trendingtopics.eu",
-     "publishedAt": "2026-11-25T08:00:00.000Z",
+     "domain": "gov.kz",
+     "publishedAt": "2026-12-21T12:10:00.000Z",
      "matchedKeywords": [
-      "AI voice agent called restaurants OR pubs OR shops price"
+      "\"AI employees\" startup"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-19T12:27:51.971Z",
+   "firstSeen": "2026-12-21T15:42:43.078Z",
    "score": 1.75,
    "reasons": [
-    "named entity",
+    "autonomy thesis",
     "funding or revenue figure"
    ],
    "status": "new"
@@ -338,6 +363,30 @@
    "status": "new"
   },
   {
+   "id": "9f6b05dce241",
+   "name": "Until You Answer",
+   "evidence": [
+    {
+     "title": "Don’t Deploy an AI Agent in Your Business Until You Answer These Questions",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ2pKSjVSVHhsY1oxelN5eU82NGZkWWdJd291UU43TEJYSUtIXzhpUzdUZElWaDJWOC1vU0JPTlcxZkJXZ2JIeklBWk80dk4taVJ1cnU3Rk5oY1BDMkNjNTdwNUNvcDZPdVFXdjlmN2tzeHpINjR3aDJtNVR0amQyaGFGUmNHWWhCeE9NUkhxQm9LU2xCMkI3Vy1OdXVlV0g4VkgyQkxWOTM5bVRvOVJxMkZ1Rk1reFA5NGFIQTFB?oc=5",
+     "source": "gnews",
+     "domain": "entrepreneur.com",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "matchedKeywords": [
+      "\"digital employees\" raises"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-21T15:42:43.078Z",
+   "score": 1,
+   "reasons": [
+    "named entity"
+   ],
+   "status": "new"
+  },
+  {
    "id": "476c4a55efd7",
    "name": "Playbook",
    "evidence": [
@@ -346,7 +395,7 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OWk9iRTdYTFVlcVNic08tbnZBX09wOU9TdVRaVnprU281aXVoQmU0WFlQNU8wejB1QnlnWEdyOUFTblQtNzhJa3VwTl9iTEwxaDNRekdqMFFNY1EtWVZhTUNMSzRJZGNQWXg2Y3hTOUU2TWNzUnc?oc=5",
      "source": "gnews",
      "domain": "finance.biggo.com",
-     "publishedAt": "2026-12-08T19:05:00.000Z",
+     "publishedAt": "2026-12-08T08:00:00.000Z",
      "matchedKeywords": [
       "\"solo founder\" AI agents raises"
      ]
@@ -362,15 +411,15 @@
    "status": "new"
   },
   {
-   "id": "dc3b32d960fb",
+   "id": "da727112db75",
    "name": null,
    "evidence": [
     {
-     "title": "Tasklet Seeks Five Hires to Build AI Employees",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUlkemo4ckNRUmdIVGJncEJveTEzMlNaaUpqQ0ItdUpXSXB0TDFfbkthZ0J1UGRVcnROa2ltQnU2a2YxaFVVYmc5WHhCSGRPd0tubjZzWE1jNjZXczB2WEgyaG9HUC1jeXlUdlpJZ056dzAxYXFBOE4wMDBSWmh2Qw?oc=5",
+     "title": "Hancom Deploys 12 AI Employees in U.S. Market",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90YmliYkJiN3J3YlJPajdYSk5BTjRlNW5HM3pkNFlkVkF5N1N1cTBvcFhPbTNMMDk2OVo2Uld0Y1dOVXVXRzZ0dG16enpmODVfYzhvVHNVa201Rk9GLXc?oc=5",
      "source": "gnews",
-     "domain": "news.lavx.hu",
-     "publishedAt": "2026-11-21T08:00:00.000Z",
+     "domain": "newstopkorea.com",
+     "publishedAt": "2026-12-21T02:30:00.000Z",
      "matchedKeywords": [
       "\"AI employees\" startup"
      ]
@@ -378,55 +427,7 @@
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-18T12:58:55.603Z",
-   "score": 1,
-   "reasons": [
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "361e859d6d91",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Saudi firm deploys AI employees across sectors, saves 800,000 work hours",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1felMzVWhPSklSMmUxRm5EYnJ3Q1lYMHRlUFIwcFpUVl80M2l5Vk5qOHFfdm9ZVld0cGNfZ1Rjc3B6WDF0Q1BvYW4ybUZTcU5kaFlqWGd5TERSRFZaYkpoMFA4ZWE1UTR2NkhiOUZMRGpLaVRWdENwZ01EZw?oc=5",
-     "source": "gnews",
-     "domain": "newagebd.net",
-     "publishedAt": "2026-12-14T05:12:00.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-17T13:23:06.268Z",
-   "score": 1,
-   "reasons": [
-    "autonomy thesis"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "4863a80608b7",
-   "name": null,
-   "evidence": [
-    {
-     "title": "Demo Day: QwenWork x Hashmeta AI One-Person Company (OPC) Hackathon",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXZxY3FPS0hzUlAtMUloYk5jX1NCenhZZElDN2Y5Z1QyYzR0MkRDanZsTFJKQ3hGWWNGVTJYM0swbmh0SmlxSlZCcllMMXhPU2VhUWM5ZFZGY3pzcXUxRk1UQVFBSDhDN05JTFpfOW4xOTNfYk94NDhLb2J4dGVQN19tc29nbGx0aXdGTzJXUlZSMURJTzMyWVlFOE1FY0ZHczFnQ3ozekRVSUQzSUVTQTZmeExLNFYweUpxeTdqOWtVSzUxUUQ3Yk81ZXhGaHlxSXc?oc=5",
-     "source": "gnews",
-     "domain": "superpowerdaily.com",
-     "publishedAt": "2026-12-11T04:21:50.000Z",
-     "matchedKeywords": [
-      "\"zero employees\" startup AI"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-11T23:43:10.710Z",
+   "firstSeen": "2026-12-21T15:42:43.078Z",
    "score": 1,
    "reasons": [
     "autonomy thesis"
@@ -451,6 +452,30 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-13T21:52:08.604Z",
+   "score": 1,
+   "reasons": [
+    "autonomy thesis"
+   ],
+   "status": "new"
+  },
+  {
+   "id": "96671562aa4e",
+   "name": null,
+   "evidence": [
+    {
+     "title": "Solo founder builds clinical trial AI in six months and sells it for millions",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLMjdlSmFRakhyd1J5d2xWMFlwM05GSVplRUQtLUZzV2pmVlFRRC1lZUIxVzBqcTNWY1VZSnI5YVhOdlFnQmxpUE94SXR0a2JiSTYyODA4elV2ZTNndEU0eDFxR3k4WEZDOFE?oc=5",
+     "source": "gnews",
+     "domain": "calcalistech.com",
+     "publishedAt": "2026-12-21T10:03:00.000Z",
+     "matchedKeywords": [
+      "\"solo founder\" AI agents raises"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-21T15:42:43.078Z",
    "score": 1,
    "reasons": [
     "autonomy thesis"
