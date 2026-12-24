@@ -1,42 +1,6 @@
 {
- "generatedAt": "2026-12-23T14:00:49.106Z",
+ "generatedAt": "2026-12-24T14:03:40.148Z",
  "candidates": [
-  {
-   "id": "2441362bc7f2",
-   "name": "Perplexity",
-   "evidence": [
-    {
-     "title": "Perplexity launches a coding agent that can swap AI models mid-task",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRjYmR2Q2YzeVY2ZENCdFRxVDh4VWx1OHpXRkZsRXBqT3VUSkt6SlRCNkU0MXJGcFhDTTRDaEJIQldFTVpReDR3aFVLS0xLY2ozcVhQT2tqWUZTTWhJamF1SlYwdlRLdTB6MDcyN2dja0NEYTB3TG92YVdydXB2VVJiNnZ5d0l4dWl0QS1PdExoVXZjSjlHZnUzMA?oc=5",
-     "source": "gnews",
-     "domain": "startupfortune.com",
-     "publishedAt": "2026-12-18T17:38:55.000Z",
-     "matchedKeywords": [
-      "\"agent-run\" startup"
-     ]
-    },
-    {
-     "title": "Perplexity Raises at $35B Valuation as It Shifts From Search to Work Agents",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LUTZQQ0MxeEtxX01CVjlXa2xvWFpFTVVLMjlENFljQVhfMEFFYzRMel9BSEhYUVI1SU04d0FjejcxS1l1VkZQUU5XZzZCTDc5MjFN?oc=5",
-     "source": "gnews",
-     "domain": "en.wowtale.net",
-     "publishedAt": "2026-12-15T20:12:22.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 2,
-   "publishers": 2,
-   "firstSeen": "2026-12-16T02:28:56.817Z",
-   "score": 2.25,
-   "reasons": [
-    "named entity",
-    "2 publishers",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
   {
    "id": "a2116d4062f1",
    "name": "Aries Global",
@@ -268,31 +232,6 @@
    "status": "new"
   },
   {
-   "id": "92802150c9d4",
-   "name": null,
-   "evidence": [
-    {
-     "title": "From AI Employees to Digital Assistants: New AI’preneurs Startups Achieve $106,000 in Pre-Sales in Three Months",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwcnozNnRkbjNkRENnQ01wc3QzMk9FcTVJZmhqTjdfcXhUUzJHMG5kNTgwMlNVR0VxRFg2RFpveEs4Q3pFVlJkVUFWT3VPOU5aT0ItUTF6ZmI4bTdYX1k3YTlzUGI3R3JtN2x3SDhoN18?oc=5",
-     "source": "gnews",
-     "domain": "gov.kz",
-     "publishedAt": "2026-12-21T12:10:00.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-21T15:42:43.078Z",
-   "score": 1.75,
-   "reasons": [
-    "autonomy thesis",
-    "funding or revenue figure"
-   ],
-   "status": "new"
-  },
-  {
    "id": "ade1e000cc3b",
    "name": null,
    "evidence": [
@@ -413,6 +352,30 @@
    "status": "new"
   },
   {
+   "id": "2441362bc7f2",
+   "name": "Perplexity",
+   "evidence": [
+    {
+     "title": "Perplexity launches a coding agent that can swap AI models mid-task",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRjYmR2Q2YzeVY2ZENCdFRxVDh4VWx1OHpXRkZsRXBqT3VUSkt6SlRCNkU0MXJGcFhDTTRDaEJIQldFTVpReDR3aFVLS0xLY2ozcVhQT2tqWUZTTWhJamF1SlYwdlRLdTB6MDcyN2dja0NEYTB3TG92YVdydXB2VVJiNnZ5d0l4dWl0QS1PdExoVXZjSjlHZnUzMA?oc=5",
+     "source": "gnews",
+     "domain": "startupfortune.com",
+     "publishedAt": "2026-12-18T17:38:55.000Z",
+     "matchedKeywords": [
+      "\"agent-run\" startup"
+     ]
+    }
+   ],
+   "coverage": 1,
+   "publishers": 1,
+   "firstSeen": "2026-12-16T02:28:56.817Z",
+   "score": 1,
+   "reasons": [
+    "named entity"
+   ],
+   "status": "new"
+  },
+  {
    "id": "9f6b05dce241",
    "name": "Until You Answer",
    "evidence": [
@@ -430,30 +393,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-21T15:42:43.078Z",
-   "score": 1,
-   "reasons": [
-    "named entity"
-   ],
-   "status": "new"
-  },
-  {
-   "id": "a8e84e27e35d",
-   "name": "Accelerator",
-   "evidence": [
-    {
-     "title": "AI Startup Accelerator vs Bootcamp: Which Does Your Startup Need?",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1EyMW4zemxCbXNvZzVVU2F0ME1CdjVZeDdXMjYxcmVFMzdFamx2S0pZWjB1RjRBWjVnSXFkVkltQThXbUZfRGhXSTNLekFBUmxHVEJuYU9KUWxUVlNsV05lR3o1NnZ2QTQzOWIyTHI3OXp4T1ItY3hkTmhRZlM4UVlDdUVxaTBOcUxqS0x3?oc=5",
-     "source": "gnews",
-     "domain": "fi.co",
-     "publishedAt": "2026-12-21T20:32:08.000Z",
-     "matchedKeywords": [
-      "\"solo founder\" AI agents raises"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-22T14:17:57.558Z",
    "score": 1,
    "reasons": [
     "named entity"
@@ -485,23 +424,23 @@
    "status": "new"
   },
   {
-   "id": "da727112db75",
+   "id": "4863a80608b7",
    "name": null,
    "evidence": [
     {
-     "title": "Hancom Deploys 12 AI Employees in U.S. Market",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90YmliYkJiN3J3YlJPajdYSk5BTjRlNW5HM3pkNFlkVkF5N1N1cTBvcFhPbTNMMDk2OVo2Uld0Y1dOVXVXRzZ0dG16enpmODVfYzhvVHNVa201Rk9GLXc?oc=5",
+     "title": "Demo Day: QwenWork x Hashmeta AI One-Person Company (OPC) Hackathon",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXZxY3FPS0hzUlAtMUloYk5jX1NCenhZZElDN2Y5Z1QyYzR0MkRDanZsTFJKQ3hGWWNGVTJYM0swbmh0SmlxSlZCcllMMXhPU2VhUWM5ZFZGY3pzcXUxRk1UQVFBSDhDN05JTFpfOW4xOTNfYk94NDhLb2J4dGVQN19tc29nbGx0aXdGTzJXUlZSMURJTzMyWVlFOE1FY0ZHczFnQ3ozekRVSUQzSUVTQTZmeExLNFYweUpxeTdqOWtVSzUxUUQ3Yk81ZXhGaHlxSXc?oc=5",
      "source": "gnews",
-     "domain": "newstopkorea.com",
-     "publishedAt": "2026-12-21T02:30:00.000Z",
+     "domain": "superpowerdaily.com",
+     "publishedAt": "2026-12-11T08:00:00.000Z",
      "matchedKeywords": [
-      "\"AI employees\" startup"
+      "\"zero employees\" startup AI"
      ]
     }
    ],
    "coverage": 1,
    "publishers": 1,
-   "firstSeen": "2026-12-23T14:00:49.106Z",
+   "firstSeen": "2026-12-24T14:03:40.147Z",
    "score": 1,
    "reasons": [
     "autonomy thesis"
@@ -724,28 +663,6 @@
    "coverage": 1,
    "publishers": 1,
    "firstSeen": "2026-12-11T23:43:10.710Z",
-   "score": 0,
-   "reasons": [],
-   "status": "new"
-  },
-  {
-   "id": "0cdc30fad8f0",
-   "name": null,
-   "evidence": [
-    {
-     "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeENZMHY1d3NSZVRsRFVfSzRCbDNqeHdmSTUzM05OV19WWmFya2VDQ3puNkpRSmRDa0JOSE9lZFB5aGxCaENwdm5tMHRnR3lRRzZVc0RRMU9GR3h0dUxsRmJucGsxWTBySXpPWUZyNm4wbkR4LUJwcjBXZm82REtTVlZfdlJzbUVKM1VVa1haS0F1SllqdDFvMW1qUUpDdVZpX2FnVWw1N1lqdHNjSnpyX3ljTU50LWZRelFmUmxTV2RMNU9XNUd5U2pfcVlORHZXek1xWEpnS3dKVmJ1S3p30gHkAUFVX3lxTE45TGVRMENOcE9DeTl2MXIwd2gweFowc1VrLWdpMk1qa2F6YTdqZjg4UHJlUlVydDlFdDhGM3JlZ3Z2QjRDZDI4RWI1UWtXTEdsMXA0TzJ4ek96QmF5eWVoUXBSeXo5NXJqbUdNVV9ubVFCOUJyV1p4cmg2QXRzLU1aRDRqVUIyRWI5ejlPYkN3UXV6cnNsLWFpNU1HQm1CRXZCdkdvOFV6VklUMW9meWVpODlQdGRRWXpKNTlaeVZwWk9SeUI0ZE9IMlpsWlZkTldJSXp1X1o2WWk3ME04WWRkaXFMYg?oc=5",
-     "source": "gnews",
-     "domain": "legal.economictimes.indiatimes.com",
-     "publishedAt": "2026-12-17T14:31:21.000Z",
-     "matchedKeywords": [
-      "\"AI employees\" startup"
-     ]
-    }
-   ],
-   "coverage": 1,
-   "publishers": 1,
-   "firstSeen": "2026-12-17T13:23:06.268Z",
    "score": 0,
    "reasons": [],
    "status": "new"
