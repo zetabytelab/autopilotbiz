@@ -1,29 +1,35 @@
 {
- "generatedAt": "2026-12-26T13:23:32.822Z",
+ "generatedAt": "2026-12-27T13:53:06.968Z",
  "sourcesRun": [
   {
    "id": "gnews",
-   "ok": 73,
-   "failed": 1,
-   "items": 877
+   "ok": 0,
+   "failed": 74,
+   "items": 0
   },
   {
    "id": "hn",
    "ok": 74,
    "failed": 0,
-   "items": 718
+   "items": 716
   },
   {
    "id": "techmeme",
    "ok": 1,
    "failed": 0,
-   "items": 1
+   "items": 2
   },
   {
    "id": "youtube",
    "ok": 3,
    "failed": 0,
    "items": 15
+  },
+  {
+   "id": "linkedin",
+   "ok": 0,
+   "failed": 212,
+   "items": 0
   },
   {
    "id": "x",
@@ -39,8 +45,8 @@
   },
   {
    "id": "discovery",
-   "ok": 19,
-   "failed": 0,
+   "ok": 9,
+   "failed": 10,
    "items": 0
   },
   {
@@ -51,23 +57,243 @@
   }
  ],
  "dateCheck": {
-  "at": "2026-12-26T13:21:25.920Z",
-  "candidates": 1088,
-  "attempted": 60,
-  "resolved": 58,
-  "verified": 699,
-  "inferred": 91,
-  "unverified": 298,
-  "deferred": 110,
-  "lookupUnavailable": 0,
-  "homepageCandidates": 37,
+  "at": "2026-12-27T13:29:53.869Z",
+  "candidates": 1013,
+  "attempted": 0,
+  "resolved": 0,
+  "verified": 652,
+  "inferred": 78,
+  "unverified": 283,
+  "deferred": 65,
+  "lookupUnavailable": 60,
+  "homepageCandidates": 36,
   "homepageShown": 27,
-  "lookupHealthy": true,
-  "breaker": null,
+  "lookupHealthy": false,
+  "breaker": "self-test-failed:timeout,timeout,timeout",
   "budgetHit": false,
-  "ms": 50520
+  "ms": 59259
  },
  "items": [
+  {
+   "id": "1d309425be56",
+   "title": "OpenAI announces proof of full BSD conjecture",
+   "url": "https://twitter.com/danintheory/status/2137083755848438014",
+   "domain": "twitter.com",
+   "publishedAt": "2026-12-27T12:07:35Z",
+   "companySlug": "stack-openai",
+   "kind": "social",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51072974",
+     "points": 9,
+     "comments": 1
+    }
+   ],
+   "baseScore": 1.66,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "b5020f87e630",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "domain": "futurism.com",
+   "publishedAt": "2026-12-26T15:20:23Z",
+   "companySlug": "stack-openai",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51062008",
+     "points": 260,
+     "comments": 146
+    }
+   ],
+   "baseScore": 2.5,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "5402d50f94f1",
+   "title": "OpenAI proves the non-rank part of BSD as well",
+   "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+   "domain": "github.com",
+   "publishedAt": "2026-12-27T07:32:47Z",
+   "companySlug": "stack-openai",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51071424",
+     "points": 19,
+     "comments": 5
+    }
+   ],
+   "baseScore": 1.78,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "01fd93bae527",
+   "title": "Moved from Vercel to Cloudflare, went from $1000 to $49",
+   "url": "https://twitter.com/johnrush/status/2136498056757473583",
+   "domain": "twitter.com",
+   "publishedAt": "2026-12-26T23:42:34Z",
+   "companySlug": "stack-vercel",
+   "kind": "social",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51068262",
+     "points": 27,
+     "comments": 10
+    }
+   ],
+   "baseScore": 1.99,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "53c74c0b2f83",
+   "title": "Give your MCP service a suggestions endpoint",
+   "url": "https://blog.ragg.uk/posts/give-your-mcp-server-a-suggestions-endpoint/",
+   "domain": "blog.ragg.uk",
+   "publishedAt": "2026-12-27T13:18:34Z",
+   "companySlug": "stack-mcp",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51073512",
+     "points": 1,
+     "comments": 1
+    }
+   ],
+   "baseScore": 1.28,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "cbc11ef5715e",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "domain": "the-decoder.com",
+   "publishedAt": "2026-12-27T04:47:59Z",
+   "companySlug": "stack-claude",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51070475",
+     "points": 7,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.46,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "8d6572230d96",
+   "title": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]",
+   "url": "https://www.youtube.com/watch?v=IGUfJeCfVQQ",
+   "domain": "youtube.com",
+   "publishedAt": "2026-12-27T05:41:12Z",
+   "companySlug": "stack-openai",
+   "kind": "video",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51070772",
+     "points": 1,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.42,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "490e3faaac32",
+   "title": "Show HN: Browsewright – Pin web flows as APIs/Cron, or use live Browser MCP",
+   "url": "https://github.com/Yuikij/browsewright",
+   "domain": "github.com",
+   "publishedAt": "2026-12-27T12:49:25Z",
+   "companySlug": "stack-mcp",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51073280",
+     "points": 1,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.22,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "9cd6fb0c244b",
+   "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+   "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
+   "domain": "codepen.io",
+   "publishedAt": "2026-12-27T07:31:46Z",
+   "companySlug": "stack-claude-code",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51071418",
+     "points": 1,
+     "comments": 1
+    }
+   ],
+   "baseScore": 1.28,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "5207b5f18c4f",
+   "title": "Bloodwright: Low-RAM browser automation with diff-only ARIA CLI and MCP",
+   "url": "https://github.com/raihankhan-rk/bloodwright",
+   "domain": "github.com",
+   "publishedAt": "2026-12-27T09:00:12Z",
+   "companySlug": "stack-mcp",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51071911",
+     "points": 1,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.22,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "dd67d9d2aa91",
+   "title": "Show HN: Video Skills – Claude makes finished videos in code",
+   "url": "https://github.com/awesome-video-skills/awesome-video-skills",
+   "domain": "github.com",
+   "publishedAt": "2026-12-27T07:06:35Z",
+   "companySlug": "stack-claude",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51071280",
+     "points": 1,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.22,
+   "track": "stack",
+   "hot": true
+  },
   {
    "id": "b368f9ae3245",
    "title": "Xiaomi's mimo v2.6 seems to call itself claude?",
@@ -89,6 +315,26 @@
    "hot": true
   },
   {
+   "id": "3ae7addc397e",
+   "title": "Show HN: Rex-agent – 1 orchestrator for Claude Code and Codex on Rex terminal",
+   "url": "https://github.com/iliyavalchanov/rex-agent",
+   "domain": "github.com",
+   "publishedAt": "2026-12-26T14:31:50Z",
+   "companySlug": "stack-claude-code",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51061441",
+     "points": 2,
+     "comments": 1
+    }
+   ],
+   "baseScore": 1.35,
+   "track": "stack",
+   "hot": true
+  },
+  {
    "id": "d5588ec39290",
    "title": "Streamer clones unreleased indie game with Claude in 20 minutes",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
@@ -105,6 +351,46 @@
     }
    ],
    "baseScore": 1.38,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "b1e353347643",
+   "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
+   "url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
+   "domain": "github.com",
+   "publishedAt": "2026-12-26T17:06:04Z",
+   "companySlug": "stack-openai",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51063590",
+     "points": 1,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.22,
+   "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "39643ef663e7",
+   "title": "Show HN: Jig Screen – macOS screensaver to monitor Claude Code sessions",
+   "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+   "domain": "github.com",
+   "publishedAt": "2026-12-26T14:18:30Z",
+   "companySlug": "stack-claude-code",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=51061286",
+     "points": 2,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.29,
    "track": "stack",
    "hot": true
   },
@@ -166,6 +452,24 @@
    ],
    "baseScore": 1.29,
    "track": "stack",
+   "hot": true
+  },
+  {
+   "id": "9ac5ff3d01ac",
+   "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+   "url": "https://www.techmeme.com/261226/p9#a261226p9",
+   "domain": "techmeme.com",
+   "publishedAt": "2026-12-26T20:10:03.000Z",
+   "companySlug": "caffeine",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "techmeme",
+     "url": "https://www.techmeme.com/261226/p9#a261226p9"
+    }
+   ],
+   "baseScore": 1.1,
+   "track": "company",
    "hot": true
   },
   {
@@ -287,6 +591,24 @@
    "hot": true
   },
   {
+   "id": "274b9ac9e804",
+   "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+   "url": "https://www.techmeme.com/261226/p7#a261226p7",
+   "domain": "techmeme.com",
+   "publishedAt": "2026-12-26T15:55:00.000Z",
+   "companySlug": "stack-claude",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "techmeme",
+     "url": "https://www.techmeme.com/261226/p7#a261226p7"
+    }
+   ],
+   "baseScore": 1.1,
+   "track": "stack",
+   "hot": true
+  },
+  {
    "id": "dce4063a0415",
    "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
    "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
@@ -318,8 +640,8 @@
     {
      "id": "hn",
      "url": "https://news.ycombinator.com/item?id=51042083",
-     "points": 524,
-     "comments": 231
+     "points": 529,
+     "comments": 233
     }
    ],
    "baseScore": 2.66,
@@ -422,9 +744,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ae4106ac8220",
@@ -520,9 +842,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "bc67f86e5f61",
@@ -540,9 +862,9 @@
    ],
    "baseScore": 2.4,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "312e8accd217",
@@ -560,9 +882,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9e293e6ce3c0",
@@ -738,9 +1060,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a628c16b4e92",
@@ -758,9 +1080,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "65f64c2d29e0",
@@ -896,9 +1218,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3abb14b39919",
@@ -936,9 +1258,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9dbfbf560712",
@@ -1193,9 +1515,9 @@
    ],
    "baseScore": 1.25,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "url-path"
   },
   {
    "id": "7ec7b9f8a3c2",
@@ -1213,9 +1535,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a35c4bf75982",
@@ -1331,9 +1653,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "1677bb10bda0",
@@ -1430,9 +1752,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "37878195a13b",
@@ -1490,7 +1812,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e53bd6708391",
@@ -1548,9 +1871,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "251e3c83c0e1",
@@ -1568,9 +1891,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b1cb8d445eab",
@@ -1588,9 +1911,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fe98ab32ab42",
@@ -1628,9 +1951,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8eb1633f835a",
@@ -1708,9 +2031,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "da27aecef27d",
@@ -1729,7 +2052,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "8da2dc2c5160",
@@ -1787,9 +2111,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "url-path"
   },
   {
    "id": "863fa040ac57",
@@ -1807,9 +2131,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "url-path"
   },
   {
    "id": "713d7acfcf34",
@@ -1866,7 +2190,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e5db11ec5531",
@@ -1885,7 +2210,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "78618dc1002e",
@@ -1903,9 +2229,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "43713585ce39",
@@ -1963,9 +2289,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b932a23556df",
@@ -1983,9 +2309,9 @@
    ],
    "baseScore": 1.65,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "url-path"
   },
   {
    "id": "3ddb0d27244e",
@@ -2058,9 +2384,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5f2a91906faf",
@@ -2078,9 +2404,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f055a582a1d4",
@@ -2154,9 +2480,9 @@
    ],
    "baseScore": 1.5,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "aa60ddc4c618",
@@ -2174,9 +2500,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7b95f32a59bf",
@@ -2194,9 +2520,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "url-path"
   },
   {
    "id": "70e24e3bead7",
@@ -2274,9 +2600,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "492463176f5a",
@@ -2294,9 +2620,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "cdcf81ab38b6",
@@ -2451,9 +2777,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "80d6b410107d",
@@ -2471,9 +2797,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ab689eb8698c",
@@ -2512,7 +2838,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "9e52dd27ccee",
@@ -2530,9 +2857,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "fe17e6e674f3",
@@ -2590,9 +2917,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "158c054aac18",
@@ -2610,9 +2937,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "facc86545933",
@@ -2630,9 +2957,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "cb98ef9e1a2d",
@@ -2690,9 +3017,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "6255e7994f64",
@@ -2731,7 +3058,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "7e45e806c104",
@@ -2767,9 +3095,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7bcef3df7930",
@@ -2787,9 +3115,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0db45daec755",
@@ -2807,9 +3135,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "54d4758ae8f2",
@@ -2827,9 +3155,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "feed",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "feed"
   },
   {
    "id": "8cdc205f4617",
@@ -2847,9 +3175,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fbf4094f0c2a",
@@ -2867,9 +3195,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7b13df3fee19",
@@ -2888,7 +3216,8 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "stack",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e9d2849c64eb",
@@ -2966,9 +3295,9 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "hot": true,
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a2a31b477c65",
@@ -3006,9 +3335,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f65bf25e408b",
@@ -3027,8 +3355,7 @@
     }
    ],
    "baseScore": 2.15,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "66bc37613ef9",
@@ -3046,9 +3373,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fd74b1527946",
@@ -3066,9 +3392,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b2e1dd733e80",
@@ -3086,8 +3411,7 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company",
-   "hot": true
+   "track": "company"
   },
   {
    "id": "e54fba7605a2",
@@ -3105,9 +3429,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2f56893348d6",
@@ -3126,8 +3449,7 @@
     }
    ],
    "baseScore": 1.22,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "1efb9ce3fbe9",
@@ -3146,7 +3468,6 @@
    "baseScore": 1.1,
    "dateVerified": true,
    "track": "company",
-   "hot": true,
    "dateEvidence": "json-ld"
   },
   {
@@ -3165,9 +3486,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b93b9e1b99a9",
@@ -3185,9 +3505,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "57fcddb4818a",
@@ -3206,8 +3525,7 @@
     }
    ],
    "baseScore": 1.49,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "ec56af496fac",
@@ -3225,9 +3543,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "68c58408871d",
@@ -3246,8 +3563,7 @@
     }
    ],
    "baseScore": 1.42,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "2434469bf160",
@@ -3265,8 +3581,7 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "495768d03fae",
@@ -3284,9 +3599,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "company",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "647a7936b395",
@@ -3304,9 +3618,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "794daddb1141",
@@ -3325,8 +3638,7 @@
     }
    ],
    "baseScore": 1.28,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "1b5566f2e53d",
@@ -3345,7 +3657,7 @@
    "baseScore": 2.4,
    "dateVerified": false,
    "track": "stack",
-   "hot": true
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "6aec36234b14",
@@ -3364,8 +3676,7 @@
     }
    ],
    "baseScore": 1.34,
-   "track": "stack",
-   "hot": true
+   "track": "stack"
   },
   {
    "id": "e81b1b3d7fff",
@@ -3383,9 +3694,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack",
-   "hot": true
+   "dateEvidence": "json-ld"
   },
   {
    "id": "df8ee79407bb",
@@ -3441,8 +3751,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c75a3fef2758",
@@ -3460,8 +3770,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e13a6e8094ba",
@@ -3497,8 +3807,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c98c0f5c0cd0",
@@ -3516,8 +3826,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c72702e95ac6",
@@ -3573,8 +3883,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6e11c74c983a",
@@ -3705,8 +4015,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "81999dc3b69c",
@@ -3724,8 +4034,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "85994e199c0b",
@@ -3743,7 +4053,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "c5981cfe9d8c",
@@ -3761,8 +4072,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "498d054d528d",
@@ -3799,8 +4110,8 @@
    ],
    "baseScore": 2.4,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e94363238052",
@@ -3874,8 +4185,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f4f757590455",
@@ -3912,8 +4223,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ca51e4199f27",
@@ -3949,8 +4260,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "541843ef6e5c",
@@ -3968,8 +4279,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "24c67d5604c0",
@@ -4076,8 +4387,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3780dc1ebd4a",
@@ -4153,8 +4464,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "451d97f41007",
@@ -4209,8 +4520,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "97787e9a3a7c",
@@ -4228,8 +4539,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "d381391c82c7",
@@ -4265,8 +4576,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7564baca51c5",
@@ -4303,8 +4614,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ca97bd5e20a2",
@@ -4435,8 +4746,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "711424ee069f",
@@ -4547,8 +4858,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "aebabdc040c8",
@@ -4625,8 +4936,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4e000779edef",
@@ -4718,8 +5029,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "16bf24e1cf64",
@@ -4755,10 +5066,9 @@
     }
    ],
    "baseScore": 1.65,
-   "rssPublishedAt": "2026-12-23T04:39:49.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "b6d7a1807fe2",
@@ -4795,7 +5105,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "d15bab3306ed",
@@ -4851,8 +5162,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "35a8e5dccbc0",
@@ -4870,8 +5181,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9c1d8dcb1b37",
@@ -4965,8 +5276,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c4e59fab6b7a",
@@ -5057,8 +5368,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2c6ecf1b0cfb",
@@ -5114,8 +5425,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4ea7949aff13",
@@ -5152,8 +5463,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b2268b7c8acf",
@@ -5171,7 +5482,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "d86ea56b2a3a",
@@ -5206,8 +5518,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "dateEvidence": "no-agreeing-evidence",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "no-agreeing-evidence"
   },
   {
    "id": "10a3b64c784f",
@@ -5248,8 +5560,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "09753a85af3f",
@@ -5376,8 +5688,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9467bfca5a05",
@@ -5414,8 +5726,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "69f749e207f2",
@@ -5433,8 +5745,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "80955a61d112",
@@ -5525,8 +5837,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a8d97b8aa39a",
@@ -5544,8 +5856,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7fce2e459364",
@@ -5563,8 +5875,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "965add4d9a98",
@@ -5582,8 +5894,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "daf388d7b8f4",
@@ -5620,8 +5932,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "570b3ee3abeb",
@@ -5696,8 +6008,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fe0e786954b8",
@@ -5715,8 +6027,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "732727181454",
@@ -5734,8 +6046,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9969d173de03",
@@ -5791,7 +6103,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "520ca50ef9ba",
@@ -5809,31 +6122,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
-  },
-  {
-   "id": "f4a7c8b49203",
-   "title": "stripe acquisition of openrouter ai routing platform",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWpKcG13dThBMTQzMjVBWDY0RFYwZlZyT0FPRkFydC1XQ1F0cmxWeE5jaV90S3gzN0ZVTWd0ekJUZEpkMjdQWjFNbTg3UU5UWVVMNVJPRUF6N3JVeEYyX1lGSGRLT2xScHlEYURwWlg4UkxIRktFVjBPaWxRNTh5S0RQS0c0ck9BMVNtRw?oc=5",
-   "domain": "startupfortune.com",
-   "publishedAt": "2026-12-18T21:46:45.000Z",
-   "companySlug": "stack-openrouter",
-   "kind": "funding",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWpKcG13dThBMTQzMjVBWDY0RFYwZlZyT0FPRkFydC1XQ1F0cmxWeE5jaV90S3gzN0ZVTWd0ekJUZEpkMjdQWjFNbTg3UU5UWVVMNVJPRUF6N3JVeEYyX1lGSGRLT2xScHlEYURwWlg4UkxIRktFVjBPaWxRNTh5S0RQS0c0ck9BMVNtRw?oc=5"
-    },
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50990587",
-     "points": 2,
-     "comments": 0
-    }
-   ],
-   "baseScore": 3.09,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ec68b6ec3fbb",
@@ -5869,8 +6159,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d1d81a351486",
@@ -5945,8 +6235,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "dc2e36b4639c",
@@ -5964,8 +6254,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "455eb9f47fc6",
@@ -6020,7 +6310,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "ba674bec8214",
@@ -6057,8 +6348,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "url-path"
   },
   {
    "id": "43f54c4acacc",
@@ -6613,6 +6904,29 @@
    "dateEvidence": "json-ld"
   },
   {
+   "id": "3441450fe672",
+   "title": "Stripe's co-founders on Buying OpenRouter and how AI is reshaping the economy [video]",
+   "url": "https://www.youtube.com/watch?v=WbdsbwTC70o",
+   "domain": "youtube.com",
+   "publishedAt": "2026-12-18T21:46:45.000Z",
+   "companySlug": "stack-openrouter",
+   "kind": "video",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=50990587",
+     "points": 2,
+     "comments": 0
+    },
+    {
+     "id": "gnews",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWpKcG13dThBMTQzMjVBWDY0RFYwZlZyT0FPRkFydC1XQ1F0cmxWeE5jaV90S3gzN0ZVTWd0ekJUZEpkMjdQWjFNbTg3UU5UWVVMNVJPRUF6N3JVeEYyX1lGSGRLT2xScHlEYURwWlg4UkxIRktFVjBPaWxRNTh5S0RQS0c0ck9BMVNtRw?oc=5"
+    }
+   ],
+   "baseScore": 1.49,
+   "track": "stack"
+  },
+  {
    "id": "275afd250689",
    "title": "OpenAI finds researchers often can't tell what its Codex agents decided",
    "url": "https://mlq.ai/news/openai-finds-researchers-often-cant-tell-what-its-codex-agents-decided/",
@@ -6685,8 +6999,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "21330da7a9cc",
@@ -6908,7 +7222,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "ab05e5d54332",
@@ -7034,8 +7349,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0c6907d552f2",
@@ -7072,8 +7387,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a0bf68bd4460",
@@ -7133,8 +7448,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "272957c98833",
@@ -7227,8 +7542,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "30d64fd140a8",
@@ -7396,8 +7711,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "d8f78f4b7790",
@@ -7415,8 +7730,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "724f697e4858",
@@ -7434,8 +7749,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "6d79386acd3a",
@@ -7514,8 +7829,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4afe55bd14bd",
@@ -7609,8 +7924,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e8f2ac1b5a66",
@@ -7852,8 +8167,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "a9fd74818548",
@@ -7962,10 +8277,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-23T16:17:42.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "c1043bbc5f50",
@@ -7983,8 +8297,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "be3c4f0a0faf",
@@ -8114,8 +8428,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "8f66e6a63a5c",
@@ -8171,8 +8485,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "842c53428250",
@@ -8247,8 +8561,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f33108759147",
@@ -8340,8 +8654,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "17f9cd1f9bdc",
@@ -8663,8 +8977,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c17086e26882",
@@ -8701,8 +9015,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2412a6c4e748",
@@ -8776,8 +9090,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5e040224bca3",
@@ -8795,8 +9109,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "951bcd57cd17",
@@ -8832,8 +9146,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f16302e90bf2",
@@ -8906,8 +9220,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d9f8060094cb",
@@ -8925,8 +9239,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "acb8b45f9e81",
@@ -9001,8 +9315,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fc5fdf7b2cb6",
@@ -9020,8 +9334,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8ee1f79c9b30",
@@ -9039,8 +9353,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "adced4b10cf4",
@@ -9058,8 +9372,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "951c0d0d921e",
@@ -9077,8 +9391,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e55fddd90758",
@@ -9375,8 +9689,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "20ec45c29858",
@@ -9432,8 +9746,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "244915187632",
@@ -9470,8 +9784,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "007db62e7c49",
@@ -9489,8 +9803,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "0e06e8f3f035",
@@ -9546,8 +9860,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "cc9e3590399a",
@@ -9904,8 +10218,8 @@
    ],
    "baseScore": 1.25,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ece86b1b3f67",
@@ -10033,8 +10347,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "12daaef26d92",
@@ -10257,8 +10571,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fb3082d3db7c",
@@ -10351,8 +10665,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ddf3d113fd2a",
@@ -10389,8 +10703,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6db837e1a6de",
@@ -10483,8 +10797,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f727d78f15ff",
@@ -10502,8 +10816,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "26ccd948a4e4",
@@ -10521,8 +10835,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2a7f1244977b",
@@ -10540,8 +10854,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ec725b8fc82a",
@@ -10559,8 +10873,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "81788dfff5af",
@@ -11271,10 +11585,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-18T20:09:31.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "aecec9125302",
@@ -11384,8 +11697,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "44a56af2dc1e",
@@ -11403,8 +11716,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6d32517077d0",
@@ -11700,7 +12013,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "fe9888a94b9d",
@@ -11718,8 +12032,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5ec95f4b9be5",
@@ -11737,8 +12051,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "dateEvidence": "no-agreeing-evidence",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "no-agreeing-evidence"
   },
   {
    "id": "1fa575ca7c21",
@@ -11774,8 +12088,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3e9de02e3174",
@@ -11793,8 +12107,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b666552bee7a",
@@ -11812,8 +12126,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "40c4d5e4d963",
@@ -11831,8 +12145,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "df243d916432",
@@ -11850,8 +12164,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5f9c6bf31787",
@@ -11869,8 +12183,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "53901717c313",
@@ -11906,8 +12220,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "59888c987fd5",
@@ -11925,8 +12239,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3c10e8a4ca58",
@@ -11944,8 +12258,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4ca1dbba9092",
@@ -11963,8 +12277,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "29c0bedfb77f",
@@ -12227,8 +12541,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "42612eaf91e1",
@@ -12558,8 +12872,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "263c9ccdd83e",
@@ -12804,8 +13118,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c2893577b715",
@@ -12842,8 +13156,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "b25b0aee3465",
@@ -12916,8 +13230,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:datepublished",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:datepublished"
   },
   {
    "id": "e65eef2753e4",
@@ -12935,8 +13249,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a61d944b94e5",
@@ -12954,8 +13268,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "101f39dc4aac",
@@ -12973,8 +13287,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a6c7fdb34888",
@@ -12992,8 +13306,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ebb274119296",
@@ -13715,8 +14029,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "521e6aadc212",
@@ -13734,8 +14048,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "cf118a01dea1",
@@ -13753,8 +14067,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4b8556a92e70",
@@ -13772,8 +14086,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "abf5fb4f2da1",
@@ -13791,8 +14105,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5c60ee1eae3a",
@@ -13810,8 +14124,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "ad07bec1fc00",
@@ -13829,8 +14143,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e193c79d2596",
@@ -13848,8 +14162,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b99ac0985ed0",
@@ -13867,8 +14181,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e46a951f3db0",
@@ -13886,8 +14200,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "1df356a73165",
@@ -13944,25 +14258,6 @@
     }
    ],
    "baseScore": 1.28,
-   "track": "stack"
-  },
-  {
-   "id": "5402d50f94f1",
-   "title": "OpenAI Math: Transcendence",
-   "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-   "domain": "github.com",
-   "publishedAt": "2026-12-12T18:23:30Z",
-   "companySlug": "stack-openai",
-   "kind": "blog",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50867997",
-     "points": 4,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.38,
    "track": "stack"
   },
   {
@@ -14036,8 +14331,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "57bfb91577b0",
@@ -14055,8 +14350,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "1adaebacac1c",
@@ -14093,8 +14388,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a0224e4c3df0",
@@ -14187,10 +14482,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-21T11:15:39.000Z",
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f561b6a86b56",
@@ -14263,8 +14557,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "956ba1cc13b0",
@@ -14339,7 +14633,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "c2ac3bed844f",
@@ -14781,10 +15076,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-23T00:00:00.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "c691e6dfa907",
@@ -14858,7 +15152,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "2a7839cb32c1",
@@ -15083,8 +15378,8 @@
    ],
    "baseScore": 1.25,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "a15f782ef734",
@@ -15121,8 +15416,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3139496bfa59",
@@ -15197,8 +15492,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9f27256ae1d7",
@@ -15254,8 +15549,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "d3d0d2eec98d",
@@ -15273,8 +15568,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "49b235ee61a1",
@@ -15310,8 +15605,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e7b4b68551a6",
@@ -15329,8 +15624,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8db9247ddc62",
@@ -15348,8 +15643,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fb3c16fdc304",
@@ -15367,8 +15662,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "cf3d11f3022d",
@@ -15386,8 +15681,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9dbe970c1d9d",
@@ -15405,8 +15700,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ead783ef569e",
@@ -15460,8 +15755,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "046b53866e9d",
@@ -15479,8 +15774,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "eae7dc2caae4",
@@ -15498,8 +15793,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d724e7f476ff",
@@ -15535,8 +15830,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "98897a227f8e",
@@ -15822,6 +16117,25 @@
    "track": "stack"
   },
   {
+   "id": "2b223909ea48",
+   "title": "Midjourney V9",
+   "url": "https://www.midjourney.com/updates/version-9",
+   "domain": "midjourney.com",
+   "publishedAt": "2026-12-10T17:10:27Z",
+   "companySlug": "midjourney",
+   "kind": "blog",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=50840929",
+     "points": 4,
+     "comments": 0
+    }
+   ],
+   "baseScore": 1.38,
+   "track": "company"
+  },
+  {
    "id": "5837be9b4d1d",
    "title": "OpenAI Erlang SDK: Native AI Integration for Erlang/OTP",
    "url": "https://medium.com/@vkatsuba/openai-erlang-sdk-native-ai-integration-for-erlang-otp-2b5ca4d97fe8",
@@ -15874,8 +16188,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "fd0ba97967c4",
@@ -15893,8 +16207,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7f37ad54a2eb",
@@ -15914,27 +16228,6 @@
    ],
    "baseScore": 1.22,
    "track": "stack"
-  },
-  {
-   "id": "5eb6def883c6",
-   "title": "What Are AI Agents? Types, Uses, and How They Work (2026)",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zb21hYy1tNjUtbW5zWjlOVktJSG1EcUdEZEJTczVmUndiWENyNzZ1bG5lWEFweTFVMXU5VTZPeC1USkVFajFNUW9jX1FUS1BNakww?oc=5",
-   "domain": "shopify.com",
-   "publishedAt": "2026-12-10T08:00:00.000Z",
-   "companySlug": "minimal-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zb21hYy1tNjUtbW5zWjlOVktJSG1EcUdEZEJTczVmUndiWENyNzZ1bG5lWEFweTFVMXU5VTZPeC1USkVFajFNUW9jX1FUS1BNakww?oc=5"
-    },
-    {
-     "id": "youtube",
-     "url": "https://www.youtube.com/watch?v=Kmlh_xirLaU"
-    }
-   ],
-   "baseScore": 1.6,
-   "track": "company"
   },
   {
    "id": "c628b2119d2c",
@@ -16159,8 +16452,8 @@
    ],
    "baseScore": 2.4,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0eef81c67e73",
@@ -16178,8 +16471,8 @@
    ],
    "baseScore": 2.4,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3999dc07f2bd",
@@ -16290,8 +16583,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8e4b92134bcc",
@@ -16345,8 +16638,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "40c5ea434ade",
@@ -16439,6 +16732,27 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
+   "track": "company"
+  },
+  {
+   "id": "278861da884c",
+   "title": "AI Sales Agents Explained: What They Are and How They Work",
+   "url": "https://www.youtube.com/watch?v=Kmlh_xirLaU",
+   "domain": "youtube.com",
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "companySlug": "artisan",
+   "kind": "video",
+   "sources": [
+    {
+     "id": "youtube",
+     "url": "https://www.youtube.com/watch?v=Kmlh_xirLaU"
+    },
+    {
+     "id": "gnews",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zb21hYy1tNjUtbW5zWjlOVktJSG1EcUdEZEJTczVmUndiWENyNzZ1bG5lWEFweTFVMXU5VTZPeC1USkVFajFNUW9jX1FUS1BNakww?oc=5"
+    }
+   ],
+   "baseScore": 1.3,
    "track": "company"
   },
   {
@@ -16570,8 +16884,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "538d8944fbce",
@@ -16682,8 +16996,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4facdcee675b",
@@ -16701,8 +17015,8 @@
    ],
    "baseScore": 1.4,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "04b0d6a1bee7",
@@ -16720,8 +17034,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "abed958d1a86",
@@ -16739,8 +17053,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "61e680f04231",
@@ -16776,8 +17090,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a3dc3d0ad5e2",
@@ -16813,8 +17127,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "170356d580f7",
@@ -16832,8 +17146,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "053f2f881d5e",
@@ -16851,8 +17165,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e1228a5498cf",
@@ -16870,8 +17184,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6f8069b463c6",
@@ -16889,8 +17203,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0e7613e3f760",
@@ -16908,8 +17222,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "ab458801e3f6",
@@ -16927,8 +17241,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8ebb47711fea",
@@ -16982,8 +17296,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "539c583fe8e2",
@@ -17374,8 +17688,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "54d2843d060a",
@@ -17505,8 +17819,8 @@
    ],
    "baseScore": 2.4,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "dca27448eedc",
@@ -17597,8 +17911,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "58b32dfab613",
@@ -17616,7 +17930,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "5ea7244053f7",
@@ -17729,8 +18044,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2c9ebb212d90",
@@ -17900,7 +18215,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "478a1b3b5480",
@@ -18031,8 +18347,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0edbf22dcd26",
@@ -18050,8 +18366,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "1c5c5b023714",
@@ -18069,8 +18385,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "21a81e21824d",
@@ -18088,8 +18404,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "412a7598ef44",
@@ -18107,8 +18423,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d880cea4257f",
@@ -18126,8 +18442,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "9931bf907e78",
@@ -18145,8 +18461,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "625c36492efe",
@@ -18164,8 +18480,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "bc6fbdddf93d",
@@ -18183,8 +18499,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ebf5cd843e00",
@@ -18202,7 +18518,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e09c10874a65",
@@ -18220,8 +18537,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "62bb41e916fe",
@@ -18239,7 +18556,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "352ffba6c5fe",
@@ -18257,8 +18575,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b1db9a92299e",
@@ -18276,8 +18594,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5ec42520370d",
@@ -18295,8 +18613,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "97d1f1538d9b",
@@ -18314,8 +18632,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "56ea9c6132a5",
@@ -18333,8 +18651,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2f7661e25935",
@@ -18352,8 +18670,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "1b73bd04aaa7",
@@ -18371,8 +18689,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0d1bfb885fb8",
@@ -18621,8 +18939,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "07d9419268f3",
@@ -18920,8 +19238,8 @@
    ],
    "baseScore": 1.5,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8a656001ab23",
@@ -19128,8 +19446,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6a45c13ea057",
@@ -19481,8 +19799,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "84e0c803d021",
@@ -19500,8 +19818,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0d9ec48db18d",
@@ -19519,8 +19837,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4857bc1947d5",
@@ -19538,8 +19856,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "08baa661a013",
@@ -19557,8 +19875,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "73c766239f1e",
@@ -19576,8 +19894,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "60eebd2afb12",
@@ -19595,8 +19913,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "361a45e76111",
@@ -19613,10 +19931,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-15T08:00:00.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "7b15e4297eb5",
@@ -19634,8 +19951,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "e28836a0a5df",
@@ -19653,8 +19970,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "283823bc2b7b",
@@ -19690,8 +20007,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d7ebb80c33d9",
@@ -19709,8 +20026,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6a6e6e097ec6",
@@ -19728,8 +20045,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a4ab1ddcdf01",
@@ -19765,8 +20082,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "feed",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "feed"
   },
   {
    "id": "ae2cbe5bd01e",
@@ -19784,8 +20101,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "3ff1000909e4",
@@ -19859,7 +20176,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "9d27a06b3796",
@@ -19877,7 +20195,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "b8614a144896",
@@ -20249,8 +20568,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "dateEvidence": "no-agreeing-evidence",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "no-agreeing-evidence"
   },
   {
    "id": "fc2a3459cec9",
@@ -20456,8 +20775,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "410169b3072c",
@@ -20550,7 +20869,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e17f6bfa0be2",
@@ -20568,8 +20888,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:datepublished",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "meta:datepublished"
   },
   {
    "id": "cbf9dc8e00bd",
@@ -20587,7 +20907,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "d36b55d32eb0",
@@ -20605,8 +20926,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "224ebe9a709f",
@@ -20624,8 +20945,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "url-path"
   },
   {
    "id": "52531791d067",
@@ -20643,7 +20964,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "be9abfdae90f",
@@ -20679,8 +21001,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "d24f24c2eaf0",
@@ -20698,8 +21020,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "16a96cc66839",
@@ -20717,8 +21039,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8d21f851bf3a",
@@ -20736,7 +21058,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "4581956bddd1",
@@ -20754,8 +21077,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "99c6d157434f",
@@ -20773,8 +21096,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "0120e51e341e",
@@ -20811,7 +21134,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "d79f5c6e9dbe",
@@ -20886,7 +21210,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "8455a818529e",
@@ -20904,7 +21229,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e201421545db",
@@ -20922,7 +21248,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "86b35d48a554",
@@ -20940,7 +21267,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "bbdb87b29b5b",
@@ -20958,8 +21286,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "bf10dfdebdc6",
@@ -21357,7 +21685,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "5bd686d193a8",
@@ -21411,7 +21740,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "511bafab8f0e",
@@ -21486,8 +21816,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5f2039d31837",
@@ -21505,7 +21835,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "b0d808939829",
@@ -21693,7 +22024,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "d480abc2e9b8",
@@ -22082,8 +22414,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "1276b7ead3fb",
@@ -22101,7 +22433,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "e63318f5e7b3",
@@ -22194,8 +22527,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2fa147a263d6",
@@ -22215,29 +22548,6 @@
    "dateVerified": true,
    "track": "stack",
    "dateEvidence": "json-ld"
-  },
-  {
-   "id": "5bfe111c66cf",
-   "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0YxUlBTTkZBZTFMekJGT013d0s1amFtVW9MVFRqcFhRWTdjdnRFVTBqWWxIUk4xelFiY2RHYlJ1a2tPclNsRFNIYkdIWWpBOG5LcjJ2N2FPWXQxNjQwcnR1SHZCT3ZORUtpX1VrcFlmcTd4NDVaYnJfSFZLZ2dKV2dVWXhLV1pDVllod2V0TWJGVXM2X1JEQTZyZnNkVFFobl9mVDhoQWxSQ2VyMTVjdnVwOA?oc=5",
-   "domain": "bloomberg.com",
-   "publishedAt": "2026-12-04T08:00:00.000Z",
-   "companySlug": "stack-coreweave",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0YxUlBTTkZBZTFMekJGT013d0s1amFtVW9MVFRqcFhRWTdjdnRFVTBqWWxIUk4xelFiY2RHYlJ1a2tPclNsRFNIYkdIWWpBOG5LcjJ2N2FPWXQxNjQwcnR1SHZCT3ZORUtpX1VrcFlmcTd4NDVaYnJfSFZLZ2dKV2dVWXhLV1pDVllod2V0TWJGVXM2X1JEQTZyZnNkVFFobl9mVDhoQWxSQ2VyMTVjdnVwOA?oc=5"
-    },
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50764875",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.72,
-   "track": "stack"
   },
   {
    "id": "a558be64db92",
@@ -22312,8 +22622,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:datepublished",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "meta:datepublished"
   },
   {
    "id": "65a112816ca1",
@@ -22367,7 +22677,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "2b2ccacbd6b7",
@@ -22709,6 +23020,29 @@
    "dateEvidence": "json-ld"
   },
   {
+   "id": "148ee5c9cc41",
+   "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
+   "domain": "bloomberg.com",
+   "publishedAt": "2026-12-04T08:00:00.000Z",
+   "companySlug": "stack-coreweave",
+   "kind": "other",
+   "sources": [
+    {
+     "id": "hn",
+     "url": "https://news.ycombinator.com/item?id=50764875",
+     "points": 1,
+     "comments": 0
+    },
+    {
+     "id": "gnews",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0YxUlBTTkZBZTFMekJGT013d0s1amFtVW9MVFRqcFhRWTdjdnRFVTBqWWxIUk4xelFiY2RHYlJ1a2tPclNsRFNIYkdIWWpBOG5LcjJ2N2FPWXQxNjQwcnR1SHZCT3ZORUtpX1VrcFlmcTd4NDVaYnJfSFZLZ2dKV2dVWXhLV1pDVllod2V0TWJGVXM2X1JEQTZyZnNkVFFobl9mVDhoQWxSQ2VyMTVjdnVwOA?oc=5"
+    }
+   ],
+   "baseScore": 1.22,
+   "track": "stack"
+  },
+  {
    "id": "9eb53b50bb52",
    "title": "Watch Lindy Li warns against tech oligarchs 'fear mongering' over AI cyber threats - Fox & Friends First",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFdrTG1hMG5wT1ZST3pqcHRkZEMydzdVWjRJNk9zS3FwT28xbFM1blZnS0ptWmktM1FXcmptb09GZTNuYkFhVS0wTjJwZF93S05XTnV4bVdhMHhWdERHT2FDQzBDRUVITm5NanBLVXl6TVE3RDV1UXk5ckZobk1qMmxmV2NMTUJWWjBEX2JaZ3hsQ2xBZ0hSTU9HVl9QR2w2MG42eTVLN3ltZHQ4cWRTdGF6UjNpaE1oaVA5WE9OYlJPMVFr?oc=5",
@@ -22724,8 +23058,8 @@
    ],
    "baseScore": 1.2,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "39490371ccab",
@@ -22876,8 +23210,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "af71c9703f65",
@@ -22895,7 +23229,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "338d37028efe",
@@ -22913,7 +23248,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "0fe59d78f0fb",
@@ -22931,7 +23267,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "8b4831e80eff",
@@ -22949,8 +23286,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4e753d5064f5",
@@ -22968,7 +23305,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "020eec15e80c",
@@ -22986,8 +23324,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e5d8c26b8382",
@@ -23005,8 +23343,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "72da48ecdd3b",
@@ -23024,8 +23362,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "46653a2b26dd",
@@ -23043,8 +23381,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "eb7bd7d71970",
@@ -23062,7 +23400,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "6825db3c2d6a",
@@ -23080,7 +23419,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "7a07dde89099",
@@ -23098,7 +23438,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "a6aeacf96f36",
@@ -23116,7 +23457,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "9d844ee4ff2c",
@@ -23134,7 +23476,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "6a352199bfc8",
@@ -23152,7 +23495,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "018d292ee810",
@@ -23354,7 +23698,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "de8b606928b4",
@@ -23372,8 +23717,8 @@
    ],
    "baseScore": 2.8,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7467e5078288",
@@ -23466,8 +23811,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "c1ac2dff47f4",
@@ -23578,10 +23923,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-08T08:00:00.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "ac82150bda89",
@@ -23598,10 +23942,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-12-14T08:00:00.000Z",
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "26f996eb8ff0",
@@ -23712,8 +24055,8 @@
    ],
    "baseScore": 2.4,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "53db3fef1fc3",
@@ -23787,8 +24130,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "58c216913e67",
@@ -23806,8 +24149,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "ef296b421ac8",
@@ -23956,10 +24299,9 @@
     }
    ],
    "baseScore": 2.4,
-   "rssPublishedAt": "2026-12-21T18:23:52.000Z",
    "dateVerified": true,
-   "dateEvidence": "feed",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "feed"
   },
   {
    "id": "4b2d2dff15ac",
@@ -23996,8 +24338,8 @@
    ],
    "baseScore": 1.2,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "130af29184f9",
@@ -24147,8 +24489,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "url-path"
   },
   {
    "id": "a82430a0ec90",
@@ -24166,7 +24508,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "5a02532ef20b",
@@ -24184,8 +24527,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "2d2bb6e1765a",
@@ -24203,8 +24546,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8bb60ac67c9e",
@@ -24222,8 +24565,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "d4d92a47f7cb",
@@ -24241,8 +24584,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "78f42cb8c0e1",
@@ -24260,8 +24603,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "93a878ff045c",
@@ -24279,7 +24622,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "7ea61f82685b",
@@ -24297,8 +24641,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "df24b4464585",
@@ -24316,7 +24660,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "b8ce962702c3",
@@ -24334,8 +24679,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "a90668993b9b",
@@ -24353,7 +24698,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "055fb97d4c2e",
@@ -24371,8 +24717,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b533c7746100",
@@ -24390,8 +24736,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "0bacd0dc7834",
@@ -24409,8 +24755,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "07fe4fe7a358",
@@ -24428,7 +24774,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "d16abc6c2b09",
@@ -24464,8 +24811,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "1f90961eac96",
@@ -24483,8 +24830,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "2d3d17770aa3",
@@ -24502,8 +24849,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d29152e717c5",
@@ -24749,8 +25096,8 @@
    ],
    "baseScore": 1.8,
    "dateVerified": true,
-   "dateEvidence": "meta:og:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:og:article:published_time"
   },
   {
    "id": "cca4021de26d",
@@ -24992,7 +25339,8 @@
    ],
    "baseScore": 1.65,
    "dateVerified": false,
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "lookup-unavailable"
   },
   {
    "id": "8fc3559f7f88",
@@ -25159,24 +25507,6 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company"
-  },
-  {
-   "id": "bdefbd2e8d04",
-   "title": "DigitalOcean Holdings (DOCN) Valuation: Why the Cloud Stock Looks Significantly Overvalued",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEhxc1JzNGR0UldLVzl3TzhfVm5KZ29kOTVKQ1k4WmVuVzdWUHg5dWtmb29BeFktZXRsa3dBT0xlTmpCWlYxMDlNeS1QOGNGOG15N2FFWi0td0JpYTVvVEdORTJTX3ZUTFdoTTV0cVBkU0FfMTVuOG90SV80Qmo2cUhGdDZEd0tzcDlBcXVDbzc3MG1LUUNVellGWWJNZkR2MGxnbTFfMjAzTy03OVdjTHF1ckx1cnJrUXN3QjBUWGYxYlF1?oc=5",
-   "domain": "gurufocus.com",
-   "publishedAt": "2026-12-01T08:00:00.000Z",
-   "companySlug": "stack-digitalocean",
-   "kind": "funding",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEhxc1JzNGR0UldLVzl3TzhfVm5KZ29kOTVKQ1k4WmVuVzdWUHg5dWtmb29BeFktZXRsa3dBT0xlTmpCWlYxMDlNeS1QOGNGOG15N2FFWi0td0JpYTVvVEdORTJTX3ZUTFdoTTV0cVBkU0FfMTVuOG90SV80Qmo2cUhGdDZEd0tzcDlBcXVDbzc3MG1LUUNVellGWWJNZkR2MGxnbTFfMjAzTy03OVdjTHF1ckx1cnJrUXN3QjBUWGYxYlF1?oc=5"
-    }
-   ],
-   "baseScore": 2.4,
-   "dateVerified": false,
-   "track": "stack"
   },
   {
    "id": "5b5722a8db7d",
@@ -25533,8 +25863,8 @@
    ],
    "baseScore": 2.4,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "bcfa0f31581e",
@@ -25590,8 +25920,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "12ed15ed279d",
@@ -25609,8 +25939,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a3826f703821",
@@ -25628,8 +25958,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "8ecd06d4b334",
@@ -25647,8 +25977,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "75c7c1e89f59",
@@ -25666,8 +25996,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a25f01156f22",
@@ -25721,8 +26051,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:og:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:og:article:published_time"
   },
   {
    "id": "c76c34c1a101",
@@ -25740,8 +26070,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "8e6e8f46691e",
@@ -25777,8 +26107,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "788964f6ae38",
@@ -25796,8 +26126,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "url-path"
   },
   {
    "id": "10025201bca1",
@@ -25815,8 +26145,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "meta:article:published_time",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "meta:article:published_time"
   },
   {
    "id": "bc1a0180c90a",
@@ -26002,6 +26332,24 @@
    "dateVerified": true,
    "track": "stack",
    "dateEvidence": "json-ld"
+  },
+  {
+   "id": "bdefbd2e8d04",
+   "title": "DigitalOcean Holdings (DOCN) Valuation: Why the Cloud Stock Looks Significantly Overvalued",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEhxc1JzNGR0UldLVzl3TzhfVm5KZ29kOTVKQ1k4WmVuVzdWUHg5dWtmb29BeFktZXRsa3dBT0xlTmpCWlYxMDlNeS1QOGNGOG15N2FFWi0td0JpYTVvVEdORTJTX3ZUTFdoTTV0cVBkU0FfMTVuOG90SV80Qmo2cUhGdDZEd0tzcDlBcXVDbzc3MG1LUUNVellGWWJNZkR2MGxnbTFfMjAzTy03OVdjTHF1ckx1cnJrUXN3QjBUWGYxYlF1?oc=5",
+   "domain": "gurufocus.com",
+   "publishedAt": "2026-11-30T18:20:35.000Z",
+   "companySlug": "stack-digitalocean",
+   "kind": "funding",
+   "sources": [
+    {
+     "id": "gnews",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEhxc1JzNGR0UldLVzl3TzhfVm5KZ29kOTVKQ1k4WmVuVzdWUHg5dWtmb29BeFktZXRsa3dBT0xlTmpCWlYxMDlNeS1QOGNGOG15N2FFWi0td0JpYTVvVEdORTJTX3ZUTFdoTTV0cVBkU0FfMTVuOG90SV80Qmo2cUhGdDZEd0tzcDlBcXVDbzc3MG1LUUNVellGWWJNZkR2MGxnbTFfMjAzTy03OVdjTHF1ckx1cnJrUXN3QjBUWGYxYlF1?oc=5"
+    }
+   ],
+   "baseScore": 2.4,
+   "dateVerified": false,
+   "track": "stack"
   },
   {
    "id": "10291a5df10e",
@@ -26207,8 +26555,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "113665279729",
@@ -26376,8 +26724,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "dc35bf11861f",
@@ -26675,8 +27023,8 @@
    ],
    "baseScore": 1.25,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "5227a5a0f175",
@@ -26824,8 +27172,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "29e4fc42207b",
@@ -26843,8 +27191,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d75e74d0b226",
@@ -26862,8 +27210,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a8aab050e406",
@@ -26881,8 +27229,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "dbd095b32f65",
@@ -26936,8 +27284,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "149177ba8f56",
@@ -26973,8 +27321,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "a4dd7c72051c",
@@ -26992,8 +27340,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "97256fb7c67f",
@@ -27011,8 +27359,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "07b36b155eab",
@@ -27030,8 +27378,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4b253b9bb5d4",
@@ -27049,8 +27397,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "35397b5166bf",
@@ -27068,8 +27416,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "eec03c3ba780",
@@ -27087,8 +27435,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4741be40f9cc",
@@ -27784,24 +28132,6 @@
    "track": "stack"
   },
   {
-   "id": "2a9391587dc6",
-   "title": "Digitalocean Holdings Stock Price Forecast. Should You Buy DOCN?",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QZmlwTjhIX0pvek94ZHhGd3NxMzlvVGdxMERsOGpEUTVyZ0d0VmhBaV9JLWRNTFE5N2VIZmZtWjdiblVwSmU2Rg?oc=5",
-   "domain": "stockinvest.us",
-   "publishedAt": "2026-11-30T18:20:35.000Z",
-   "companySlug": "stack-digitalocean",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QZmlwTjhIX0pvek94ZHhGd3NxMzlvVGdxMERsOGpEUTVyZ0d0VmhBaV9JLWRNTFE5N2VIZmZtWjdiblVwSmU2Rg?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
    "id": "99cd465e5633",
    "title": "Tabby is a minimal Swift HTTP server with live route modification",
    "url": "https://github.com/BertanT/Tabby",
@@ -28185,8 +28515,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "0535949503c0",
@@ -28204,8 +28534,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "url-path"
   },
   {
    "id": "4d24764640fd",
@@ -28223,8 +28553,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "url-path",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "url-path"
   },
   {
    "id": "7a8efe987fab",
@@ -28242,8 +28572,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "6089995ef6d8",
@@ -28279,8 +28609,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "afc6387749f1",
@@ -28298,8 +28628,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "7d4e7245b0d7",
@@ -28335,8 +28665,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "69f575a56544",
@@ -28390,8 +28720,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "48c3c8b4f7e9",
@@ -28445,8 +28775,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b7ba471cd6db",
@@ -28518,8 +28848,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "f7d688f9ca89",
@@ -29448,8 +29778,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "e171bec18be7",
@@ -29467,8 +29797,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b68b04054588",
@@ -29731,25 +30061,6 @@
    "track": "stack"
   },
   {
-   "id": "ccf6f3f1492c",
-   "title": "XEBO.ai Raises $10.5M to Expand Voice-of-Customer Analytics",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVlkbUVZb0RQOG8zWlVVUm15Ym9LSl84X1hMbjJuOVFvQncwazFucVVxa0RlZS10bFNiUnZXdEozUWNhTmlidnc5dnY3eGZXVjYzMG13SGhsOWRZaDJTdjZrMEdTZC1MYXhTU0ZVUkVoY2tvX2VJTXFBVFZxaFJtd3NucHhsZF92WGVLaGhLeTU?oc=5",
-   "domain": "cxtoday.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "gamma",
-   "kind": "funding",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVlkbUVZb0RQOG8zWlVVUm15Ym9LSl84X1hMbjJuOVFvQncwazFucVVxa0RlZS10bFNiUnZXdEozUWNhTmlidnc5dnY3eGZXVjYzMG13SGhsOWRZaDJTdjZrMEdTZC1MYXhTU0ZVUkVoY2tvX2VJTXFBVFZxaFJtd3NucHhsZF92WGVLaGhLeTU?oc=5"
-    }
-   ],
-   "baseScore": 2.55,
-   "dateVerified": true,
-   "track": "company",
-   "dateEvidence": "json-ld"
-  },
-  {
    "id": "40ebf471e5be",
    "title": "Vercel Usage Stats – Black Friday Cyber Monday",
    "url": "https://vercel.com/bfcm",
@@ -29823,25 +30134,6 @@
     }
    ],
    "baseScore": 1.8,
-   "track": "stack"
-  },
-  {
-   "id": "b676a6e3b0dd",
-   "title": "ElevenLabs Targets $33B Valuation in New Funding Round",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCeFFYNGZkQmdJRms3ZEhDUnI0dUNETnU5WlloLTZHVnpCLUdHNmN3MFFWajVORE1pS3otS01wbFJ3UzdLY2hGQkYzMkozX0c1QzJRT1YyWTVvMEVaZGFycEZvalR3NUMwdmpxYTNIVldsVnBody1YSg?oc=5",
-   "domain": "emergent.sh",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-elevenlabs",
-   "kind": "funding",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCeFFYNGZkQmdJRms3ZEhDUnI0dUNETnU5WlloLTZHVnpCLUdHNmN3MFFWajVORE1pS3otS01wbFJ3UzdLY2hGQkYzMkozX0c1QzJRT1YyWTVvMEVaZGFycEZvalR3NUMwdmpxYTNIVldsVnBody1YSg?oc=5"
-    }
-   ],
-   "baseScore": 2.4,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
    "track": "stack"
   },
   {
@@ -30123,8 +30415,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "b4f141f3dd50",
@@ -30142,8 +30434,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "4dcd00394052",
@@ -30293,25 +30585,6 @@
    "track": "stack"
   },
   {
-   "id": "1b39219aab63",
-   "title": "Ask HN: Is Claude Code nerfing AI and agent-harness projects?",
-   "url": "https://news.ycombinator.com/item?id=50665232",
-   "domain": "news.ycombinator.com",
-   "publishedAt": "2026-11-27T10:27:39Z",
-   "companySlug": "stack-claude",
-   "kind": "social",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50665232",
-     "points": 3,
-     "comments": 4
-    }
-   ],
-   "baseScore": 1.58,
-   "track": "stack"
-  },
-  {
    "id": "402706a0271b",
    "title": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)",
    "url": "https://www.techmeme.com/261127/p17#a261127p17",
@@ -30326,25 +30599,6 @@
     }
    ],
    "baseScore": 1.1,
-   "track": "stack"
-  },
-  {
-   "id": "31a07d729afc",
-   "title": "OpenAI sued in Germany over the hurdles to canceling ChatGPT",
-   "url": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/",
-   "domain": "maccus.fr",
-   "publishedAt": "2026-11-27T12:50:30Z",
-   "companySlug": "stack-openai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50666343",
-     "points": 4,
-     "comments": 2
-    }
-   ],
-   "baseScore": 1.48,
    "track": "stack"
   },
   {
@@ -30438,10 +30692,9 @@
     }
    ],
    "baseScore": 1.1,
-   "rssPublishedAt": "2026-11-30T08:00:00.000Z",
    "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
+   "track": "stack",
+   "dateEvidence": "json-ld"
   },
   {
    "id": "d5ade2047bbc",
@@ -30515,25 +30768,6 @@
     }
    ],
    "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "4ebf6cf5f3c3",
-   "title": "Z.ai clarifies GLM-5.5 has not been delayed, scheduled for December launch",
-   "url": "https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/",
-   "domain": "reddit.com",
-   "publishedAt": "2026-11-26T17:55:10Z",
-   "companySlug": "stack-z-ai",
-   "kind": "social",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50657724",
-     "points": 27,
-     "comments": 4
-    }
-   ],
-   "baseScore": 1.92,
    "track": "stack"
   },
   {
@@ -30625,8 +30859,8 @@
    ],
    "baseScore": 1.1,
    "dateVerified": "inferred",
-   "dateEvidence": "time-tag",
-   "track": "company"
+   "track": "company",
+   "dateEvidence": "time-tag"
   },
   {
    "id": "0cca1381882f",
@@ -30667,25 +30901,6 @@
    "dateEvidence": "json-ld"
   },
   {
-   "id": "03622a64e140",
-   "title": "Show HN: Bloque – Hosted MCP gateway for teams without an IT department",
-   "url": "https://bloque.run",
-   "domain": "bloque.run",
-   "publishedAt": "2026-11-27T12:16:09Z",
-   "companySlug": "stack-mcp",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50666037",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
    "id": "50126cb8a0df",
    "title": "White Turf 2027 St. Moritz: Dates, Tickets and Family Days",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNdlVXWDh0aEFCTWNzVEFDdUZUbTV2RVlWVk16d3hzRXB4aHBYUm9NbmMxVnJNUWZVUEdtdy0xbDBBTmJ3OEVQZWs4T2o0dnBmOWNseXhUd05IeHZfYWtYaUI0NmpSOEFCa2ExWUQ5UDVhSmwyakE?oc=5",
@@ -30721,25 +30936,6 @@
    "baseScore": 1.1,
    "dateVerified": false,
    "track": "company"
-  },
-  {
-   "id": "861c55b1f6f8",
-   "title": "Show HN: Unterm v0.73 – Pure-Rust GPU Terminal Built for Claude Code, Codex, Agy",
-   "url": "https://unterm.app/",
-   "domain": "unterm.app",
-   "publishedAt": "2026-11-27T12:02:31Z",
-   "companySlug": "stack-claude",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50665909",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
   },
   {
    "id": "5c8c4eebbf99",
@@ -30799,25 +30995,6 @@
    "dateEvidence": "url-path"
   },
   {
-   "id": "d6b0f2f7dd01",
-   "title": "Stopping a Running Alignment Evaluation",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/stopping-a-running-alignment-evaluation/",
-   "domain": "openai.com",
-   "publishedAt": "2026-11-27T10:19:20Z",
-   "companySlug": "stack-openai",
-   "kind": "blog",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50665155",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
    "id": "aebe781be4ee",
    "title": "Opinion | No bots for tots: Skip the AI toys this Black Friday",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQUp3UVV5RGE4SXJDV1c3OFRqdTllUi1iZGRoeXRSVEt3eF9WUFZOSzBHbVM2MExNZDFXUDN6MTlTODZiSFdTcWgxdzVTOWhReU5CVWhRZGhMNEZxSHdCbmRYazZUaEtYSTJVZm1kSS0xYnVkWk90NGZlRkpVOFBGRTNDSVY4SnhIT2F4S3duaTJKMG9NWFJKUTNOTzk3YTVkR0huZFNR?oc=5",
@@ -30836,44 +31013,6 @@
    "track": "company"
   },
   {
-   "id": "ffae4af503d8",
-   "title": "Spotify Clone with Claude",
-   "url": "https://medium.com/@anthony.cherbuin/i-built-my-family-their-own-spotify-style-app-in-5-days-with-claude-9faa280c2624",
-   "domain": "medium.com",
-   "publishedAt": "2026-11-27T09:43:20Z",
-   "companySlug": "stack-claude",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50664876",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "7c3d7338723c",
-   "title": "OpenHarness – Build customizable agents as single-binary, OpenAI-compatible APIs",
-   "url": "https://openharness.prakhargurunani.com",
-   "domain": "openharness.prakhargurunani.com",
-   "publishedAt": "2026-11-26T23:26:23Z",
-   "companySlug": "stack-openai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50661000",
-     "points": 3,
-     "comments": 4
-    }
-   ],
-   "baseScore": 1.48,
-   "track": "stack"
-  },
-  {
    "id": "5b5b314f1768",
    "title": "Winning an AI call as a non-specialist, and EPSRC fellowship interviewer interviewed",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUV9ZbEtaeTZpc1BhcTVSdU1NMW1iTWstZENjN2VsMkNJeHpHWGJyTWxfOUV1VEtwV2FCZFJlWnNzajFHSEJ4TGpaWGxaaVA2aEJ2eGY4d0ZYM2VfTS1pWFJsSFpEVmVPZmNqTDJveWMxRVFEVjRzbnJ2bXZYbFAtVDFrUWZYM3poWkNBWkJnbm9Pdk1INkVINktWWFoxQkRKbmtYbDRsM3h5STg5VTdCLTBTa2tZVUgydWhYNFFPeGRjbkNzS3lTbHdXZzlTWU9Sdk8tQWtIS3MtRUVyRmVNRnZQLWVtU1c3b3BORVp2SnBPbnN6dEx3MF91SQ?oc=5",
@@ -30885,845 +31024,6 @@
     {
      "id": "gnews",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUV9ZbEtaeTZpc1BhcTVSdU1NMW1iTWstZENjN2VsMkNJeHpHWGJyTWxfOUV1VEtwV2FCZFJlWnNzajFHSEJ4TGpaWGxaaVA2aEJ2eGY4d0ZYM2VfTS1pWFJsSFpEVmVPZmNqTDJveWMxRVFEVjRzbnJ2bXZYbFAtVDFrUWZYM3poWkNBWkJnbm9Pdk1INkVINktWWFoxQkRKbmtYbDRsM3h5STg5VTdCLTBTa2tZVUgydWhYNFFPeGRjbkNzS3lTbHdXZzlTWU9Sdk8tQWtIS3MtRUVyRmVNRnZQLWVtU1c3b3BORVp2SnBPbnN6dEx3MF91SQ?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "company",
-   "dateEvidence": "json-ld"
-  },
-  {
-   "id": "2e8054b7cb0d",
-   "title": "New York Knicks Consider Jakob Poeltl And Moritz Wagner As Karl-Anthony Towns Talks Remain Stalled",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV3o1eFJTTHEtRnFhUDYxdlIyaF8yVVZDdTBPNTl0Vm11OXMyaXd4aWxmLTBBOVN5SjF0dVNZWWNPRkwzbXFCc1pCWHpIX1hXZ3R1eUN0SGtKZHhGSnZVd0RQMVhTLXBETERqdFNLMEdVbFhVNHhEZm95cDUzS3dETF9FaGk2YlFZX3gwdUlyQ05DUFQwa3hXbWNiNkZuLUVmSzZsZXY5bGt5blN4NXBNUHR3VzBOd1lOb2dJVlY4d1hyRGcwaWpQc1UxekZiZk4tdzNQOA?oc=5",
-   "domain": "sports.ndtv.com",
-   "publishedAt": "2026-11-27T12:16:27.000Z",
-   "companySlug": "moritz",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV3o1eFJTTHEtRnFhUDYxdlIyaF8yVVZDdTBPNTl0Vm11OXMyaXd4aWxmLTBBOVN5SjF0dVNZWWNPRkwzbXFCc1pCWHpIX1hXZ3R1eUN0SGtKZHhGSnZVd0RQMVhTLXBETERqdFNLMEdVbFhVNHhEZm95cDUzS3dETF9FaGk2YlFZX3gwdUlyQ05DUFQwa3hXbWNiNkZuLUVmSzZsZXY5bGt5blN4NXBNUHR3VzBOd1lOb2dJVlY4d1hyRGcwaWpQc1UxekZiZk4tdzNQOA?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "company",
-   "dateEvidence": "json-ld"
-  },
-  {
-   "id": "2344eed4334b",
-   "title": "Testers believe they're from Claude Opus 5.6 via 5.5 Extra",
-   "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-   "domain": "testingcatalog.com",
-   "publishedAt": "2026-11-26T14:38:57Z",
-   "companySlug": "stack-claude",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50655798",
-     "points": 14,
-     "comments": 2
-    }
-   ],
-   "baseScore": 1.67,
-   "track": "stack"
-  },
-  {
-   "id": "02fee4a72087",
-   "title": "Ask HN: What is the OpenRouter equivalent to launch in 2026?",
-   "url": "https://news.ycombinator.com/item?id=50660683",
-   "domain": "news.ycombinator.com",
-   "publishedAt": "2026-11-26T22:44:05Z",
-   "companySlug": "stack-openrouter",
-   "kind": "social",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50660683",
-     "points": 2,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.39,
-   "track": "stack"
-  },
-  {
-   "id": "da16eed030a6",
-   "title": "Sahara AI: Unlocks at Least 72.4 Million SAHARA - 26 Nov 2027",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVVaYTV4NGs3NTJlOURMUjJKVTZ0RXJJZGFSX1RuZ0RVVGY5R0ozbTZqQ1oyeEdIbU8xdjFZWFRfdXpQSG5qRkZiM3ZDc0xPbjFfbG5yT2hCZE5nSGdxc09sTDBQeThveGxOLTRmTWZacFFqZEI0NENLdnkxaWxycFMyXzdBSE40ak9zQjV5dXJvMnFEYUI5QTh5QUFPQXRNT0lQVF9WTU5UMGRadUFxVW0wR3E3RFNHNXNiR1B3cw?oc=5",
-   "domain": "tradingview.com",
-   "publishedAt": "2026-11-27T09:00:08.000Z",
-   "companySlug": "chainopera-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVVaYTV4NGs3NTJlOURMUjJKVTZ0RXJJZGFSX1RuZ0RVVGY5R0ozbTZqQ1oyeEdIbU8xdjFZWFRfdXpQSG5qRkZiM3ZDc0xPbjFfbG5yT2hCZE5nSGdxc09sTDBQeThveGxOLTRmTWZacFFqZEI0NENLdnkxaWxycFMyXzdBSE40ak9zQjV5dXJvMnFEYUI5QTh5QUFPQXRNT0lQVF9WTU5UMGRadUFxVW0wR3E3RFNHNXNiR1B3cw?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "company",
-   "dateEvidence": "json-ld"
-  },
-  {
-   "id": "3f10b50f1fa3",
-   "title": "ChainOpera AI: Unlocks at Least 11.25 Million COAI - May 2027",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUR6TFEyd201ZDYtQjQ4b2lFMGpVOUVTMVE5NXpGOFRSWUFKTVZXSDhDOXdxNF9RbmpTMi0tZVVCWHFmNkZhZ0p3aXBYME5LVmJCNV9UOTF4Y25tNnNPRi1ySzNaVHhydHFWWkNvYTRFTEVSZ002bjRlUkFTVG5SNEcyRmlocHlSa0VHSkhaVWZoMExPVVV6cExnMGU1akdrd2tnUkJsY3RCcnlGWld0ZHd2dk9BV1NHSkQxbjcxdw?oc=5",
-   "domain": "tradingview.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "chainopera-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUR6TFEyd201ZDYtQjQ4b2lFMGpVOUVTMVE5NXpGOFRSWUFKTVZXSDhDOXdxNF9RbmpTMi0tZVVCWHFmNkZhZ0p3aXBYME5LVmJCNV9UOTF4Y25tNnNPRi1ySzNaVHhydHFWWkNvYTRFTEVSZ002bjRlUkFTVG5SNEcyRmlocHlSa0VHSkhaVWZoMExPVVV6cExnMGU1akdrd2tnUkJsY3RCcnlGWld0ZHd2dk9BV1NHSkQxbjcxdw?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
-  },
-  {
-   "id": "e034ff016565",
-   "title": "Watch: Australian senator Fatima Payman speaks on Digital Duty of Care legislation in Parliament holding b",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUm5ORkVHRVhPMG1JWHZ1cW91d3FsZHJoWUpvbkFrNm4xZGw1U1VWVEZwNjJOY0FGVGRUc1MzdUZpYnB3OHQ4TzlYUWM1cGRiVjZkbWUxOTJJUEpVSm5XVmtfa2NBdGhrNjU4bEQ1RDV0a1hmNGJ1LWp1N0d6Y0pmVTFxUXFKQ0dWTHQ3ZzJOWmhITnpwZ185WUF1dDZZRFFzekUwSjRYc1h0SGJmVkFNTUNuaHdCS3Vydm0zcGFSQVlmUmJacnVMRnIxaFBIcnNfeEJMeTR5U0V2RVlXcUthUEg2WjJQMmFLMElSRDM0eXBaUTB3djR4cDFicFp6TVVxVnMybHZfR3diUUFKZG5PeUU2V3owc3JVb2huLUctdkFNbHhpVzdsSzJrbm0xUnhZZFZlZlY5VTfSAb4CQVVfeXFMTUpIMTlyTWplb0c3eEZDcFFhRjVHd2FZRmhsUFRqbEpPZnhyejd0OUdYWU9vTmVsZDducWxXX2lzRjQ1Y1oxbDFZQjhoejJFbm1SdTVjWVdGODFZZWI5OEg1MFRUU2dhQWphdjdZbWxYV1N6Z0pvWHh6VHpWemhRWnZaSVFzMXZ1SkJzU1dMNnU4TFluZFlZUklWV0dGcmVkb2Jkb1NqUlc3YUJEMk5tVWVMbW1vQjFQM3B0OFp6M0EzMGh1NkxNSXg3TWFKcndzcWhyMEMtMWxPeEowWkNaYXJWUzRRekpISV92UHBIcTJ1SFlrbkRxWk9DcGpwRmg4ZVlrMm45M1BnTF9CZklpSGtpbzZsMVhFVEY3cFllRFhiV2VFY2JtZHk5WGtuS3dSb0VLZm54YlFVNDNmYUNB?oc=5",
-   "domain": "m.economictimes.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "payman",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUm5ORkVHRVhPMG1JWHZ1cW91d3FsZHJoWUpvbkFrNm4xZGw1U1VWVEZwNjJOY0FGVGRUc1MzdUZpYnB3OHQ4TzlYUWM1cGRiVjZkbWUxOTJJUEpVSm5XVmtfa2NBdGhrNjU4bEQ1RDV0a1hmNGJ1LWp1N0d6Y0pmVTFxUXFKQ0dWTHQ3ZzJOWmhITnpwZ185WUF1dDZZRFFzekUwSjRYc1h0SGJmVkFNTUNuaHdCS3Vydm0zcGFSQVlmUmJacnVMRnIxaFBIcnNfeEJMeTR5U0V2RVlXcUthUEg2WjJQMmFLMElSRDM0eXBaUTB3djR4cDFicFp6TVVxVnMybHZfR3diUUFKZG5PeUU2V3owc3JVb2huLUctdkFNbHhpVzdsSzJrbm0xUnhZZFZlZlY5VTfSAb4CQVVfeXFMTUpIMTlyTWplb0c3eEZDcFFhRjVHd2FZRmhsUFRqbEpPZnhyejd0OUdYWU9vTmVsZDducWxXX2lzRjQ1Y1oxbDFZQjhoejJFbm1SdTVjWVdGODFZZWI5OEg1MFRUU2dhQWphdjdZbWxYV1N6Z0pvWHh6VHpWemhRWnZaSVFzMXZ1SkJzU1dMNnU4TFluZFlZUklWV0dGcmVkb2Jkb1NqUlc3YUJEMk5tVWVMbW1vQjFQM3B0OFp6M0EzMGh1NkxNSXg3TWFKcndzcWhyMEMtMWxPeEowWkNaYXJWUzRRekpISV92UHBIcTJ1SFlrbkRxWk9DcGpwRmg4ZVlrMm45M1BnTF9CZklpSGtpbzZsMVhFVEY3cFllRFhiV2VFY2JtZHk5WGtuS3dSb0VLZm54YlFVNDNmYUNB?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "company"
-  },
-  {
-   "id": "f2c9566726b3",
-   "title": "Fatima Payman: Meet the Australian Senator going viral for bringing her six-month-old baby to parliament",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWGxtQ2hzekUyRGdpaGtKdDBnT05Tc1B2dk4yNDNVMWFTTnFmNEN2c1QtVnVEbzNtakJDNWJxNjk3Yy1PLS05TFRFOEN3dWZHaFp4R2tfRFpteG9KQUdxZjBBTjJLZlg0cTlvc1N3RHd6dDE0MjlKcThmckRxMFZ3dTZDYmZzT2FDYTU0VE9xMk9SNHdkWXg2QTlodHZyU3RlU3JXZlMyWnU3RXFpT0x1X3FPaTRrT1Z3Y05nZ3pDYnBYQU8wMVBJei1nazNxWWtoLTdZR2puSkg0ZDBXRnBmTlgyYy1SdDFQWlVxdUtfaWhhLUw4SHNFTXNGQkxxQ1haakNZYkZfOVNBVkE4SVNsctIBlgJBVV95cUxNdWJsYmN5VHQ5WWVqdF93Wi15RWVjU3ZSbW92NURjQzg5R0g4OFVOTTFFNVhnNVNTbnlaNTJrWmtpRkJGc0pYUGZ2Q19XMnBrdEJqUkx3c0VEXzg0UUt0WHpMNEctOFByZE9mN2o2MUl4M1IwdldtT2FFNWlrYWE3dl9iS1BjMXpKRk91NnY3NDNWMXg1X1dHeUFRTnVFN1BQUU40RnY4UmZEZEdma2JrX2xNN3BFWFZ4RlRFbGIwNzB1S3hzb0RiOHdjNk1obk5oOHNrazk3NS1ldUotZng5V1BhRmFOcmhjbmpuOENaa2tLR2lVN1VKUURDdGxvQjZSY0ptdEZuUGViTjQ3WjRZdjVqNmkzZw?oc=5",
-   "domain": "timesofindia.indiatimes.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "payman",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWGxtQ2hzekUyRGdpaGtKdDBnT05Tc1B2dk4yNDNVMWFTTnFmNEN2c1QtVnVEbzNtakJDNWJxNjk3Yy1PLS05TFRFOEN3dWZHaFp4R2tfRFpteG9KQUdxZjBBTjJLZlg0cTlvc1N3RHd6dDE0MjlKcThmckRxMFZ3dTZDYmZzT2FDYTU0VE9xMk9SNHdkWXg2QTlodHZyU3RlU3JXZlMyWnU3RXFpT0x1X3FPaTRrT1Z3Y05nZ3pDYnBYQU8wMVBJei1nazNxWWtoLTdZR2puSkg0ZDBXRnBmTlgyYy1SdDFQWlVxdUtfaWhhLUw4SHNFTXNGQkxxQ1haakNZYkZfOVNBVkE4SVNsctIBlgJBVV95cUxNdWJsYmN5VHQ5WWVqdF93Wi15RWVjU3ZSbW92NURjQzg5R0g4OFVOTTFFNVhnNVNTbnlaNTJrWmtpRkJGc0pYUGZ2Q19XMnBrdEJqUkx3c0VEXzg0UUt0WHpMNEctOFByZE9mN2o2MUl4M1IwdldtT2FFNWlrYWE3dl9iS1BjMXpKRk91NnY3NDNWMXg1X1dHeUFRTnVFN1BQUU40RnY4UmZEZEdma2JrX2xNN3BFWFZ4RlRFbGIwNzB1S3hzb0RiOHdjNk1obk5oOHNrazk3NS1ldUotZng5V1BhRmFOcmhjbmpuOENaa2tLR2lVN1VKUURDdGxvQjZSY0ptdEZuUGViTjQ3WjRZdjVqNmkzZw?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "company"
-  },
-  {
-   "id": "d430ccbeb766",
-   "title": "'Peek-A-Boo!' Baby Steals the Show as Senator Mom Speaks in Australia's Parliament | Vantage",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaW5GeDBMOVhFWE9QU3lHLWQ0cGtsU0FBMHNtcVFDVGdFR2NPUUhWUXNDVG93QU1kSjBPUFVaekVmREN5cENQckU3UVJJdDMxNFMwYWlPVWs3YndGd01kamxiUXVudGJTbnFuZmpQcDRkaXU3blhvMUwtMmhET0duMnRhSWhmcW9oNkFlMUJMRGpGa1NrMGtDdDdrQnVGaEpyek41SkNTemd3YmNGMDUtRm5Ed1Roa0pHQko3Sm5nYlg5eXplNW45aEFWONIB0AFBVV95cUxNeVh6d2l2d2NyZVNHZFB5RVNPb0lyX1JaYnpGckZ0OEd3bG9uUGNwQ3dLS3hpbHQxM3RLV2Y2ZGdlUWdvZFlxVm5mM3gySEV0eEpjeWg0c3JWdVBaM05zdHpTX05fZkIyTXZibE5ocHpMNkNOZEhaSjRBSzU3cnhVMFVnVVE2RWJQb3lfWXRST1ZYLXhSS19BMmJQUzV2OWM1ZzFXRnhBWVB0UkQyZGsxOGxKWkE5c29SSWNsNTVqSUdiMmFmdGhzZTc4RERtT000?oc=5",
-   "domain": "firstpost.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "payman",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaW5GeDBMOVhFWE9QU3lHLWQ0cGtsU0FBMHNtcVFDVGdFR2NPUUhWUXNDVG93QU1kSjBPUFVaekVmREN5cENQckU3UVJJdDMxNFMwYWlPVWs3YndGd01kamxiUXVudGJTbnFuZmpQcDRkaXU3blhvMUwtMmhET0duMnRhSWhmcW9oNkFlMUJMRGpGa1NrMGtDdDdrQnVGaEpyek41SkNTemd3YmNGMDUtRm5Ed1Roa0pHQko3Sm5nYlg5eXplNW45aEFWONIB0AFBVV95cUxNeVh6d2l2d2NyZVNHZFB5RVNPb0lyX1JaYnpGckZ0OEd3bG9uUGNwQ3dLS3hpbHQxM3RLV2Y2ZGdlUWdvZFlxVm5mM3gySEV0eEpjeWg0c3JWdVBaM05zdHpTX05fZkIyTXZibE5ocHpMNkNOZEhaSjRBSzU3cnhVMFVnVVE2RWJQb3lfWXRST1ZYLXhSS19BMmJQUzV2OWM1ZzFXRnhBWVB0UkQyZGsxOGxKWkE5c29SSWNsNTVqSUdiMmFmdGhzZTc4RERtT000?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "company"
-  },
-  {
-   "id": "852b2076cd16",
-   "title": "Lawmaker Holds 6-Month-Old During Parliamentary Speech, Colleague Helps With Peekaboo",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jOU4ybWN0T3Rkbi1vblU3Z2lRVHFfRnFkTF9RemZHQ09IbkFiblpJVVdTVWRzaU1jQ0tWb1lnY2VJdFU4QTZXckJ2TUhMZUFCTVE?oc=5",
-   "domain": "news1.kr",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "payman",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jOU4ybWN0T3Rkbi1vblU3Z2lRVHFfRnFkTF9RemZHQ09IbkFiblpJVVdTVWRzaU1jQ0tWb1lnY2VJdFU4QTZXckJ2TUhMZUFCTVE?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "company"
-  },
-  {
-   "id": "7ff5aeca8f51",
-   "title": "Why CRM Readiness Could Make or Break Enterprise AI Projects",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZXd0QnRiY2gwb3h5T0hfTno1RmI5OW5tRFBXeDNkT3BKdGdBWDctRGVxLVpvQUZWcGpLNllCcG5ySXpIMEJnUENNZFJCMlc2R1hmYlY4QnZnY0Y0WUxLYzRGR0gxSWRqWWg2Y3ExOXpFb0tyVDRwMkR1akJpM3N1b1Z4ZXJPVzA?oc=5",
-   "domain": "cxtoday.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "gamma",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZXd0QnRiY2gwb3h5T0hfTno1RmI5OW5tRFBXeDNkT3BKdGdBWDctRGVxLVpvQUZWcGpLNllCcG5ySXpIMEJnUENNZFJCMlc2R1hmYlY4QnZnY0Y0WUxLYzRGR0gxSWRqWWg2Y3ExOXpFb0tyVDRwMkR1akJpM3N1b1Z4ZXJPVzA?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "company"
-  },
-  {
-   "id": "d9ffd8be7199",
-   "title": "[News] Distillation Crackdown, U.S. Curbs Hit China’s AI Roadmaps; Z.AI, Moonshot Face Potential Model Delays",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON09Zb0piTl9ZNkN0YnBweFVRbUhmeDMxRHRKMWpWM0ZmLUgzU0t0eExSczNpR2NtbkJ5aUwxeGtaekU3VlVUYVdNTlAzSnpfTTRhZUM5R2gzQjh0VFFYZk9oSXE1dzVkeU5IWC1jVllYZEVEdzVjZFJ6UDVsMUxiUm5KS1U5ZW9WdjhPZjFnWU95SkZUR2w0WmpFVzVpanpNZEJvU25FZEdnLUFSSzRYU24xNlVFMEtiRmRQeTYwN2hwMXFIZFVuM3IwMGdwTjgwWXE1RF9jSURoSlY3eW53?oc=5",
-   "domain": "trendforce.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-z-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON09Zb0piTl9ZNkN0YnBweFVRbUhmeDMxRHRKMWpWM0ZmLUgzU0t0eExSczNpR2NtbkJ5aUwxeGtaekU3VlVUYVdNTlAzSnpfTTRhZUM5R2gzQjh0VFFYZk9oSXE1dzVkeU5IWC1jVllYZEVEdzVjZFJ6UDVsMUxiUm5KS1U5ZW9WdjhPZjFnWU95SkZUR2w0WmpFVzVpanpNZEJvU25FZEdnLUFSSzRYU24xNlVFMEtiRmRQeTYwN2hwMXFIZFVuM3IwMGdwTjgwWXE1RF9jSURoSlY3eW53?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
-  },
-  {
-   "id": "a0f80c350e9f",
-   "title": "Chinese AI Model Delays: Z.AI, Moonshot Hit by US Curbs",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlNNnFJdWs3eHMtQmRza2FyOWRuT1hrQjNLZ3dWdlo2VTktQm1rbXFqWHEwV0pvX3NkTEZHUkhxRzZwc3ZpaWdzRk92bVN0SVh1UFVPc3p4MkR4eHJucmlReTNIcUxuVEFsbC1GMXFmbWNGVHJTZ29oRmIzT1VadnoyQ3VucDNKWUtieHNrbHl2cFhi?oc=5",
-   "domain": "shattered.io",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-z-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlNNnFJdWs3eHMtQmRza2FyOWRuT1hrQjNLZ3dWdlo2VTktQm1rbXFqWHEwV0pvX3NkTEZHUkhxRzZwc3ZpaWdzRk92bVN0SVh1UFVPc3p4MkR4eHJucmlReTNIcUxuVEFsbC1GMXFmbWNGVHJTZ29oRmIzT1VadnoyQ3VucDNKWUtieHNrbHl2cFhi?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
-  },
-  {
-   "id": "4af6f56234eb",
-   "title": "9 OpenRouter Alternatives: Tested and Reviewed in 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cUJDdndJcHVnMDFzYjlFdV93TFJEM2NoTEhBRk4wbl84d0lZdXYzRWtjNVM0WWprT3NHdEhmODhCVkpwbWlNcFNQQmhlZHM0Mlo5R2ZnelBIbTJUajZ2bndaa1VURFF5SnpzRFBfMA?oc=5",
-   "domain": "cybernews.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-openrouter",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cUJDdndJcHVnMDFzYjlFdV93TFJEM2NoTEhBRk4wbl84d0lZdXYzRWtjNVM0WWprT3NHdEhmODhCVkpwbWlNcFNQQmhlZHM0Mlo5R2ZnelBIbTJUajZ2bndaa1VURFF5SnpzRFBfMA?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
-  },
-  {
-   "id": "983791b9fb44",
-   "title": "Together AI Releases Hurdle, an Open-Source Tool for Testing Claude Code and Codex Agents",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQUJZcXotbDFFTGtSWFZOMzFVcGRqNElqaER6cHVvSWR4blpBNmduSlV5UXUwd2VXY0tLUUVfbjF3MWVNVUhlNjVTZldTYVRSeXdMaE5WWlNjRjRvTC1YQURaYU5mclZzWWFMZ0dNZXVGQm9NYmpYR3owd2pabmhkZTI1RlBYeGd3?oc=5",
-   "domain": "eweek.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-together-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQUJZcXotbDFFTGtSWFZOMzFVcGRqNElqaER6cHVvSWR4blpBNmduSlV5UXUwd2VXY0tLUUVfbjF3MWVNVUhlNjVTZldTYVRSeXdMaE5WWlNjRjRvTC1YQURaYU5mclZzWWFMZ0dNZXVGQm9NYmpYR3owd2pabmhkZTI1RlBYeGd3?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "63fb1af43669",
-   "title": "Missouri town keeps 93-year Christmas postmark tradition alive",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHJtWkJZc1M2RDU1MmlSXzFRcEx2S2NubEJqSVdYSHRQYUd2Q0l2TXlGczJWcHlQM1hjMnh3dkNmNTdGVEwtMXVvdktnNHBFTmVEaUt6MnAzbUlIbE16dXM3UDQwUE9PY05tcGdjckxmdHdXNDZYbkRlVHVtVkVMZkFOZGg0VVpFR0toZXBLOTJGbHUycmptTFd5SEtkMlpNLVB6UWVmQ2c5MGhWMnfSAbMBQVVfeXFMTlVkQ2E3aUQtbE1JN0JodnhYZ2dYeXd3SVBPMW0zWUJhdXNRcmVSUlNMSEpSV1dHWnp1WUIyYXhDTTg3QkZZV3A3aFhDNEJZOUdaeFkwaFhUQlNTa3VDN2VsSHNrUVp2bnFTa05oMlJyVEpjTnVlc0FfRGhpejUyNXlMSkdYczZ5WkZEMlFFNXNEQmNYYTF0MzE1bFU4VUFwQThSeFRlS210dDFvZWdiRVVGcjg?oc=5",
-   "domain": "fourstateshomepage.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-postmark",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHJtWkJZc1M2RDU1MmlSXzFRcEx2S2NubEJqSVdYSHRQYUd2Q0l2TXlGczJWcHlQM1hjMnh3dkNmNTdGVEwtMXVvdktnNHBFTmVEaUt6MnAzbUlIbE16dXM3UDQwUE9PY05tcGdjckxmdHdXNDZYbkRlVHVtVkVMZkFOZGg0VVpFR0toZXBLOTJGbHUycmptTFd5SEtkMlpNLVB6UWVmQ2c5MGhWMnfSAbMBQVVfeXFMTlVkQ2E3aUQtbE1JN0JodnhYZ2dYeXd3SVBPMW0zWUJhdXNRcmVSUlNMSEpSV1dHWnp1WUIyYXhDTTg3QkZZV3A3aFhDNEJZOUdaeFkwaFhUQlNTa3VDN2VsSHNrUVp2bnFTa05oMlJyVEpjTnVlc0FfRGhpejUyNXlMSkdYczZ5WkZEMlFFNXNEQmNYYTF0MzE1bFU4VUFwQThSeFRlS210dDFvZWdiRVVGcjg?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "dateEvidence": "json-ld",
-   "track": "stack"
-  },
-  {
-   "id": "db2111b6ac4b",
-   "title": "US makes AI development harder for China: new Z.AI and Moonshot models could be delayed until 2027",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JMTZEWmFpamhoVlhoQ1pWUWlGWjA3R1piOWNxQ0VMTE1MaHlvMldTRkJhUGRCdE1EOUFyeld4YUtrT0k2TVlRclcwczd0WExBY3VXS195X0QtSnJYNHBV0gFkQVVfeXFMTUJVZTdTd0dZS1Zyd295Y2swUXVxNUQ1Qk5QQXZGeDh1dDZ2SDNFRV9fMlZ5cG1kME1tVHpJbm5CaXR0a1IzVFgyRG9NRzJNaG9qWER1TFJidjRVVm42OUY4OGJ0NQ?oc=5",
-   "domain": "mezha.ua",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-z-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JMTZEWmFpamhoVlhoQ1pWUWlGWjA3R1piOWNxQ0VMTE1MaHlvMldTRkJhUGRCdE1EOUFyeld4YUtrT0k2TVlRclcwczd0WExBY3VXS195X0QtSnJYNHBV0gFkQVVfeXFMTUJVZTdTd0dZS1Zyd295Y2swUXVxNUQ1Qk5QQXZGeDh1dDZ2SDNFRV9fMlZ5cG1kME1tVHpJbm5CaXR0a1IzVFgyRG9NRzJNaG9qWER1TFJidjRVVm42OUY4OGJ0NQ?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "c12a6f6cf77c",
-   "title": "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNsVU1kTHVDQkJTaGZNTnJfek5wN3dRNFVSMTlSZjFjZVhyWGhXYl9wTEJDV2h0NVUtOEFUUzlGSE9BX2hMTk9lY1JxLVRtVXFBWnZ2TFZKSW9BakQ4TGdWeEp1LWV2YTVDcUdfc1NSbzY2TDlMMkQ2QjNNYmJidml0VjViQ0J4TXRPX2p6MWIyTWc?oc=5",
-   "domain": "finance.yahoo.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-coreweave",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNsVU1kTHVDQkJTaGZNTnJfek5wN3dRNFVSMTlSZjFjZVhyWGhXYl9wTEJDV2h0NVUtOEFUUzlGSE9BX2hMTk9lY1JxLVRtVXFBWnZ2TFZKSW9BakQ4TGdWeEp1LWV2YTVDcUdfc1NSbzY2TDlMMkQ2QjNNYmJidml0VjViQ0J4TXRPX2p6MWIyTWc?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "stack",
-   "dateEvidence": "json-ld"
-  },
-  {
-   "id": "6548c65d1bb3",
-   "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mQzQwaWYtd25tTk5QWEZSQURQeHF4UVNNOUswX3Q0OEt2aEZkVmRwLWhFN2VsazFGR3I5YTdhNDREeGV0SDJsYXRxSlVlNlVDalgwRUNfWGVQYXpFN0FaZA?oc=5",
-   "domain": "thenewstack.io",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-vercel",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mQzQwaWYtd25tTk5QWEZSQURQeHF4UVNNOUswX3Q0OEt2aEZkVmRwLWhFN2VsazFGR3I5YTdhNDREeGV0SDJsYXRxSlVlNlVDalgwRUNfWGVQYXpFN0FaZA?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "stack",
-   "dateEvidence": "json-ld"
-  },
-  {
-   "id": "887c91400cd7",
-   "title": "Mindgrasp – AI Study Assistant, Automated Notes & Interactive Study Tools",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2xJa2Y5aXJfNFFkTENrMXhBLTk1aDR0cnJfX3NsM3JlaUNkS2VxeEFwUE1NVUk4TzZrVGxGcDZpbGZESFk1WTlzY00tVGdQRFlTaTlIRHRvNlFCZXdQdEJfZG9ETk0xNVlrY2p6UzJyV2FkTWNJWjVGR1lKTEh3TmU0STg1OHVGVC1IdHB0NldTaVBEYmc?oc=5",
-   "domain": "quasa.io",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "polsia",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2xJa2Y5aXJfNFFkTENrMXhBLTk1aDR0cnJfX3NsM3JlaUNkS2VxeEFwUE1NVUk4TzZrVGxGcDZpbGZESFk1WTlzY00tVGdQRFlTaTlIRHRvNlFCZXdQdEJfZG9ETk0xNVlrY2p6UzJyV2FkTWNJWjVGR1lKTEh3TmU0STg1OHVGVC1IdHB0NldTaVBEYmc?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": "inferred",
-   "track": "company",
-   "dateEvidence": "time-tag"
-  },
-  {
-   "id": "3b2eed6d4b2c",
-   "title": "BoldVoice – English Pronunciation App, AI Speech Feedback & Accent Lessons",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMHkxMVZjVnFLVlUtY0t2cm5GRDRvN2NNNjZyeTBUN1dFMFpCUzVpRlBIRGdJSnZSZHFQemRDU1pKVTlkemZleGo3eTl4MHA4Q1RIVTZ2eGFfRzdCYWQ0MVJtdUZfT0kxaWZ6aVNQREZXeGpZRlZXdng4Vm5zNEVuZktBNE05bE5zX24ta0RxNFJZWjNvOEJN?oc=5",
-   "domain": "quasa.io",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "polsia",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMHkxMVZjVnFLVlUtY0t2cm5GRDRvN2NNNjZyeTBUN1dFMFpCUzVpRlBIRGdJSnZSZHFQemRDU1pKVTlkemZleGo3eTl4MHA4Q1RIVTZ2eGFfRzdCYWQ0MVJtdUZfT0kxaWZ6aVNQREZXeGpZRlZXdng4Vm5zNEVuZktBNE05bE5zX24ta0RxNFJZWjNvOEJN?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": "inferred",
-   "track": "company",
-   "dateEvidence": "time-tag"
-  },
-  {
-   "id": "1eab065d0207",
-   "title": "Vocal Image – AI Communication Coach, Voice Analysis & Guided Speaking Practice",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHk0NkhGWW4tWmlRUzJIU2NsNDg3SldEM3RwUWh1dzhVVmQ3d3FMYlJTRklHSFUweW0xa20xdnhiQk12d0lackVkRFh3UFd0LTh1TTBGSUhpMVRoWTdlbEVUT3FjNG1rS0txNzdXcGljakF3OG40aXlNUzZ0MDNPZTN3UHhvWHJtQnZNa2M5eGd4Ti1CLUtxazlCUVd2Zw?oc=5",
-   "domain": "quasa.io",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "polsia",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHk0NkhGWW4tWmlRUzJIU2NsNDg3SldEM3RwUWh1dzhVVmQ3d3FMYlJTRklHSFUweW0xa20xdnhiQk12d0lackVkRFh3UFd0LTh1TTBGSUhpMVRoWTdlbEVUT3FjNG1rS0txNzdXcGljakF3OG40aXlNUzZ0MDNPZTN3UHhvWHJtQnZNa2M5eGd4Ti1CLUtxazlCUVd2Zw?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": "inferred",
-   "track": "company",
-   "dateEvidence": "time-tag"
-  },
-  {
-   "id": "b252232c2c9d",
-   "title": "7 things you can do with Claude Code that have nothing to do with coding",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzg0am01eWtfeEpnSHV5YVZCcE85YndSREVjZzV4VXlCaDU1MkZOLWpWWEhsRWthUkJnTUo5bldOWDQ3TzcwMHBDWG1pSnN3eGU5TEZUYzdlTGZyVXpvdGRzck1FMXpUblc0UkZGSkE2cjNMVHVRXzN4NWlXUThxS0JuZWlrUUVYSEQ3Yld5N1NINGJqN0pvSlJoeDV5SlNYS1dwSnY3M2ktajkw?oc=5",
-   "domain": "tomsguide.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-claude-code",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzg0am01eWtfeEpnSHV5YVZCcE85YndSREVjZzV4VXlCaDU1MkZOLWpWWEhsRWthUkJnTUo5bldOWDQ3TzcwMHBDWG1pSnN3eGU5TEZUYzdlTGZyVXpvdGRzck1FMXpUblc0UkZGSkE2cjNMVHVRXzN4NWlXUThxS0JuZWlrUUVYSEQ3Yld5N1NINGJqN0pvSlJoeDV5SlNYS1dwSnY3M2ktajkw?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "dad5232b9176",
-   "title": "I let Claude Code run my Docker home server, and it does a better job than I ever did - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOERnVnM4M3BQbnV0RkwxbGFBMlJNS1hScjRldlBsdUhBOWl4TEpDZ2hyV3JWZEVrUjhldGFtR1hfeXp4OG5PWDBQWUNEMEd0aDJDallOMXRNU1F0a19kNEtSMXlDZW85d204bXR6Q214azZHY0pBQ0VhbjRYTUs4ZmNJZHNwTFVLQ2NxUGNXbllVemxsNGhSUXpOX01MMjR1S2RCMlA4cEtTa1hsWjBuWQ?oc=5",
-   "domain": "howtogeek.com",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "stack-claude-code",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOERnVnM4M3BQbnV0RkwxbGFBMlJNS1hScjRldlBsdUhBOWl4TEpDZ2hyV3JWZEVrUjhldGFtR1hfeXp4OG5PWDBQWUNEMEd0aDJDallOMXRNU1F0a19kNEtSMXlDZW85d204bXR6Q214azZHY0pBQ0VhbjRYTUs4ZmNJZHNwTFVLQ2NxUGNXbllVemxsNGhSUXpOX01MMjR1S2RCMlA4cEtTa1hsWjBuWQ?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "170e41f5da7a",
-   "title": "Talkpal – AI Language Tutor, Conversation Practice & Pronunciation Feedback",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXV0N3RiYUdDSUFsV0dtelBNeFFILUdkcExxTlFfd0RmcC1lUTBfbkFHMzVZNXQ1QjV3dml2Sk9YRTluVUFxOHlIVk5VVEkxTV8wNTBXLUt0aEk5QmFWb211b3dONkxZLUJmcVpYV19oanI3NTAzZENUclhyLTdGRjEtanRRUFBFdnFLTWJUSFpsSU5YNlVIdQ?oc=5",
-   "domain": "quasa.io",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "polsia",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXV0N3RiYUdDSUFsV0dtelBNeFFILUdkcExxTlFfd0RmcC1lUTBfbkFHMzVZNXQ1QjV3dml2Sk9YRTluVUFxOHlIVk5VVEkxTV8wNTBXLUt0aEk5QmFWb211b3dONkxZLUJmcVpYV19oanI3NTAzZENUclhyLTdGRjEtanRRUFBFdnFLTWJUSFpsSU5YNlVIdQ?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": "inferred",
-   "track": "company",
-   "dateEvidence": "time-tag"
-  },
-  {
-   "id": "2371b8f6cfba",
-   "title": "Two more foreign billionaires move to St Moritz",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0dnNUdSMi03YXYwdnZSbThsS3pYSF9YdU1xdTZvdm5tN1UyWmNPcXNoVWhqMXFuTnRsdzZhNzZ3Y0w3MDR3MXV1X3lZQXBnVzk5Z2NVZ0FLZ1J1enJzajBVVk15UlpQeXhETTBDQU9CRGlUeGhFbm9EMWs4WmROcmludWVFOHBWRUZkV0R2a2JzdmZMa0k0?oc=5",
-   "domain": "swissinfo.ch",
-   "publishedAt": "2026-11-27T08:00:00.000Z",
-   "companySlug": "moritz",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0dnNUdSMi03YXYwdnZSbThsS3pYSF9YdU1xdTZvdm5tN1UyWmNPcXNoVWhqMXFuTnRsdzZhNzZ3Y0w3MDR3MXV1X3lZQXBnVzk5Z2NVZ0FLZ1J1enJzajBVVk15UlpQeXhETTBDQU9CRGlUeGhFbm9EMWs4WmROcmludWVFOHBWRUZkV0R2a2JzdmZMa0k0?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "company",
-   "dateEvidence": "json-ld"
-  },
-  {
-   "id": "ab73761ddf7d",
-   "title": "Ava + Aaron: Your AI Go-to-Market Team | Artisan AI",
-   "url": "https://www.youtube.com/watch?v=aygTnFtFbiU",
-   "domain": "youtube.com",
-   "publishedAt": "2026-11-26T23:06:25.000Z",
-   "companySlug": "artisan",
-   "kind": "video",
-   "sources": [
-    {
-     "id": "youtube",
-     "url": "https://www.youtube.com/watch?v=aygTnFtFbiU"
-    }
-   ],
-   "baseScore": 1.3,
-   "track": "company"
-  },
-  {
-   "id": "752da5b512b4",
-   "title": "Form 4 Integer Holdings Corp: Payman Khales (Director, President & CEO) For: 17 November",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDFoSWpzUDA1NTlCRElKdjJDUFhzTG1UVFF6WHItYzJubWF5MExWRWttN19nM05vSFVPXy1aWE9lZmxxSzdRUFVjaURIOW04ejFVQTdCZEN0b3ctbmJ4QUZnMUN6cjlrOGY2NmNuRWUtd1FGMXgydWtnVDhZdUxBWEZlWjdrTjU2WW5ublpOR0lQbTBqME8waVJBUmJxTDZQQV9tOE10RkZGWTJJU09sUEMxU0VsWEdURy1XYlZpNHNKWkVtOFBGaERtcFNJeWh2ejJOeWMzeTd5cGM?oc=5",
-   "domain": "uk.investing.com",
-   "publishedAt": "2026-11-27T05:32:00.000Z",
-   "companySlug": "payman",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDFoSWpzUDA1NTlCRElKdjJDUFhzTG1UVFF6WHItYzJubWF5MExWRWttN19nM05vSFVPXy1aWE9lZmxxSzdRUFVjaURIOW04ejFVQTdCZEN0b3ctbmJ4QUZnMUN6cjlrOGY2NmNuRWUtd1FGMXgydWtnVDhZdUxBWEZlWjdrTjU2WW5ublpOR0lQbTBqME8waVJBUmJxTDZQQV9tOE10RkZGWTJJU09sUEMxU0VsWEdURy1XYlZpNHNKWkVtOFBGaERtcFNJeWh2ejJOeWMzeTd5cGM?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "company"
-  },
-  {
-   "id": "957e585b2b20",
-   "title": "Saudi national charged in OpenAI bugging to be released on $1M bond",
-   "url": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
-   "domain": "cnbc.com",
-   "publishedAt": "2026-11-26T21:23:08Z",
-   "companySlug": "stack-openai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50659969",
-     "points": 2,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.29,
-   "track": "stack"
-  },
-  {
-   "id": "2eacf1379a70",
-   "title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
-   "url": "https://github.com/batanus/lip-dictation",
-   "domain": "github.com",
-   "publishedAt": "2026-11-26T14:25:08Z",
-   "companySlug": "stack-claude-code",
-   "kind": "blog",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50655639",
-     "points": 5,
-     "comments": 1
-    }
-   ],
-   "baseScore": 1.47,
-   "track": "stack"
-  },
-  {
-   "id": "c1f58f6de06d",
-   "title": "From ISEF finalist to Midjourney founder: David Holz reflects on creativity, entrepreneurship and the role of AI",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBucHRkMFFVNlVubndacTlva2FRT1pfMGwwdVJFR3lMbnRzWWVEMFEwWldoaEY5dGdIbm00?oc=5",
-   "domain": "t.co",
-   "publishedAt": "2026-11-27T04:10:46.000Z",
-   "companySlug": "midjourney",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBucHRkMFFVNlVubndacTlva2FRT1pfMGwwdVJFR3lMbnRzWWVEMFEwWldoaEY5dGdIbm00?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": true,
-   "track": "company",
-   "dateEvidence": "meta:article:published_time"
-  },
-  {
-   "id": "ab6df2502e6c",
-   "title": "HappyRobot closes $6.2M in three deals in 48 hours, a new record",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1dhbW5TVWpVR1JnS2c4OGs1VGNBb0dQeEVDYm5FUUFBc1BES05TQzlMb1Nzd0pMT2Juam5xV3NJTkJqRVZ3akJESno0V1BZTzVsUEc5SHJwUGVTVzhyaUJwLXp5cmpxSXRqMWlwYnI1M1JfVzl5SDl6MFBQdWRxRDFoTXRsSThORHBkQkNTMkJiaXJzMzlLbzl6LXI?oc=5",
-   "domain": "app.dealroom.co",
-   "publishedAt": "2026-11-27T01:51:54.000Z",
-   "companySlug": "stack-happyrobot",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1dhbW5TVWpVR1JnS2c4OGs1VGNBb0dQeEVDYm5FUUFBc1BES05TQzlMb1Nzd0pMT2Juam5xV3NJTkJqRVZ3akJESno0V1BZTzVsUEc5SHJwUGVTVzhyaUJwLXp5cmpxSXRqMWlwYnI1M1JfVzl5SDl6MFBQdWRxRDFoTXRsSThORHBkQkNTMkJiaXJzMzlLbzl6LXI?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "c6a8974d8f28",
-   "title": "Google gives AI agents 69 days to move to Workspace MCP",
-   "url": "https://vortner.de/blog/google-workspace-mcp-69-days",
-   "domain": "vortner.de",
-   "publishedAt": "2026-11-26T15:18:46Z",
-   "companySlug": "stack-mcp",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50656204",
-     "points": 2,
-     "comments": 1
-    }
-   ],
-   "baseScore": 1.35,
-   "track": "stack"
-  },
-  {
-   "id": "5f355c8e0786",
-   "title": "Gluing My Machines Together with Vercel Board and Herdr",
-   "url": "https://bajcic.com/blog/301/gluing-my-machines-together-with-vercel-board-and-herdr/",
-   "domain": "bajcic.com",
-   "publishedAt": "2026-11-26T19:53:14Z",
-   "companySlug": "stack-vercel",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50658988",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "d95b3f2dfe6d",
-   "title": "This Thanksgiving, I'm Grateful for Claude",
-   "url": "https://www.theatlantic.com/family/2026/11/ai-claude-family-dinner/689550/",
-   "domain": "theatlantic.com",
-   "publishedAt": "2026-11-26T16:35:40Z",
-   "companySlug": "stack-claude",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50656915",
-     "points": 1,
-     "comments": 1
-    }
-   ],
-   "baseScore": 1.28,
-   "track": "stack"
-  },
-  {
-   "id": "01f1b1c28b48",
-   "title": "Back up your Claude Code sessions and use them on any machine",
-   "url": "https://session-vault.dev/",
-   "domain": "session-vault.dev",
-   "publishedAt": "2026-11-26T13:43:14Z",
-   "companySlug": "stack-claude-code",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50655243",
-     "points": 3,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.34,
-   "track": "stack"
-  },
-  {
-   "id": "e12fdf35d122",
-   "title": "Bao – A Desktop Pet for Claude",
-   "url": "https://news.ycombinator.com/item?id=50655460",
-   "domain": "news.ycombinator.com",
-   "publishedAt": "2026-11-26T14:07:33Z",
-   "companySlug": "stack-claude",
-   "kind": "social",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50655460",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.32,
-   "track": "stack"
-  },
-  {
-   "id": "ec782d068ea8",
-   "title": "An MCP server that tells your assistant if a price is a deal (FR/DE)",
-   "url": "https://dealectics.com/connect",
-   "domain": "dealectics.com",
-   "publishedAt": "2026-11-26T16:15:48Z",
-   "companySlug": "stack-mcp",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50656755",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "80084e48ba97",
-   "title": "Show HN: Lockward – a lockfile for skills and MCP servers your AI agent loads",
-   "url": "https://github.com/Breaktroughf1/lockward",
-   "domain": "github.com",
-   "publishedAt": "2026-11-26T15:01:29Z",
-   "companySlug": "stack-mcp",
-   "kind": "blog",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50656050",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "e815de00272e",
-   "title": "Show HN: Claude wrote the 115 nonzero weights of a maze-solving net, no training",
-   "url": "https://cellular-wsp-maze.onrender.com/",
-   "domain": "cellular-wsp-maze.onrender.com",
-   "publishedAt": "2026-11-26T14:27:38Z",
-   "companySlug": "stack-claude",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50655673",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "c41f2139348a",
-   "title": "Google's Gmail MCP Prompts Don't Stop Agents with Shell Access",
-   "url": "https://www.suncly.com/research/gmail-mcp-prompts",
-   "domain": "suncly.com",
-   "publishedAt": "2026-11-26T14:15:56Z",
-   "companySlug": "stack-mcp",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "hn",
-     "url": "https://news.ycombinator.com/item?id=50655539",
-     "points": 1,
-     "comments": 0
-    }
-   ],
-   "baseScore": 1.22,
-   "track": "stack"
-  },
-  {
-   "id": "d9f582f61299",
-   "title": "n8n's Jan Oberhauser: from token-maxxing to tokenomics, most steps don't need AI",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORV9qVFlvSm9scUwxWVdHalhlZmlwMXpGZ0xyYUxocnNRRFRTWU1XR3FCRWdxZExfNUxIel9yODFqMENEWEN2N2YzUFcwYlRnZjJ4WkItSnRNTnZpR3RIMkJlbDlhdGxDR0xJUnVEZG5wcUZaRjJJd3pqSWVKUDlOVjVHM09xLVE1Z2NDbDlneWp6U1UxaGZiYTdTU0ZkRXZzQlIwaGU0QWloRXQ0MUF3OEJ3?oc=5",
-   "domain": "app.dealroom.co",
-   "publishedAt": "2026-11-26T17:30:28.000Z",
-   "companySlug": "stack-n8n",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORV9qVFlvSm9scUwxWVdHalhlZmlwMXpGZ0xyYUxocnNRRFRTWU1XR3FCRWdxZExfNUxIel9yODFqMENEWEN2N2YzUFcwYlRnZjJ4WkItSnRNTnZpR3RIMkJlbDlhdGxDR0xJUnVEZG5wcUZaRjJJd3pqSWVKUDlOVjVHM09xLVE1Z2NDbDlneWp6U1UxaGZiYTdTU0ZkRXZzQlIwaGU0QWloRXQ0MUF3OEJ3?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "7280fdea45b9",
-   "title": "Breach Roundup: OpenRouter Suspends AI Providers Over Leaks",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmJ4S2xjdlVQSlNzSjhRZDFyLU00bHAyWkNQY2hlSllHR3lMeWNhSFBWVWVmOVhYa0hROVk1cWNZLURUNlJPcFMtOUxJNXBQS0FxMjhPek02ajFEeWlMaG9OMjhfRGFzMjkwOWV4aEdDZjhERUdwWXdKcFNsRTFQdVZZcGpReFNvMmFyVnJiTER5OEVKbnVFcUQzQzgwX3pH?oc=5",
-   "domain": "bankinfosecurity.com",
-   "publishedAt": "2026-11-26T16:54:54.000Z",
-   "companySlug": "stack-openrouter",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmJ4S2xjdlVQSlNzSjhRZDFyLU00bHAyWkNQY2hlSllHR3lMeWNhSFBWVWVmOVhYa0hROVk1cWNZLURUNlJPcFMtOUxJNXBQS0FxMjhPek02ajFEeWlMaG9OMjhfRGFzMjkwOWV4aEdDZjhERUdwWXdKcFNsRTFQdVZZcGpReFNvMmFyVnJiTER5OEVKbnVFcUQzQzgwX3pH?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "041e7afde60c",
-   "title": "Vercel hit $700M in annualized revenue, growing 180% a year, with 1.25 billion deployments every four months, says Guillermo Rauch",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdVJGWmVSYzJfc1lLX1dObHZ2ekdLWHRVN3NOYkpNVkxOb0RjMW90M01tRmxwN0dqeU45VHFTYzZSU1BwRjdkc19SZXVORzBYdE9yU3lDbVNQZk5zTEVqTE5PSy0xcGdta3hvT0JMSjF6VjNuczgyeXA0X2Z4OGtBeUlucldSMWw0MFhmcjdGMm5GSnh1QXpESFEyM3FZXzBtWHZia3hYSGdKRXNhUmg4S3hlaUhlOWhKYkVZaTVNanFYY1RDdjRjNm0xekJ0QlFEdUpTSzNvbjNSVlVwYV84a1M3RTI3WE13VUJiZ2pvaHc?oc=5",
-   "domain": "app.dealroom.co",
-   "publishedAt": "2026-11-26T15:50:49.000Z",
-   "companySlug": "stack-vercel",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdVJGWmVSYzJfc1lLX1dObHZ2ekdLWHRVN3NOYkpNVkxOb0RjMW90M01tRmxwN0dqeU45VHFTYzZSU1BwRjdkc19SZXVORzBYdE9yU3lDbVNQZk5zTEVqTE5PSy0xcGdta3hvT0JMSjF6VjNuczgyeXA0X2Z4OGtBeUlucldSMWw0MFhmcjdGMm5GSnh1QXpESFEyM3FZXzBtWHZia3hYSGdKRXNhUmg4S3hlaUhlOWhKYkVZaTVNanFYY1RDdjRjNm0xekJ0QlFEdUpTSzNvbjNSVlVwYV84a1M3RTI3WE13VUJiZ2pvaHc?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "8424c711e78b",
-   "title": "DigitalOcean's demand has only picked up since the sell-off, and it expects over 60% growth next year, says CEO Paddy Srinivasan",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVDBGMjRtYlBLdzRRZVo1TkliQm4zWW9VaWZ3a0ZUYld5MzZCdFk4eFlwX3N2Q1JraktaaVRibWpZNUFzSEVzbWdOanlZYlJYTWJoaDREcWFkLU5PaGJVOVBLbmxLN3FqQmVFM0pyVnJmbWdsNDVIS2x3cVZueTdhUkdiN1c0aW5FMmd6R1IxRDFqNXU3eUc5QnVMbFJoYWtRMUJ4ZTVRU2VrRUJLNllSbGxUazB0NTlVWmFrTThEMUpEODEwZ2Y2TDVzeXNWb3BZSndJMGRKTHhaem9Fd1JES2xXUUE2TzM1NzNtTmRrSXk?oc=5",
-   "domain": "app.dealroom.co",
-   "publishedAt": "2026-11-26T14:32:51.000Z",
-   "companySlug": "stack-digitalocean",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVDBGMjRtYlBLdzRRZVo1TkliQm4zWW9VaWZ3a0ZUYld5MzZCdFk4eFlwX3N2Q1JraktaaVRibWpZNUFzSEVzbWdOanlZYlJYTWJoaDREcWFkLU5PaGJVOVBLbmxLN3FqQmVFM0pyVnJmbWdsNDVIS2x3cVZueTdhUkdiN1c0aW5FMmd6R1IxRDFqNXU3eUc5QnVMbFJoYWtRMUJ4ZTVRU2VrRUJLNllSbGxUazB0NTlVWmFrTThEMUpEODEwZ2Y2TDVzeXNWb3BZSndJMGRKTHhaem9Fd1JES2xXUUE2TzM1NzNtTmRrSXk?oc=5"
-    }
-   ],
-   "baseScore": 1.1,
-   "dateVerified": false,
-   "track": "stack"
-  },
-  {
-   "id": "1b943fee1188",
-   "title": "We are getting close: Google DeepMind cofounder says he is over 50% sure AGI will arrive before 2028",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb2NxRzJSbTVxX0dpeE5LNmZfeng2SmJQOWUzLVVydFRRQmtobDg5M3BsX1VkUGlQMlQ1bWM4U3NKUnRzQllsUFFRc3M0bFZRWTJuLVZ4MlFETTVManExcnhVYVQzbDF1XzRNaFNZcmE1VGlJdGJaSGlwUTExSTZwaU84WmlXdVJfa0gyYVRUYlYxZHVTSDBvUU83cDJpX0pWRHpaNnVScV9KbGVXdnRpcUx2ejdFX0FIQktxS3c4WnZRUGw2QUp5TnR1aWpNajFtRlpVSGtDSFlpNmZzMllVMTRPa19mSlXSAewBQVVfeXFMUGtoTWNuZjEzSU1mV0J0QnM5bkNwOUFvRl9temVtMDMyS29WTVgxY2U0cERsQVpVaEs4bzN6LUpNZ1E4VE1paGpPUjZvYjliTHJ5V2pMd095MEtLMk9mUy1pUHBobnFkXzlBNzQtM0dYSVVGMlFIVEhYVjhhLTNDVzN4bWNrYWJpMkJYRUYzcEQtUW1ESlY5c053dmh6dS01Q3dBMGR2Q0xNM0szdmdsU2tGWDF5WUEwY1NtRTFkaGE5emY1cHBGOHFBNG4zTTY0V2dFc0RkSEZfM2c4a0FhSk9LWTRNVnJ1NWZaVWE?oc=5",
-   "domain": "indiatoday.in",
-   "publishedAt": "2026-11-26T13:35:34.000Z",
-   "companySlug": "minimal-ai",
-   "kind": "other",
-   "sources": [
-    {
-     "id": "gnews",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb2NxRzJSbTVxX0dpeE5LNmZfeng2SmJQOWUzLVVydFRRQmtobDg5M3BsX1VkUGlQMlQ1bWM4U3NKUnRzQllsUFFRc3M0bFZRWTJuLVZ4MlFETTVManExcnhVYVQzbDF1XzRNaFNZcmE1VGlJdGJaSGlwUTExSTZwaU84WmlXdVJfa0gyYVRUYlYxZHVTSDBvUU83cDJpX0pWRHpaNnVScV9KbGVXdnRpcUx2ejdFX0FIQktxS3c4WnZRUGw2QUp5TnR1aWpNajFtRlpVSGtDSFlpNmZzMllVMTRPa19mSlXSAewBQVVfeXFMUGtoTWNuZjEzSU1mV0J0QnM5bkNwOUFvRl9temVtMDMyS29WTVgxY2U0cERsQVpVaEs4bzN6LUpNZ1E4VE1paGpPUjZvYjliTHJ5V2pMd095MEtLMk9mUy1pUHBobnFkXzlBNzQtM0dYSVVGMlFIVEhYVjhhLTNDVzN4bWNrYWJpMkJYRUYzcEQtUW1ESlY5c053dmh6dS01Q3dBMGR2Q0xNM0szdmdsU2tGWDF5WUEwY1NtRTFkaGE5emY1cHBGOHFBNG4zTTY0V2dFc0RkSEZfM2c4a0FhSk9LWTRNVnJ1NWZaVWE?oc=5"
     }
    ],
    "baseScore": 1.1,
