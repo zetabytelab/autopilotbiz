@@ -35,33 +35,6 @@
    "via": null,
    "attempts": 3
   },
-  "8093fa756f17": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://app.dealroom.co/news/note/israel-s-explorium-shuts-down-after-raising-127m-as-founder-s-base44-thrives",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "9b8a8b94d9d1": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://openai.com/index/merge-builds-with-openai/",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "f8358f83651f": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://openai.com/index/openai-to-acquire-pierre/",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
   "21c7a100f8d9": {
    "checkedAt": "2026-11-14T13:38:08.072Z",
    "status": "page:http-403",
@@ -150,85 +123,6 @@
    "via": null,
    "attempts": 3
   },
-  "3afa38f84b9d": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://www.techrepublic.com/article/news-vercel-dbsc-session-cookie-theft-protection/",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "b78cb03523f5": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:no-date",
-   "publisherUrl": "https://youtu.be/oS5-Pg5vgAA?si=0CbuNzSYsLuwcExS",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "df5880732c7b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:no-date",
-   "publisherUrl": "https://www.facebook.com/deutschewellenews/videos/concerns-that-newly-elected-us-leaders-will-increase-ai-regulation-sparked-a-mul/1098739236317493/",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "c720a52644eb": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://blog.adafruit.com/2026/11/06/set-up-n8n-on-the-raspberry-pi/",
-   "evidence": [
-    {
-     "kind": "url",
-     "date": "2026-11-06T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-06T00:00:00.000Z",
-   "via": "url-path",
-   "attempts": 3
-  },
-  "1314fe84c42f": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://www.britannica.com/science/Why-do-astronomers-place-X-ray-and-gamma-ray-telescopes-in-space",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "b5d2da6f7af7": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://seekingalpha.com/article/4964137-applovin-lovin-the-clicks-not-the-ai-hysterics",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "477d91fa3a07": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:http-405",
-   "publisherUrl": "https://finimize.com/content/akamais-cloud-growth-story-hit-a-q4-speed-bump",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "d4b646112616": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://www.gurufocus.com/news/9177779/akamai-technologies-akam-advances-cloud-services-with-116b-deal-amid-mixed-valuation-signals",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
   "6ef8b9abbcd1": {
    "checkedAt": "2026-11-14T13:38:08.072Z",
    "status": "page:http-405",
@@ -251,15 +145,6 @@
    "checkedAt": "2026-11-18T15:46:03.036Z",
    "status": "page:no-date",
    "publisherUrl": "https://www.kdnuggets.com/access-multiple-ai-models-in-your-python-apps-using-openrouter",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 3
-  },
-  "c8ba3c29d09d": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:no-date",
-   "publisherUrl": "https://youtu.be/IUUwFlnj6ZQ?si=1r3QJUpRWN0HBQ-w",
    "evidence": [],
    "realDate": null,
    "via": null,
@@ -654,15 +539,6 @@
    "transient": true,
    "attempts": 0
   },
-  "d16be153b50b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "page:no-date",
-   "publisherUrl": "https://au.finance.yahoo.com/quote/O5C.HM/profile/",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 2
-  },
   "9e5c850ae46f": {
    "checkedAt": "2026-11-18T15:46:03.036Z",
    "status": "page:http-403",
@@ -681,102 +557,6 @@
    "via": null,
    "attempts": 2
   },
-  "c49fd2fe7b90": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:http-403",
-   "publisherUrl": "https://www.bizjournals.com/sanfrancisco/news/2026/11/12/salesforce-listen-labs-rune-acquisition.html",
-   "evidence": [
-    {
-     "kind": "url",
-     "date": "2026-11-12T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-12T00:00:00.000Z",
-   "via": "url-path",
-   "attempts": 1
-  },
-  "e111132fe9fc": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.unite.ai/elevenlabs-unveils-model-customization-elevenai-and-partner-program/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T17:28:04.000Z",
-     "via": "meta:article:published_time",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T17:28:04.000Z",
-   "via": "meta:article:published_time",
-   "attempts": 1
-  },
-  "6a1c1bbcdaf2": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.itbrew.com/stories/using-ai-to-prepare-for-an-it-job-interview",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T14:34:53.142Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T14:34:53.142Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "c73dd93b9ed0": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.yahoo.com/technology/ai/articles/voice-ai-startup-hits-100-140000102.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T14:00:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T14:00:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "a109429b1889": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.prnewswire.com/news-releases/runpod-and-rutilea-partner-to-expand-ai-compute-in-asia-with-rutilea-as-exclusive-japan-partner-for-data-center-onboarding-302937789.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T13:00:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T13:00:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "378de6a2d887": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://variety.com/2026/biz/news/elevenlabs-expands-nvidia-collaboration-jensen-huang-affair-1236945128/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T16:00:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T16:00:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "f027f2457e7b": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
    "status": "page:http-403",
@@ -785,38 +565,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "343665d1ffe8": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.bleepingcomputer.com/news/security/apify-rotates-api-tokens-prompts-2fa-resets-after-breach/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T14:36:47.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T14:36:47.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "c745d2e59b48": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.yahoo.com/technology/articles/akamai-technologies-akam-wraps-1-141545446.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T14:15:45.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T14:15:45.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "7c8cf6432554": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
@@ -827,44 +575,6 @@
    "via": null,
    "attempts": 3
   },
-  "23f6aab0de69": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.datacenterdynamics.com/en/news/rackspace-signs-capacity-agreements-with-together-ai-and-blacksmith/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-04T00:00:00.000Z",
-     "via": "time-tag",
-     "strong": false
-    },
-    {
-     "kind": "feed",
-     "date": "2026-11-12T08:04:35.000Z",
-     "via": "feed",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T08:04:35.000Z",
-   "via": "feed",
-   "attempts": 1
-  },
-  "80cf304254ed": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T23:35:47.000Z",
-     "via": "meta:article:published_time",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T23:35:47.000Z",
-   "via": "meta:article:published_time",
-   "attempts": 1
-  },
   "74506f0d9591": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
    "status": "page:http-403",
@@ -873,54 +583,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "6013f33cabbc": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://decorahnews.com/news/18759/arthaus-presents-unrefined-nave-and-outsider-art-in-the-age-of-ai/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T23:20:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T23:20:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "dc99a02b8474": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://aws.amazon.com/blogs/big-data/build-a-data-foundation-for-agentic-ai-on-aws-from-lakehouse-to-mcp/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T21:03:43.000Z",
-     "via": "meta:article:published_time",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T21:03:43.000Z",
-   "via": "meta:article:published_time",
-   "attempts": 1
-  },
-  "13c537aba7e4": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.notebookcheck.net/AMD-s-new-trick-lets-servers-use-half-as-much-DRAM-with-minimal-performance-loss.1448188.0.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T20:30:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T20:30:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "c44f5d3dc0f3": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
@@ -954,38 +616,6 @@
    "via": "feed",
    "attempts": 3
   },
-  "f3ca779481d3": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T17:37:32.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T17:37:32.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "5033c52b8c56": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://monochrome-watches.com/moritz-grossmann-celebrates-its-founders-200th-birthday-and-the-18th-anniversary-of-the-brands-revival-with-the-benu-1878-introducing-price/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T17:10:33.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T17:10:33.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "cab58ab0ba34": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
    "status": "page:http-401",
@@ -994,38 +624,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "d641a1fab191": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.yahoo.com/markets/article/coreweave-stock-pops--but-its-debt-problem-hasnt-gone-anywhere-164359122.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T16:43:59.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T16:43:59.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "c04057adecfc": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.biggo.com/news/f6dcab24-974c-4483-8ff8-f07e292fdea2",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T16:35:15.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T16:35:15.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "3a4ada4b5d0a": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
@@ -1045,22 +643,6 @@
    "via": null,
    "attempts": 3
   },
-  "15757ada17b8": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://londonlovesbusiness.com/best-ai-presentation-makers-for-business-in-2026/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T10:36:52.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T10:36:52.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "556caf858995": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
    "status": "page:http-403",
@@ -1069,22 +651,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "bb9d2ec2a22f": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.kucoin.com/news/trends/ICP/6af46299777a4400075511c9",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T12:45:22.500Z",
-     "via": "time-tag",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-11T12:45:22.500Z",
-   "via": "time-tag",
-   "attempts": 1
   },
   "11fa0b8593b8": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
@@ -1101,22 +667,6 @@
    "realDate": "2026-11-11T00:00:00.000Z",
    "via": "url-path",
    "attempts": 3
-  },
-  "a9b80710dc93": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://felloai.com/grok-vs-groq/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T06:00:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T06:00:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "d2079c886014": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
@@ -1136,22 +686,6 @@
    "via": null,
    "attempts": 3
   },
-  "11f3446d5822": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://forkast.news/goose-implements-deferred-mcp-tool-schema-loading/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-10T08:08:19.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-10T08:08:19.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "7ed2dc82f9cb": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
    "status": "page:http-404",
@@ -1169,28 +703,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "705029cc2263": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "ok",
-   "publisherUrl": "https://www.telegraph.co.uk/business/2026/11/09/decentralised-money-is-a-myth-but-people-wont-stop-believin/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-09T11:00:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    },
-    {
-     "kind": "url",
-     "date": "2026-11-09T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-09T11:00:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "739040f9a8c7": {
    "checkedAt": "2026-11-17T16:09:57.177Z",
@@ -1210,15 +722,6 @@
    "via": null,
    "attempts": 3
   },
-  "be2533577b76": {
-   "checkedAt": "2026-11-12T15:23:03.752Z",
-   "status": "page:no-date",
-   "publisherUrl": "https://www.eurekalert.org/news-releases/1151006",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
-   "attempts": 1
-  },
   "0ae33a1a0cd4": {
    "checkedAt": "2026-12-04T14:58:30.960Z",
    "status": "page:http-403",
@@ -1228,22 +731,6 @@
    "via": null,
    "attempts": 3
   },
-  "100be9786c71": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.scientistlive.com/lab-thread-launches-model-context-protocol-server/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T12:05:57.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T12:05:57.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "168f8271bb64": {
    "checkedAt": "2026-11-19T15:51:37.969Z",
    "status": "page:http-403",
@@ -1252,22 +739,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "47379b7303c0": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://sqmagazine.co.uk/apify-breach-customer-data-accessed/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T13:16:04.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T13:16:04.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "1fb2f85b5a29": {
    "checkedAt": "2026-11-19T15:51:37.969Z",
@@ -1285,38 +756,6 @@
    "via": "url-path",
    "attempts": 3
   },
-  "74747575d99b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.securityweek.com/apify-confirms-customer-data-accessed-in-cyberattack/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T12:41:01.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T12:41:01.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "26d457a262f2": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://pasqualepillitteri.it/en/news/32984/baidu-releases-ernie-55-flash-preview-free-openrouter",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T12:41:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T12:41:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "7b179c8199ee": {
    "checkedAt": "2026-11-19T15:51:37.969Z",
    "status": "page:http-403",
@@ -1325,22 +764,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "00c619841190": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://scanx.trade/stock-market-news/companies/brahm-virat-industries-board-approves-exploring-us-veneer-investment/56118235",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T12:24:05.417Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T12:24:05.417Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "21330da7a9cc": {
    "checkedAt": "2026-11-19T15:51:37.969Z",
@@ -1351,60 +774,6 @@
    "via": null,
    "attempts": 3
   },
-  "db0f86533f48": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://pasqualepillitteri.it/en/news/32956/ai-voice-agents-small-business-real-costs-liability",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T09:14:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T09:14:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "4561136ce34b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://aimagazine.com/news/what-is-an-ai-marketplace-aws-hugging-face-openrouter",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T08:30:45.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T08:30:45.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "af07201f8c9e": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://riabiz.com/a/2026/11/13/schwab-surprises-analysts-with-extra-rapid-launch-of-own-mcp-servers-also-leaping-from-read-only-to-agentic-get-stuff-done-ai-it-leaves-rias-out-for-now-and-makes-anthropics-days-numbered-as-schwabs-exclusive-llm",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T04:33:01.961Z",
-     "via": "json-ld",
-     "strong": true
-    },
-    {
-     "kind": "url",
-     "date": "2026-11-13T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-13T04:33:01.961Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "a49aa0468e28": {
    "checkedAt": "2026-11-19T15:51:37.969Z",
    "status": "page:http-403",
@@ -1414,66 +783,6 @@
    "via": null,
    "attempts": 3
   },
-  "1a6c3e7fea64": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.publictechnology.net/2026/11/13/education-and-skills/whitehall-chief-for-the-first-time-in-history-public-service-is-no-longer-constrained-by-the-limits-of-human-bandwidth/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T01:02:00.000Z",
-     "via": "meta:article:published_time",
-     "strong": true
-    },
-    {
-     "kind": "url",
-     "date": "2026-11-13T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-13T01:02:00.000Z",
-   "via": "meta:article:published_time",
-   "attempts": 1
-  },
-  "c7d83c35d10b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.helpnetsecurity.com/2026/11/13/corelight-mcp-server-supply-chain/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T05:30:22.000Z",
-     "via": "json-ld",
-     "strong": true
-    },
-    {
-     "kind": "url",
-     "date": "2026-11-13T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-13T05:30:22.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "277e62b88786": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.biggo.com/news/cc98fa7daa9b8510",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T05:08:20.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T05:08:20.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "774d5cc21a11": {
    "checkedAt": "2026-11-19T15:51:37.969Z",
    "status": "page:http-403",
@@ -1482,60 +791,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "a8c3fa03114b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://mezha.net/eng/news/mezha-8f3b69daf1901cd8aadb7e6d_nous_research_retrains/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T02:47:32.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T02:47:32.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "7a8a3877e851": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://mronline.org/2026/11/12/what-the-openai-incident-reveals-about-the-u-s-frontier-model-and-chinas-open-weight-alternative/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T02:30:58.000Z",
-     "via": "json-ld",
-     "strong": true
-    },
-    {
-     "kind": "url",
-     "date": "2026-11-12T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-13T02:30:58.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "b18d062573de": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropics-claude-tops-ai-rankings-as-openai-limits-cyber-model/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-13T01:12:36.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-13T01:12:36.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "19a2cd50293e": {
    "checkedAt": "2026-11-21T14:44:49.518Z",
@@ -1553,22 +808,6 @@
    "via": "time-tag",
    "attempts": 1
   },
-  "913ade8cad2d": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.2-spyware.com/apify-breach-api-tokens-2fa-reset",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T21:02:28.673Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T21:02:28.673Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "a30a45510bf8": {
    "checkedAt": "2026-11-21T14:44:49.518Z",
    "status": "page:http-403",
@@ -1578,54 +817,6 @@
    "via": null,
    "attempts": 3
   },
-  "4a7bb137599b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.ibm.com/new/announcements/track-governance-control-enforcement-with-langfuse-and-arize-ax",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T00:00:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T00:00:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "4be55660af9c": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.yahoo.com/markets/stocks/articles/fantastic-news-coreweave-stock-investors-145002134.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T14:50:02.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T14:50:02.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "d14ee5655b27": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://finance.yahoo.com/markets/stocks/articles/digitalocean-docn-stock-looks-fairly-031813611.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T03:18:13.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T03:18:13.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
   "7fdd2c8e684e": {
    "checkedAt": "2026-11-21T14:44:49.518Z",
    "status": "page:http-401",
@@ -1634,54 +825,6 @@
    "realDate": null,
    "via": null,
    "attempts": 3
-  },
-  "8944d13ebd2e": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://bioengineer.org/naive-culture-media-differentially-shape-retroviral-activity-in-reprogrammed-stem-cells/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-12T03:43:42.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-12T03:43:42.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "90c26a92a047": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T23:35:47.000Z",
-     "via": "meta:article:published_time",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T23:35:47.000Z",
-   "via": "meta:article:published_time",
-   "attempts": 1
-  },
-  "195af05b12d7": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.techradar.com/pro/openclaw-is-creating-a-new-privileged-access-problem-for-security-teams",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T11:03:20.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T11:03:20.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "c69b5d791b13": {
    "checkedAt": "2026-11-21T14:44:49.518Z",
@@ -1699,86 +842,6 @@
    "via": "url-path",
    "attempts": 3
   },
-  "fb3e4e4cb75b": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://tbreak.com/youve-got-mail-remake-warner-bros/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-11T07:41:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-11T07:41:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "9e355d441185": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://journalnow.com/life-entertainment/nation-world/wellness/article_b45baee7-3841-558b-9402-c09f705f9401.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-10T15:30:05.000Z",
-     "via": "meta:datepublished",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-10T15:30:05.000Z",
-   "via": "meta:datepublished",
-   "attempts": 1
-  },
-  "30623728f5ab": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.tradingview.com/news/tradingview:a44e3f4a5fbd7:0-gamma-resources-ltd-gama-plans-q4-2026-mesa-arc-radon-survey/",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-10T11:45:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-10T11:45:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
-  },
-  "d3bcec347b4c": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://thehackernews.com/2026/11/anthropics-claude-fable-52-beats-gpt-6.html",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-10T08:16:00.000Z",
-     "via": "meta:datepublished",
-     "strong": true
-    }
-   ],
-   "realDate": "2026-11-10T08:16:00.000Z",
-   "via": "meta:datepublished",
-   "attempts": 1
-  },
-  "3f1ef2fe4643": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-09T00:00:00.000Z",
-     "via": "time-tag",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-09T00:00:00.000Z",
-   "via": "time-tag",
-   "attempts": 1
-  },
   "3ab9de8689b4": {
    "checkedAt": "2026-11-16T15:58:41.925Z",
    "status": "page:http-403",
@@ -1787,28 +850,6 @@
    "realDate": null,
    "via": null,
    "attempts": 2
-  },
-  "6876a06fff48": {
-   "checkedAt": "2026-11-13T14:40:47.878Z",
-   "status": "ok",
-   "publisherUrl": "https://www.businesswire.com/news/home/20261109448906/en/ImmunityBio-Announces-ANKTIVA-Plus-BCG-Meets-Primary-Endpoint-in-BCG-Nave-Non-Muscle-Invasive-Bladder-Cancer-Randomized-QUILT-2.005-Trial",
-   "evidence": [
-    {
-     "kind": "page",
-     "date": "2026-11-09T11:30:00.000Z",
-     "via": "json-ld",
-     "strong": true
-    },
-    {
-     "kind": "url",
-     "date": "2026-11-09T00:00:00.000Z",
-     "via": "url-path",
-     "strong": false
-    }
-   ],
-   "realDate": "2026-11-09T11:30:00.000Z",
-   "via": "json-ld",
-   "attempts": 1
   },
   "8daa7e9e6dd3": {
    "checkedAt": "2026-11-16T15:58:41.925Z",
@@ -12618,7 +11659,7 @@
    "attempts": 1
   },
   "1e824bc8e4fe": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-429",
    "publisherUrl": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
    "evidence": [],
@@ -23073,7 +22114,7 @@
    "attempts": 1
   },
   "4b1739dde76f": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-429",
    "publisherUrl": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
    "evidence": [],
@@ -24264,13 +23305,13 @@
    "attempts": 1
   },
   "1b5566f2e53d": {
-   "checkedAt": "2026-12-24T14:00:59.745Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://app.dealroom.co/news/note/anthropic-test-mit-research-push-back-on-the-one-person-unicorn",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 2
+   "attempts": 3
   },
   "462a0a8af878": {
    "checkedAt": "2026-12-21T15:40:20.562Z",
@@ -25323,13 +24364,13 @@
    "attempts": 1
   },
   "0b0144a6c164": {
-   "checkedAt": "2026-12-25T13:58:39.720Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.newsmobile.in/ai-tech/worried-about-rogue-ai-agents-google-introduces-new-security-system/",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 2
+   "attempts": 3
   },
   "2e6b98f69356": {
    "checkedAt": "2026-12-23T13:58:08.683Z",
@@ -25348,7 +24389,7 @@
    "attempts": 1
   },
   "85994e199c0b": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-429",
    "publisherUrl": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
    "evidence": [],
@@ -26125,16 +25166,16 @@
    "attempts": 1
   },
   "da27aecef27d": {
-   "checkedAt": "2026-12-24T14:00:59.745Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.tipranks.com/news/company-announcements/artisan-partners-reports-1-55-melrose-stake-after-dec-23-2026-sales?utm_source=marketbeat.com&utm_medium=referral",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "83f3ebede791": {
-   "checkedAt": "2026-12-24T14:00:59.745Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.politico.com/news/2026/12/24/poll-americans-prefer-presidential-candidates-who-dont-use-ai-01226241",
    "evidence": [
@@ -26147,25 +25188,25 @@
    ],
    "realDate": "2026-12-24T00:00:00.000Z",
    "via": "url-path",
-   "attempts": 1
+   "attempts": 2
   },
   "6e80ffc24c5b": {
-   "checkedAt": "2026-12-24T14:00:59.745Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://root-nation.com/en/articles-en/services-en/en-7-best-ai-clip-makers-in-2027/",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "e5db11ec5531": {
-   "checkedAt": "2026-12-24T14:00:59.745Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.inc.com/sneha-saigal/hinges-ceo-gives-employees-3-hours-every-tuesday-to-do-something-most-bosses-wont/91458809",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "dd1b806bf879": {
    "checkedAt": "2026-12-24T14:00:59.745Z",
@@ -26673,10 +25714,16 @@
    "attempts": 1
   },
   "f16164616bcb": {
-   "checkedAt": "2026-12-25T13:58:39.720Z",
-   "status": "page:no-date",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
    "publisherUrl": "https://telecomreseller.com/2026/12/24/gamma-partners-with-polyai-to-bring-ai-voice-agents-to-enterprise-contact-centers/",
    "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-24T15:51:59.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
     {
      "kind": "url",
      "date": "2026-12-24T00:00:00.000Z",
@@ -26684,8 +25731,8 @@
      "strong": false
     }
    ],
-   "realDate": "2026-12-24T00:00:00.000Z",
-   "via": "url-path",
+   "realDate": "2026-12-24T15:51:59.000Z",
+   "via": "json-ld",
    "attempts": 1
   },
   "a628c16b4e92": {
@@ -26769,12 +25816,19 @@
    "attempts": 1
   },
   "b9230ad44d99": {
-   "checkedAt": "2026-12-25T13:58:39.720Z",
-   "status": "page:no-date",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
    "publisherUrl": "https://techiexpert.com/best-ai-app-builder/",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-25T07:07:13.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-25T07:07:13.000Z",
+   "via": "json-ld",
    "attempts": 1
   },
   "9c21eb65bef1": {
@@ -26810,16 +25864,16 @@
    "attempts": 1
   },
   "592d55d0b7a4": {
-   "checkedAt": "2026-12-25T13:58:39.720Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://usaherald.com/ai-agents-are-creating-a-new-generation-of-billion-dollar-entrepreneurs-how-a-solo-founder-got-there-in-under-a-year/",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "ed59810c7d41": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "resolve:no-params",
    "evidence": [],
    "realDate": null,
@@ -26875,7 +25929,7 @@
    "attempts": 1
   },
   "863fa040ac57": {
-   "checkedAt": "2026-12-25T13:58:39.720Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://dataconomy.com/2026/12/24/stolen-ai-accounts-cost-startups-at-least-41-million/",
    "evidence": [
@@ -26888,7 +25942,7 @@
    ],
    "realDate": "2026-12-24T00:00:00.000Z",
    "via": "url-path",
-   "attempts": 1
+   "attempts": 2
   },
   "54ac983fc3cb": {
    "checkedAt": "2026-12-25T13:58:39.720Z",
@@ -27022,12 +26076,19 @@
    "attempts": 1
   },
   "bd480c7d866d": {
-   "checkedAt": "2026-12-25T13:58:39.720Z",
-   "status": "page:http-403",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
    "publisherUrl": "https://openclassactions.com/settlements/privacy/grammarly-expert-review-class-action-settlement.php",
-   "evidence": [],
-   "realDate": null,
-   "via": null,
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-24T17:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-24T17:00:00.000Z",
+   "via": "json-ld",
    "attempts": 1
   },
   "e54fba7605a2": {
@@ -27229,7 +26290,7 @@
    "attempts": 1
   },
   "b932a23556df": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://dataconomy.com/2026/12/23/openrouter-launches-audited-privacy-tier-for-127-ai-models/",
    "evidence": [
@@ -27242,7 +26303,7 @@
    ],
    "realDate": "2026-12-23T00:00:00.000Z",
    "via": "url-path",
-   "attempts": 1
+   "attempts": 2
   },
   "c31c18790248": {
    "checkedAt": "2026-12-26T13:21:25.920Z",
@@ -27261,13 +26322,13 @@
    "attempts": 1
   },
   "bdefbd2e8d04": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.gurufocus.com/news/9233669/digitalocean-holdings-docn-valuation-why-the-cloud-stock-looks-significantly-overvalued",
    "evidence": [],
    "realDate": null,
    "via": null,
-   "attempts": 1
+   "attempts": 2
   },
   "b676a6e3b0dd": {
    "checkedAt": "2026-12-26T13:21:25.920Z",
@@ -27286,7 +26347,7 @@
    "attempts": 1
   },
   "5445ed11bc5f": {
-   "checkedAt": "2026-12-26T13:21:25.920Z",
+   "checkedAt": "2026-12-28T16:52:45.696Z",
    "status": "page:http-403",
    "publisherUrl": "https://www.axios.com/pro/all-deals/2026/11/30/pro-rata-premium-first-look",
    "evidence": [
@@ -27299,7 +26360,7 @@
    ],
    "realDate": "2026-11-30T00:00:00.000Z",
    "via": "url-path",
-   "attempts": 1
+   "attempts": 2
   },
   "336a9a8eddb3": {
    "checkedAt": "2026-12-26T13:21:25.920Z",
@@ -27834,6 +26895,648 @@
     }
    ],
    "realDate": "2026-12-10T04:55:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "23c9a1035724": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://startupfortune.com/michael-moritz-warns-ai-startups-that-money-will-be-far-harder-to-raise/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T20:14:46.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T20:14:46.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "8600a4e6bebe": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.tradingview.com/news/tradingview:37093ec62f94d:0-weekly-recap-broadcom-raises-ai-revenue-outlook-and-faces-patent-infringement-suit/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-23T10:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-23T10:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "a9762469644a": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.tradingview.com/news/coinmarketcal:892a7dbe1094b:0-tacit-token-tacit-launches-tide-pools-25-dec-2026/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-25T18:00:32.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-25T18:00:32.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "d800b90ef5a7": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://appdevelopermagazine.com/n8n-december-security-update/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T14:00:46.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T14:00:46.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "3e4f14659755": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://jawlah.co/en/68814",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-29T10:42:53.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-29T10:42:53.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "2ef09c7925f0": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.tradingview.com/news/coinmarketcal:a92b92b96094b:0-near-protocol-next-update-adds-universal-account-ids-q4-2026/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-09T03:00:27.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-09T03:00:27.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "e396bd15078e": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://shattered.io/ai-beats-minecraft-rsg-7-minutes-manifold-50-percent-dec-27/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T15:14:10.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T15:14:10.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "5610a7a5e9eb": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.yahoo.com/technology/ai/articles/goodfin-expands-reach-agentic-ai-120100087.html",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-10T12:01:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-10T12:01:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "d4e2bd5e70ab": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:http-404",
+   "publisherUrl": "https://cxtoday.com/salesforce-expands-its-ai-push-as-databricks-sharpens-cdp-strategy",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "fe019b9ead67": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:no-date",
+   "publisherUrl": "https://www.weex.com/de/tokens/chainopera-ai/how-to-long-short",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "1caf9adec173": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.makeuseof.com/the-company-behind-n8n-built-an-ai-assistant-that-doesnt-need-workflows/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-28T11:00:16.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-28T11:00:16.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "ffdc7f96482e": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://vohnetwork.com/news/precision-medicine/kelun-biotech-lunbotinib-approval-ret-lung-cancer",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-28T12:30:00.030Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-28T12:30:00.030Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "521eba00f8dc": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://www.elpasotimes.com/press-release/story/242443/japans-donut-robotics-to-debut-a-humanoid-controlled-by-brain-waves-at-ces-2027/",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "9926c7523c16": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.biggo.com/news/0d053b34-b378-4deb-a60c-bf1b60286302",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-28T09:06:26.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-28T09:06:26.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "662bce59065c": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://app.dealroom.co/news/note/michael-moritz-warns-of-a-chill-over-an-overheated-ai-venture-market",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "843f66a9a489": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://ppc.land/google-says-its-ai-guard-cuts-attacks-nearly-3x-its-own-paper-says-2-2x/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T20:59:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T20:59:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "f20ecc3d5c66": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.briefia.fr/en/article/michael-moritz-prevoit-un-financement-ia-plus-difficile-en-2027",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T20:08:56.807Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T20:08:56.807Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "7c4fd162659e": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "evidence": [
+    {
+     "kind": "url",
+     "date": "2026-12-27T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    },
+    {
+     "kind": "feed",
+     "date": "2026-12-27T21:30:22.000Z",
+     "via": "feed",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T21:30:22.000Z",
+   "via": "feed",
+   "attempts": 1
+  },
+  "413e25d5297e": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://shattered.io/moritz-ai-startups-funding-squeeze-2027-three-signals-dec-28/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-28T02:37:32.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-28T02:37:32.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "0067af5c01c6": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T19:30:52.801Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T19:30:52.801Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "7bd48028b2dc": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://news.jkn.co.kr/editions/english/post/1201340",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T17:13:34.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T17:13:34.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "542e69371288": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.upday.com/uk/investor-michael-moritz-predicts-ai-shakeout-in-2027-and-calls-europes-tech-outlook/8zl41w4",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T13:43:38.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T13:43:38.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "81966cf682b9": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.makeuseof.com/claude-code-tokens-disappearing-before-started-coding/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T12:30:16.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T12:30:16.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "ef4bdf70575d": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://futurumgroup.com/insights/elevenlabs-academy-targets-the-ai-talent-gap-head-on/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T12:08:47.495Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T12:08:47.495Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "97a8e25f756e": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://shattered.io/gyurareru-not-public-vote-sanseido-publisher-pick-14-nominations-dec-27/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T12:02:53.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T12:02:53.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "427e970449e2": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:http-403",
+   "publisherUrl": "https://www.coinbase.com/en-de/price/united-gold-reserve-solana-6c0e2b1b",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "8288f9df44ff": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://freeyork.org/digital-art/midjourney-cosmic-jewelry/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-27T03:34:16.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-27T03:34:16.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "122340d65ce5": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://yespress.io/avartha-ai-think-while-you-talk",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-26T15:39:03.634Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-26T15:39:03.634Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "4edfb1830e59": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.remio.ai/articles/openclaw-v2026-12-21-adds-automation-repair",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-26T17:20:30.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-26T17:20:30.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "093f27fc4a88": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.newsbreak.com/hackernoon-560145/5036872536021-the-6-3-billion-binance-hack-exposes-a-deeper-problem-with-privileged-access",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-29T05:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-29T05:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "80a892c84a9f": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://openclassactions.com/blog/ai-listening-devices-recording-consent-laws.php",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-26T00:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-26T00:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "45f0aa15f824": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.tradingview.com/news/coinmarketcal:f045028a2094b:0-chainopera-ai-a-monthly-unlock-releases-at-least-11-25-million-coai-dec-2027/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-26T03:00:17.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-26T03:00:17.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "7852daade055": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "page:no-date",
+   "publisherUrl": "https://startupfortune.com/tag/z-ai-glm-5-4-commercial-use-approval-rules/",
+   "evidence": [],
+   "realDate": null,
+   "via": null,
+   "attempts": 1
+  },
+  "1007805db598": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-25T20:39:02.000Z",
+     "via": "json-ld",
+     "strong": true
+    },
+    {
+     "kind": "url",
+     "date": "2026-12-25T00:00:00.000Z",
+     "via": "url-path",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-25T20:39:02.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "1b2dbc47a7fd": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://observatorioblockchain.com/en/ai-agents/n8n-corrige-cve-2026-159204-fuga-secretos-nodos-ia/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-25T16:00:00.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-25T16:00:00.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "dd575efc595f": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://finance.yahoo.com/markets/stocks/articles/coreweave-capacity-3x-more-every-121755985.html",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-25T12:17:55.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-25T12:17:55.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "6605ad7e40d5": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://superpowerdaily.com/posts/z-ai-releases-glm-5-4-weights-giving-developers-a-780-gb-self-hosting-option",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-25T08:20:59.458Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-25T08:20:59.458Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "3c2435ac1e45": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://shattered.io/pauseai-chief-ai-cyber-catastrophe-within-months-fournes-2026/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-11-09T11:28:50.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-11-09T11:28:50.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "5e881f01fdcb": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://shattered.io/deepseek-four-risk-areas-mit-weights-open-weight-policy-dec-6/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-06T17:05:06.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-06T17:05:06.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "e0e6849da3d0": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://www.newsbreak.com/washington-daily-brief-375410372/5088200584672-bloodlines-art-opening-reception-at-postmark-gallery",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-24T00:15:33.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-24T00:15:33.000Z",
+   "via": "json-ld",
+   "attempts": 1
+  },
+  "2a9391587dc6": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://stockinvest.us/stock/DOCN",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-24T22:44:49.000Z",
+     "via": "time-tag",
+     "strong": false
+    }
+   ],
+   "realDate": "2026-12-24T22:44:49.000Z",
+   "via": "time-tag",
+   "attempts": 1
+  },
+  "375e3bd4647c": {
+   "checkedAt": "2026-12-28T16:52:45.696Z",
+   "status": "ok",
+   "publisherUrl": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "evidence": [
+    {
+     "kind": "page",
+     "date": "2026-12-24T15:01:33.000Z",
+     "via": "json-ld",
+     "strong": true
+    }
+   ],
+   "realDate": "2026-12-24T15:01:33.000Z",
    "via": "json-ld",
    "attempts": 1
   }
