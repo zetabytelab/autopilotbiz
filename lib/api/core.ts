@@ -5,6 +5,8 @@ import { API_BASE } from "@/lib/api/http";
 import { getCompanyResearch } from "@/lib/company-profiles";
 import { comparableValue, financialHistory, latestObservation } from "@/lib/financials";
 import { compareCompanies } from "@/lib/autonomy";
+import { LOG_ENTRIES } from "@/content/log/entries";
+import { LOG_TYPES, assertValidLogEntries, resolveLogEntries } from "@/lib/log";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // DTOs — EXPLICIT whitelists. We never spread raw internal objects into a
@@ -162,4 +164,48 @@ export function listStack(p: z.infer<typeof listStackSchema>) {
 export function listEditions() {
   const rows = editions.slice().sort((a, b) => b.number - a.number);
   return { total: rows.length, items: rows.map(editionDTO) };
+}
+
+// ── The Autopilot Log (read-only) ────────────────────────────────────────────
+export const listLogSchema = z.object({
+  limit: z.coerce.number().int().min(1).max(MAX_LIMIT).default(50),
+  offset: z.coerce.number().int().min(0).max(10_000).default(0),
+  type: z.enum(LOG_TYPES).optional(),
+  layer: z.string().trim().max(40).optional(),
+  company: z.string().trim().max(64).optional(),
+  q: z.string().trim().max(MAX_Q).optional(),
+});
+
+export function listLog(p: z.infer<typeof listLogSchema>) {
+  assertValidLogEntries(LOG_ENTRIES);
+  let rows = resolveLogEntries(LOG_ENTRIES);
+  if (p.type) rows = rows.filter((e) => e.type === p.type);
+  if (p.layer) rows = rows.filter((e) => e.layer === p.layer);
+  if (p.company) rows = rows.filter((e) => e.company === p.company);
+  if (p.q) {
+    const q = p.q;
+    rows = rows.filter((e) => matches([e.title, e.summary, e.entity, e.source.name], q));
+  }
+  const total = rows.length;
+  const page = rows.slice(p.offset, p.offset + p.limit);
+  return {
+    total,
+    limit: p.limit,
+    offset: p.offset,
+    count: page.length,
+    items: page.map((e) => ({
+      id: e.id,
+      date: e.date,
+      title: e.title,
+      summary: e.summary,
+      type: e.type,
+      entity: e.entity,
+      company: e.company ?? null,
+      tool: e.tool ?? null,
+      layer: e.layer ?? null,
+      source: { name: e.source.name, url: e.source.url },
+      indexUrl: e.indexPath ? `${API_BASE}${e.indexPath}` : null,
+      url: `${API_BASE}/log#${e.id}`,
+    })),
+  };
 }

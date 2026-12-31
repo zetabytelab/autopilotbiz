@@ -76,7 +76,7 @@ export async function POST(req: Request) {
         email: parsed.data.email,
         includeListIds: [Number(BREVO_LIST_ID)],
         templateId: Number(BREVO_DOI_TEMPLATE_ID),
-        redirectionUrl: "https://autopilotindex.com/news?confirmed=1",
+        redirectionUrl: "https://autopilotindex.com/log?confirmed=1",
         attributes: { SOURCE: source },
       }
     : {

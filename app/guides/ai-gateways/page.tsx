@@ -121,8 +121,8 @@ export default function AiGatewaysGuide() {
           the money moving them. Weekly, sourced, free.
         </p>
         <div className="mt-4 flex flex-wrap justify-center gap-3">
-          <Link href="/news" className="rounded-full bg-lime-400 px-5 py-2 text-sm font-semibold text-zinc-950 hover:bg-lime-300">
-            See live stack signals →
+          <Link href="/log" className="rounded-full bg-lime-400 px-5 py-2 text-sm font-semibold text-zinc-950 hover:bg-lime-300">
+            See what changed in the stack →
           </Link>
           <Link href="/pulse" className="rounded-full border border-zinc-700 px-5 py-2 text-sm font-medium text-zinc-200 hover:border-zinc-500">
             Read the editions

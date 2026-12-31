@@ -12,7 +12,7 @@ const CONTENT_DATES: Record<string, string> = { "/dealroom": DEALROOM_PAGE_UPDAT
 const STATIC_PATHS = [
   "",
   "/pulse",
-  "/news",
+  "/log",
   "/companies",
   "/experiments/atoms",
   "/submit",
@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map((path) => ({
     url: `${BASE}${path}`,
     lastModified: CONTENT_DATES[path] ?? now,
-    changeFrequency: path === "" || path === "/news" ? "daily" : "weekly",
+    changeFrequency: path === "" || path === "/log" ? "daily" : "weekly",
     priority: path === "" ? 1 : 0.7,
   }));
 

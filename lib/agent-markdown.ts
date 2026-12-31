@@ -23,7 +23,7 @@ The Autopilot Index tracks a new class of company: businesses run primarily by A
 
 - [Leaderboard / home](https://autopilotindex.com) — the index of AI-run companies.
 - [Autopilot Pulse](https://autopilotindex.com/pulse) — weekly editions.
-- [News pulse](https://autopilotindex.com/news) — de-duplicated daily signals.
+- [The Autopilot Log](https://autopilotindex.com/log) — dated, sourced changes across AI-run companies and their stack.
 - [Submit a company](https://autopilotindex.com/submit)
 - [Pricing](https://autopilotindex.com/pricing) — free; no paid tiers.
 - [Sponsor Autopilot Pulse](https://autopilotindex.com/sponsor)
@@ -82,11 +82,11 @@ Recent editions cover the AI gateway wars, what it costs to run a company on AI,
 - Home: https://autopilotindex.com
 - All editions: https://autopilotindex.com/pulse
 `,
-  "/news": `# News Pulse — The Autopilot Index
+  "/log": `# The Autopilot Log — The Autopilot Index
 
-> De-duplicated daily signals from the AI-company beat: funding, acquisitions, launches, and the infrastructure behind companies run by AI.
+> A dated, sourced log of what changed across companies run by AI and the stack behind them: launches, funding, pricing and experiments.
 
-Near-duplicate stories are clustered into a single card with links to every source.
+Every entry has a date, a one-line summary, tags (company or tool, stack layer, change type) and a source link. JSON: https://autopilotindex.com/api/v1/log
 
 - Home: https://autopilotindex.com
 `,

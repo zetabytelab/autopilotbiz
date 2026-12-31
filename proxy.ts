@@ -59,7 +59,7 @@ export const config = {
     "/live/:path*",
     "/pulse",
     "/pulse/:path*",
-    "/news",
+    "/log",
     "/submit",
     "/pricing",
     "/developers",

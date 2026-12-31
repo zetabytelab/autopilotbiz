@@ -26,8 +26,8 @@ export default function NotFound() {
           <span className="text-zinc-500"> — the weekly editions</span>
         </li>
         <li>
-          <Link href="/news" className="text-lime-400 hover:underline">News pulse</Link>
-          <span className="text-zinc-500"> — daily signals</span>
+          <Link href="/log" className="text-lime-400 hover:underline">The Autopilot Log</Link>
+          <span className="text-zinc-500"> — dated, sourced changes</span>
         </li>
         <li>
           <Link href="/submit" className="text-lime-400 hover:underline">Submit a company</Link>

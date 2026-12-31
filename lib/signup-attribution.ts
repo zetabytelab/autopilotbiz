@@ -13,7 +13,8 @@ export const SIGNUP_PLACEMENTS = [
   "pulse_top", // /pulse/[slug], near the top
   "pulse_end", // /pulse/[slug], at the end
   "pulse_index", // /pulse
-  "news", // /news
+  "news", // /news (retired: redirects to /log; kept so old attribution values stay valid)
+  "log", // /log
   "dealroom", // /dealroom
 ] as const;
 export type SignupPlacement = (typeof SIGNUP_PLACEMENTS)[number];
